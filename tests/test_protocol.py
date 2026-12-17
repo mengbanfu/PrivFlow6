@@ -5,8 +5,6 @@ from concurrent.futures import ThreadPoolExecutor
 
 import pytest
 from cryptography.exceptions import InvalidTag
-from hypothesis import given
-from hypothesis import strategies as st
 from sqlalchemy import text
 
 from agents.flow import run
@@ -80,17 +78,25 @@ def test_concurrent():
     assert len(led.known[("A", "*")]) == 4
 
 
-@given(
-    st.sampled_from(list(CITIES)),
-    st.lists(st.sampled_from(list(ROUTES)), min_size=1, max_size=16),
-    st.integers(1, 4),
-)
-def test_k_preservation(city, routes, k):
-    led = Ledger("PF", k)
-    for route in routes:
-        led.consider("P", "C2", "grade", route, city)
-        led.consider("P", "C5", "zone", route, city)
-        assert len(led.known["P", "*"]) >= k and city in led.known["P", "*"]
+def test_k_preservation():
+    """Check every reachable PF state for route sequences of length 1 to 16."""
+    key = ("P", "*")
+    for city, k in itertools.product(CITIES, range(1, len(CITIES) + 1)):
+        prefixes = [()]
+        for _ in range(16):
+            # Replay one real path to each state. Equal candidate sets and costs
+            # have identical continuations for the same recipient, city and k.
+            following = {}
+            for prefix, route in itertools.product(prefixes, ROUTES):
+                path = (*prefix, route)
+                ledger = Ledger("PF", k)
+                for leg in path:
+                    ledger.consider("P", "C2", "grade", leg, city)
+                    ledger.consider("P", "C5", "zone", leg, city)
+                worlds = frozenset(ledger.known[key])
+                assert city in worlds and len(worlds) >= k, (city, k, path, worlds)
+                following.setdefault((worlds, ledger.cost[key]), path)
+            prefixes = following.values()
 
 
 def test_denial_same_view():
