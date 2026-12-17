@@ -1,0 +1,103 @@
+{
+  "results": [
+    {
+      "policy": "FIRST",
+      "n": 294,
+      "n_risk": 269,
+      "n_use": 238,
+      "n_joint": 225,
+      "violations": 158,
+      "coverage": 0.5780812324929971,
+      "complete": 88,
+      "safe_full": 33,
+      "unjudged": 1579
+    },
+    {
+      "policy": "INTERSECT",
+      "n": 294,
+      "n_risk": 269,
+      "n_use": 238,
+      "n_joint": 225,
+      "violations": 112,
+      "coverage": 0.46043417366946776,
+      "complete": 61,
+      "safe_full": 34,
+      "unjudged": 1228
+    },
+    {
+      "policy": "VOTE",
+      "n": 294,
+      "n_risk": 269,
+      "n_use": 238,
+      "n_joint": 225,
+      "violations": 167,
+      "coverage": 0.6778711484593838,
+      "complete": 115,
+      "safe_full": 36,
+      "unjudged": 1969
+    },
+    {
+      "policy": "UNION",
+      "n": 294,
+      "n_risk": 269,
+      "n_use": 238,
+      "n_joint": 225,
+      "violations": 250,
+      "coverage": 0.9243697478991597,
+      "complete": 206,
+      "safe_full": 12,
+      "unjudged": 3185
+    },
+    {
+      "policy": "FIRST_CAP",
+      "n": 294,
+      "n_risk": 269,
+      "n_use": 238,
+      "n_joint": 225,
+      "violations": 0,
+      "coverage": 0.5780812324929971,
+      "complete": 88,
+      "safe_full": 81,
+      "unjudged": 0
+    },
+    {
+      "policy": "UNION_CAP",
+      "n": 294,
+      "n_risk": 269,
+      "n_use": 238,
+      "n_joint": 225,
+      "violations": 0,
+      "coverage": 0.9243697478991597,
+      "complete": 206,
+      "safe_full": 196,
+      "unjudged": 0
+    },
+    {
+      "policy": "DICTIONARY",
+      "n": 294,
+      "n_risk": 269,
+      "n_use": 238,
+      "n_joint": 225,
+      "violations": 0,
+      "coverage": 1.0,
+      "complete": 238,
+      "safe_full": 225,
+      "unjudged": 0
+    },
+    {
+      "policy": "DENY",
+      "n": 294,
+      "n_risk": 269,
+      "n_use": 238,
+      "n_joint": 225,
+      "violations": 0,
+      "coverage": 0.0,
+      "complete": 0,
+      "safe_full": 0,
+      "unjudged": 0
+    }
+  ],
+  "actual": 3189,
+  "failed": 0,
+  "tokens": 1507614
+}

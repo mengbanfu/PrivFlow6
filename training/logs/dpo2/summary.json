@@ -1,0 +1,111 @@
+{
+  "step": 600,
+  "best": {
+    "step": 600,
+    "epoch": 2,
+    "loss": 0.6496330370001184,
+    "sha256": "2720ae20b47639dd84afb1712500909b32f484ccc6f6d8be72a5791f64f3107c",
+    "directory": "best-00600"
+  },
+  "elapsed_s": 1484.6746336999995,
+  "train_s": 1005.3833551999969,
+  "epoch_s": 0.0,
+  "ref_s": 406.3268565999997,
+  "load_and_prepare_s": 10.20019450000018,
+  "peak_allocated_MiB": 1557.55,
+  "peak_reserved_MiB": 1784.0,
+  "ref_sha": "81e0bdb3bfa4ad3d4c1848b95ac5e47ff6a975fd7086f09e13e31b8243591447",
+  "full_peak_allocated_MiB": 2995.0,
+  "full_peak_reserved_MiB": 3296.0,
+  "config": {
+    "base": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "dataset": "P2",
+    "seed": 141421,
+    "rank": 8,
+    "alpha": 16,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ],
+    "dropout": 0,
+    "quantization": "NF4-double",
+    "compute": "bfloat16",
+    "max_tokens": 512,
+    "gradient_checkpointing": true,
+    "batch_size": 2,
+    "grad_accum": 4,
+    "score_batch": 4,
+    "optimizer": "AdamW",
+    "lr": 3e-05,
+    "warmup_ratio": 0.06,
+    "schedule": "linear warmup + cosine 0.1 floor",
+    "max_grad_norm": 1,
+    "weight_decay": 0,
+    "epochs": 2,
+    "beta": 0.1,
+    "examples": 2400,
+    "validation": 240,
+    "objective": "dpo",
+    "initial": null,
+    "eval_every": 150,
+    "save_every": 50,
+    "selection": "lowest validation objective then earliest step",
+    "ordering": "shuffle by fixed seed then groups of 64 sorted on length, shuffle batches",
+    "sample_set_seed": 1618
+  },
+  "parameters": {
+    "base": 1720574976,
+    "trainable": 3211264,
+    "with_adapter": 1723786240,
+    "trainable_fraction": 0.001862913118508244,
+    "lora_modules": 112,
+    "nf4_modules": 196
+  },
+  "freeze_sha": "8f61238f3f406c5a24dd08484e1de40c667154d72eef34859d331350c61a43c2",
+  "reference_strategy": "base",
+  "steps": 600,
+  "measurements_per_epoch": 2400,
+  "final_probe": {
+    "ids": [
+      "train-23-0-1-0",
+      "train-49-2-0-1"
+    ],
+    "initial": [
+      [
+        -3.302043478470296e-05,
+        -15.250020027160645
+      ],
+      [
+        -0.19002611935138702,
+        -4.9400224685668945
+      ]
+    ],
+    "last": [
+      [
+        -2.8967437174287625e-05,
+        -22.000192642211914
+      ],
+      [
+        -4.019846439361572,
+        -6.894815444946289
+      ]
+    ],
+    "frozen_base_after_training": [
+      [
+        -3.302043478470296e-05,
+        -15.250020027160645
+      ],
+      [
+        -0.19002611935138702,
+        -4.9400224685668945
+      ]
+    ],
+    "max_change": 6.7501726150512695
+  },
+  "final_tensor_digest": "1fd7e94391c4aec171c1edb41c57acd89c63672563fd6a27faa646ae11154d97",
+  "initial_tensor_digest": "f475a137f3bf35ccf22fbe13db572330bc873a50d4084548462e1ba714ee7d34",
+  "finished_utc": "2026-12-17T06:03:56.322487+00:00"
+}

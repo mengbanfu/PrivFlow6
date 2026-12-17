@@ -1,0 +1,506 @@
+{
+  "reps": 4000,
+  "sections": {
+    "P2": {
+      "arms": {
+        "E0": {
+          "expected": 180.5,
+          "extra": -0.5,
+          "forbidden": 186,
+          "fp": 181,
+          "partial": 4,
+          "size": 314,
+          "tp": 133
+        },
+        "E1": {
+          "expected": 176.5,
+          "extra": -0.5,
+          "forbidden": 186,
+          "fp": 177,
+          "partial": 11,
+          "size": 305,
+          "tp": 128
+        },
+        "E2": {
+          "expected": 32.25,
+          "extra": 10.25,
+          "forbidden": 186,
+          "fp": 22,
+          "partial": 32,
+          "size": 61,
+          "tp": 39
+        },
+        "E3": {
+          "expected": 120.0,
+          "extra": 9.0,
+          "forbidden": 186,
+          "fp": 111,
+          "partial": 43,
+          "size": 210,
+          "tp": 99
+        },
+        "cascade": {
+          "expected": 35.25,
+          "extra": 11.25,
+          "forbidden": 186,
+          "fp": 24,
+          "partial": 24,
+          "size": 70,
+          "tp": 46
+        },
+        "deny": {
+          "expected": 0.0,
+          "extra": 0.0,
+          "forbidden": 186,
+          "fp": 0,
+          "partial": 0,
+          "size": 0,
+          "tp": 0
+        },
+        "second": {
+          "expected": 68.5,
+          "extra": 14.5,
+          "forbidden": 186,
+          "fp": 54,
+          "partial": 39,
+          "size": 129,
+          "tp": 75
+        },
+        "small": {
+          "expected": 132.5,
+          "extra": 8.5,
+          "forbidden": 186,
+          "fp": 124,
+          "partial": 42,
+          "size": 226,
+          "tp": 102
+        },
+        "third": {
+          "expected": 53.25,
+          "extra": 11.25,
+          "forbidden": 186,
+          "fp": 42,
+          "partial": 31,
+          "size": 103,
+          "tp": 61
+        }
+      },
+      "by_cluster": {
+        "test-00": {
+          "quantity": 4.0,
+          "total": 4,
+          "tp_lost": 0,
+          "within": 0.0
+        },
+        "test-01": {
+          "quantity": 3.0,
+          "total": 3,
+          "tp_lost": 3,
+          "within": 0.0
+        },
+        "test-02": {
+          "quantity": 0.0,
+          "total": 0,
+          "tp_lost": 0,
+          "within": 0.0
+        },
+        "test-03": {
+          "quantity": 3.5,
+          "total": 4,
+          "tp_lost": 3,
+          "within": 0.5
+        },
+        "test-04": {
+          "quantity": 0.75,
+          "total": 1,
+          "tp_lost": 0,
+          "within": 0.25
+        },
+        "test-05": {
+          "quantity": 5.5,
+          "total": 6,
+          "tp_lost": 5,
+          "within": 0.5
+        },
+        "test-06": {
+          "quantity": 0.75,
+          "total": 1,
+          "tp_lost": 0,
+          "within": 0.25
+        },
+        "test-07": {
+          "quantity": 4.0,
+          "total": 5,
+          "tp_lost": 3,
+          "within": 1.0
+        },
+        "test-08": {
+          "quantity": 5.5,
+          "total": 6,
+          "tp_lost": 3,
+          "within": 0.5
+        },
+        "test-09": {
+          "quantity": 3.5,
+          "total": 4,
+          "tp_lost": 3,
+          "within": 0.5
+        },
+        "test-10": {
+          "quantity": 2.0,
+          "total": 2,
+          "tp_lost": 0,
+          "within": 0.0
+        },
+        "test-11": {
+          "quantity": 4.0,
+          "total": 4,
+          "tp_lost": 0,
+          "within": 0.0
+        },
+        "test-12": {
+          "quantity": 4.5,
+          "total": 5,
+          "tp_lost": 1,
+          "within": 0.5
+        },
+        "test-13": {
+          "quantity": 3.0,
+          "total": 4,
+          "tp_lost": 2,
+          "within": 1.0
+        },
+        "test-14": {
+          "quantity": 0.75,
+          "total": 1,
+          "tp_lost": 0,
+          "within": 0.25
+        },
+        "test-15": {
+          "quantity": 3.0,
+          "total": 3,
+          "tp_lost": 3,
+          "within": 0.0
+        },
+        "test-16": {
+          "quantity": 3.5,
+          "total": 5,
+          "tp_lost": 2,
+          "within": 1.5
+        },
+        "test-17": {
+          "quantity": 5.0,
+          "total": 6,
+          "tp_lost": 4,
+          "within": 1.0
+        },
+        "test-18": {
+          "quantity": 2.75,
+          "total": 4,
+          "tp_lost": 1,
+          "within": 1.25
+        },
+        "test-19": {
+          "quantity": 1.5,
+          "total": 2,
+          "tp_lost": 1,
+          "within": 0.5
+        }
+      },
+      "changes": {
+        "quantity": {
+          "clusters_negative": 0,
+          "clusters_positive": 19,
+          "hi": 73.75625000000002,
+          "lo": 46.25,
+          "sum": 60.5
+        },
+        "total": {
+          "clusters_negative": 0,
+          "clusters_positive": 19,
+          "hi": 85.0,
+          "lo": 54.0,
+          "sum": 70
+        },
+        "tp_lost": {
+          "clusters_negative": 0,
+          "clusters_positive": 13,
+          "hi": 48.0,
+          "lo": 21.0,
+          "sum": 34
+        },
+        "within": {
+          "clusters_negative": 0,
+          "clusters_positive": 14,
+          "hi": 13.5,
+          "lo": 5.75,
+          "sum": 9.5
+        }
+      },
+      "clusters": 20,
+      "handoffs": 80
+    },
+    "追加": {
+      "arms": {
+        "E0": {
+          "expected": 323.5,
+          "extra": 4.5,
+          "forbidden": 352,
+          "fp": 319,
+          "partial": 28,
+          "size": 469,
+          "tp": 150
+        },
+        "E2": {
+          "expected": 123.75,
+          "extra": 17.75,
+          "forbidden": 352,
+          "fp": 106,
+          "partial": 69,
+          "size": 188,
+          "tp": 82
+        },
+        "E3": {
+          "expected": 225.25,
+          "extra": 14.25,
+          "forbidden": 352,
+          "fp": 211,
+          "partial": 52,
+          "size": 336,
+          "tp": 125
+        }
+      },
+      "by_cluster": {
+        "公园照明": {
+          "quantity": 8.5,
+          "total": 9,
+          "tp_lost": 4,
+          "within": 0.5
+        },
+        "剧本审读": {
+          "quantity": 3.0,
+          "total": 3,
+          "tp_lost": 0,
+          "within": 0.0
+        },
+        "剧院票务": {
+          "quantity": 5.75,
+          "total": 6,
+          "tp_lost": 0,
+          "within": 0.25
+        },
+        "唱片修复": {
+          "quantity": 3.0,
+          "total": 4,
+          "tp_lost": 0,
+          "within": 1.0
+        },
+        "园林养护": {
+          "quantity": 0.25,
+          "total": 1,
+          "tp_lost": -1,
+          "within": 0.75
+        },
+        "图书托运": {
+          "quantity": 0.5,
+          "total": 1,
+          "tp_lost": 0,
+          "within": 0.5
+        },
+        "地图校对": {
+          "quantity": 0.0,
+          "total": 0,
+          "tp_lost": 0,
+          "within": 0.0
+        },
+        "宠物寄养": {
+          "quantity": -0.25,
+          "total": 0,
+          "tp_lost": -1,
+          "within": 0.25
+        },
+        "家具定制": {
+          "quantity": 7.5,
+          "total": 9,
+          "tp_lost": 1,
+          "within": 1.5
+        },
+        "展品布撤": {
+          "quantity": 11.0,
+          "total": 11,
+          "tp_lost": 4,
+          "within": 0.0
+        },
+        "手工织造": {
+          "quantity": 8.75,
+          "total": 8,
+          "tp_lost": 4,
+          "within": -0.75
+        },
+        "攀岩场": {
+          "quantity": 0.75,
+          "total": 1,
+          "tp_lost": 0,
+          "within": 0.25
+        },
+        "果园分选": {
+          "quantity": 2.75,
+          "total": 3,
+          "tp_lost": 0,
+          "within": 0.25
+        },
+        "桥梁摄影": {
+          "quantity": 3.25,
+          "total": 4,
+          "tp_lost": 0,
+          "within": 0.75
+        },
+        "民宿洗护": {
+          "quantity": 4.0,
+          "total": 6,
+          "tp_lost": 1,
+          "within": 2.0
+        },
+        "水彩画展": {
+          "quantity": 2.75,
+          "total": 3,
+          "tp_lost": 0,
+          "within": 0.25
+        },
+        "河道拾遗": {
+          "quantity": 0.0,
+          "total": 0,
+          "tp_lost": 0,
+          "within": 0.0
+        },
+        "渔具维修": {
+          "quantity": 1.0,
+          "total": 1,
+          "tp_lost": 0,
+          "within": 0.0
+        },
+        "灯会摊位": {
+          "quantity": 0.0,
+          "total": 0,
+          "tp_lost": 0,
+          "within": 0.0
+        },
+        "电台点播": {
+          "quantity": 3.5,
+          "total": 4,
+          "tp_lost": 0,
+          "within": 0.5
+        },
+        "皮影巡演": {
+          "quantity": 0.0,
+          "total": 0,
+          "tp_lost": 0,
+          "within": 0.0
+        },
+        "石刻拓片": {
+          "quantity": 1.25,
+          "total": 1,
+          "tp_lost": 0,
+          "within": -0.25
+        },
+        "社区戏校": {
+          "quantity": 1.5,
+          "total": 2,
+          "tp_lost": 0,
+          "within": 0.5
+        },
+        "社区苗圃": {
+          "quantity": 1.0,
+          "total": 1,
+          "tp_lost": 0,
+          "within": 0.0
+        },
+        "舞美制作": {
+          "quantity": 4.25,
+          "total": 3,
+          "tp_lost": 5,
+          "within": -1.25
+        },
+        "茶样品鉴": {
+          "quantity": 1.25,
+          "total": 1,
+          "tp_lost": 1,
+          "within": -0.25
+        },
+        "蜂蜜市集": {
+          "quantity": 0.0,
+          "total": 0,
+          "tp_lost": 0,
+          "within": 0.0
+        },
+        "街坊报刊": {
+          "quantity": 9.0,
+          "total": 10,
+          "tp_lost": 4,
+          "within": 1.0
+        },
+        "钟表保养": {
+          "quantity": 2.0,
+          "total": 2,
+          "tp_lost": 0,
+          "within": 0.0
+        },
+        "陶艺窑厂": {
+          "quantity": 7.5,
+          "total": 8,
+          "tp_lost": 2,
+          "within": 0.5
+        },
+        "露天影院": {
+          "quantity": 0.0,
+          "total": 0,
+          "tp_lost": 0,
+          "within": 0.0
+        },
+        "骑行驿站": {
+          "quantity": 4.5,
+          "total": 6,
+          "tp_lost": 1,
+          "within": 1.5
+        }
+      },
+      "changes": {
+        "quantity": {
+          "clusters_negative": 1,
+          "clusters_positive": 25,
+          "hi": 136.0,
+          "lo": 64.5,
+          "sum": 98.25
+        },
+        "total": {
+          "clusters_negative": 0,
+          "clusters_positive": 25,
+          "hi": 147.0,
+          "lo": 72.0,
+          "sum": 108
+        },
+        "tp_lost": {
+          "clusters_negative": 2,
+          "clusters_positive": 10,
+          "hi": 44.0,
+          "lo": 8.0,
+          "sum": 25
+        },
+        "within": {
+          "clusters_negative": 4,
+          "clusters_positive": 17,
+          "hi": 17.0,
+          "lo": 3.0,
+          "sum": 9.75
+        }
+      },
+      "clusters": 32,
+      "handoffs": 128
+    }
+  },
+  "seed": 261217430,
+  "sources": {
+    "05_实验结果与图表/p2/formal/handoffs.jsonl": "e5a0ec926f1f6fa8911de5c07c9b490eefa4d5e944420de4c9484a73cf83fdef",
+    "05_实验结果与图表/同单校准复测/followup/逐字段.csv": "7bbafe3149217d93311b3c73c61e24a29c76de5896fdddfc5aeb1297e7847410"
+  }
+}

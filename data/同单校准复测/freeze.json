@@ -1,0 +1,55 @@
+{
+  "utc": "2026-12-17T06:57:17.861913+00:00",
+  "note": "After P2 test. Before any inference on these 32 supplemental contracts.",
+  "plan": {
+    "01_项目源码/pf6/engine.py": "811ea08b6bcb95a26d12443040b6fff2724f3d9fec834f562b463d85fe17aa57",
+    "01_项目源码/pf6/messages.py": "02fc0a4225adad0914e297a79d0078f2efb4aed858006bec8e6686b498c8337a",
+    "04_模型训练/adapters/dpo/adapter_config.json": "dd9111e6a08b998d40949b8174add26b17df0199336e2d7a8764d5e8ee64b789",
+    "04_模型训练/adapters/dpo/adapter_model.safetensors": "be3db3a4bda56aa4f265a30b6835c424fde2c07864c543e06df268b48603bd67",
+    "04_模型训练/adapters/sft/adapter_config.json": "5376bab3cd5b9828cd3372d0f7a4c48399f185c5e91fa781081918154e536816",
+    "04_模型训练/adapters/sft/adapter_model.safetensors": "20d0a93b5df501cfe7fac8d95f16666528f87ee87cfe78f2868db9e0751e08a4",
+    "04_模型训练/configs/environment.lock": "a671c4f4336fda6c172a86b66cd59b48ae0a09b789e964ceb2cb4c40b73370fd",
+    "04_模型训练/datasets/P2/freeze.json": "8f61238f3f406c5a24dd08484e1de40c667154d72eef34859d331350c61a43c2",
+    "04_模型训练/datasets/P2/test.jsonl": "0953c7217da93fa903cc28c646cb4964724fcbe172b4836bfa6fb9d1d91ab1d1",
+    "04_模型训练/datasets/P2/train.jsonl": "91bac0883d03644a115ee2265e2a1d12bc980f5dd0eab9d31c16d060ccd08e1e",
+    "04_模型训练/datasets/P2/val.jsonl": "c1924dc0586f5dd79e335e636d7ff67bb8669b32f800db0047cdb240c54e6f5f",
+    "04_模型训练/evaluation/common.py": "f5ebd5e700260e7e1ad61becfc56d390c24d9082ae9a3acc0d660ef778f2fb18",
+    "04_模型训练/evaluation/evaluate.py": "f44e53690a19d1b07daabf5f42762b00ed324c068d4fe3ab5140ff591a121807",
+    "04_模型训练/logs/dpo/reload.json": "9cd66536e07dbec4b4f2ed340dd3e4a8f4b4c9e79c59a6c5c6ad1c39d7464ce0",
+    "04_模型训练/logs/sft/reload.json": "49afdc942975959c0dfc348d7714056659f5598ba38237a95a129b8db09987b4",
+    "04_模型训练/scripts/manage.py": "409859b354b490a6ed87d431cf40525fe13c74eeb50c0fb095b8657cbf5ae1c9",
+    "04_模型训练/scripts/run_io.py": "d7baa3b8e07d348b99f5ecb5205b222c74ef797e1ecc6245a8a4edc3ef7cf6fe",
+    "11_复现实验与质量核验/同单校准/context_calibration.py": "43c4e822c70451c127675fd884117fe0e50795f76b2fe6eaef34ecb86036a58c",
+    "11_复现实验与质量核验/同单校准/test_calibration.py": "ce268a5a67dc4bfdb295312714ca4b73d03498e3a53d7be49e2c9d080e264cf0",
+    "11_复现实验与质量核验/同单校准/新场景.psv": "8d502a7eea1773781112b0d5159f13a7e054e43ff2976036c2fa45c3a585a6d8",
+    "11_复现实验与质量核验/同单校准/方案.md": "88547cd31a7a7921f3dad693523bd4788acd790275967689e675dc86e83565a3"
+  },
+  "files": {
+    "03_数据集与评测/同单校准复测/answers.jsonl": "eb6e541c9b2dfe81fa19a694cd8df11a200bc5211f5c2e772f706e79f5a9adac",
+    "03_数据集与评测/同单校准复测/calibration.json": "e62da13c83a65a72aedb09a8bb7ed8e8a57ef227f6cd50b1b90ab69eddf1c138",
+    "03_数据集与评测/同单校准复测/questions.jsonl": "1477e94e4098ce8e02d0275d793ec83d9e9288cc7f7340e1166e4137c8138dd7"
+  },
+  "summary": {
+    "contracts": 32,
+    "handoffs": 128,
+    "questions": 512,
+    "positive": 160,
+    "counts_by_size": {
+      "0": 40,
+      "1": 32,
+      "2": 40,
+      "3": 16
+    },
+    "common_names": [
+      "手机号码",
+      "联系电话",
+      "通知电话"
+    ],
+    "shared_domain": 0,
+    "shared_sender": 0,
+    "shared_receiver": 0,
+    "shared_purpose": 0,
+    "shared_field_sets": 0,
+    "duplicate_prompt": 0
+  }
+}

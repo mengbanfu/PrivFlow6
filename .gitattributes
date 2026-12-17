@@ -1,0 +1,12 @@
+# The recorded SHA-256 values cover raw bytes, including line endings.
+* -text
+*.safetensors binary
+*.png binary
+*.jsonl linguist-generated=true
+/demo/** linguist-generated=true
+/src/frontend/dist/** linguist-generated=true
+/repro/frozen/** linguist-vendored=true
+/repro/history5/** linguist-vendored=true
+/results/** linguist-generated=true
+/training/logs/** linguist-generated=true
+/deploy/依赖许可/** linguist-vendored=true

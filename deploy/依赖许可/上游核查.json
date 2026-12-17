@@ -1,0 +1,573 @@
+{
+  "evidence_date": "2026-12-17",
+  "description": "本次手工核对的上游材料与主机工具。后续离线核查不连接远端。",
+  "licenses": [
+    {
+      "name": "llama.cpp",
+      "version": "b13332",
+      "file": "上游许可/llama.cpp-b13332-LICENSE.txt",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/b13332/LICENSE",
+      "git_blob": "e7dca554bcb802f98408383a864404e3aa4eacca",
+      "comment": "按发布标签存档，附带的运行库需分别看待。"
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.22.1",
+      "file": "上游许可/tokenizers-v0.22.1-LICENSE.txt",
+      "url": "https://github.com/huggingface/tokenizers/blob/v0.22.1/LICENSE",
+      "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "comment": "wheel 仅给出 Apache 分类，按上游 v0.22.1 存档。"
+    },
+    {
+      "name": "@ant-design/icons-svg",
+      "version": "4.6.0",
+      "file": "上游许可/ant-design-icons-svg-4.6.0-LICENSE.txt",
+      "url": "https://github.com/ant-design/ant-design-icons/blob/7f2516ac91226d2b41f93b35cb5197c8d94f7189/LICENSE",
+      "git_blob": "dfe5c2183e82554ef991024afb81baac82c7e10a",
+      "comment": "npm 版本元数据的 gitHead 指向此提交，dist.integrity 与 package-lock.json 值一致。",
+      "npm_release": {
+        "url": "https://registry.npmjs.org/@ant-design%2ficons-svg/4.6.0",
+        "gitHead": "7f2516ac91226d2b41f93b35cb5197c8d94f7189",
+        "integrity": "sha512-PRomU725ABMf/lnQp5HiB7my1kjEbFY0D10N4lXYxK6TIB1gKjIVD5MRThpDaezLgw1D774J8eOeeDB0M6wHrQ=="
+      }
+    },
+    {
+      "name": "@esbuild/win32-x64",
+      "version": "0.28.2",
+      "file": "上游许可/esbuild-v0.28.2-LICENSE.md",
+      "url": "https://github.com/evanw/esbuild/blob/v0.28.2/LICENSE.md",
+      "git_blob": "2027e8dcf3787f5aac9fcd835e2b80cb75a39211",
+      "comment": "二进制包声明 MIT，取同版本 esbuild 主仓库 LICENSE.md，和已装 esbuild 主包文件逐字节相同。"
+    },
+    {
+      "name": "toggle-selection",
+      "version": "1.0.6",
+      "file": "上游许可/toggle-selection-1.0.6-followup-LICENSE.txt",
+      "url": "https://github.com/sudodoki/toggle-selection/blob/538dc4e9de40b8aee41f1e9066a4c5de3f4adc0a/LICENSE",
+      "git_blob": "4a7395ee831dc1617bf5195dcb353c5bbd89afcd",
+      "comment": "发行提交无单独 LICENSE。紧接的提交仅新增 LICENSE，前后 index.js 与本机文件 Git blob 一致。本件是后补的上游原文。",
+      "npm_release": {
+        "url": "https://registry.npmjs.org/toggle-selection/1.0.6",
+        "gitHead": "466460c75ca40630d8de940490718247fce79a3e",
+        "integrity": "sha512-BiZS+C1OS8g/q2RRbJmy59xpyghNBqrr6k5L/uKBGRsTfxmu3ffiRnd8mlGPUVayg8pvfi5urfnu8TU7DVOkLQ=="
+      },
+      "package_json": "https://github.com/sudodoki/toggle-selection/blob/466460c75ca40630d8de940490718247fce79a3e/package.json",
+      "compare": "https://github.com/sudodoki/toggle-selection/compare/466460c75ca40630d8de940490718247fce79a3e...538dc4e9de40b8aee41f1e9066a4c5de3f4adc0a",
+      "index_git_blob": "41f7ef11ebc8dc4aa8ed6a7ab01d07e9bfb439c2",
+      "readme_git_blob": "b6152eadd2f2fdfe2b0865bac714352bc4792204",
+      "credits": "package.json 署名 sudodoki，贡献者 Aleksej Shvajka，README 致谢 @shvaikalesh。"
+    },
+    {
+      "name": "libomp.dll",
+      "version": "llama.cpp b13332 附带",
+      "file": "上游许可/LICENSE-LLVM-OpenMP.txt",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13332/llama-b13332-bin-win-cuda-12.4-x64.zip",
+      "archive_entry": "LICENSE-LLVM-OpenMP",
+      "sha256": "fdad1758a9e1f9d5a81e18879b3406772115edc92c24bfa36b70c654f325e8e4",
+      "comment": "从本机原发布 ZIP 读取的许可与解压目录原文逐字节相同。包附原文含 Apache-2.0 with LLVM Exceptions，未确认该 DLL 独立构建修订。"
+    }
+  ],
+  "release": {
+    "source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13332",
+    "tag": "b13332",
+    "target_commitish": "a16e31ea3005ffdda8e169364a254774eca36a71",
+    "scope": "核查时对本机既有两个 ZIP 比对 GitHub 发布页和 prepare.py 的 SHA-256，读取包内二进制文件并与本项目运行库清单取交集。未加载这些程序，不推断其中每个零部件的许可或上游签名。",
+    "assets": {
+      "llama.zip": {
+        "size": 388024670,
+        "sha256": "46c25a115355d53a2bded66dda9142768c35a72ffd44bea9d0af04fceb98f3c4",
+        "binaries": [
+          {
+            "file": "ggml-base.dll",
+            "bytes": 886784,
+            "sha256": "7d01699987eabf41b4c5236015dfd05becbe6c64635658fc35cd12bcce0c8c2c",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "ggml-cpu-alderlake.dll",
+            "bytes": 1527808,
+            "sha256": "e397f1aecadf55c62f3ea2e897970d1bd5f33ccaf5bfce64e787832f349df860",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "ggml-cpu-cannonlake.dll",
+            "bytes": 1764864,
+            "sha256": "9b61670600cf625c28590f20f14b9628839b8b428cde6a73175584b208ca2a79",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "ggml-cpu-cascadelake.dll",
+            "bytes": 1734144,
+            "sha256": "55fed22aedfff0c5128b412dfec8578c9219a0ce6a04441daf9bb721c81c02b1",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "ggml-cpu-cooperlake.dll",
+            "bytes": 1743360,
+            "sha256": "b1981670510a1947c2e59aeb4d0ab411e099c4e2550310fefec52d7e03717e93",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "ggml-cpu-haswell.dll",
+            "bytes": 1536000,
+            "sha256": "7b158a6f288a82948a132da4d7791e0156882db2dc196536601b22528dc17477",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "ggml-cpu-icelake.dll",
+            "bytes": 1742848,
+            "sha256": "8b97bcfabeb3bffda14d7af26f72672b696a58e9a2d029c32964972f5a5134cc",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "ggml-cpu-ivybridge.dll",
+            "bytes": 1401856,
+            "sha256": "84b1a5214d2df2705c32a22829fc7dfb738ca441ab4c5e267714eaf84402d0c0",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "ggml-cpu-piledriver.dll",
+            "bytes": 1396736,
+            "sha256": "a1cea3d5a9d25c500fc13a8e9c9c1d5a167acf8490b6deb9094814b8dca2065c",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "ggml-cpu-sandybridge.dll",
+            "bytes": 1373696,
+            "sha256": "2f1b32aed7c1bf82e4ca4028e93d8e6a71c13a543fd4fcc30d44e3d29a3d10ec",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "ggml-cpu-sapphirerapids.dll",
+            "bytes": 2021888,
+            "sha256": "8c8b0209549fc22a4fc94b4bc8b15deb0b01e3ec359a44354b3457cf2c5161a6",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "ggml-cpu-skylakex.dll",
+            "bytes": 1756160,
+            "sha256": "ec2b7ecf636ad51d0b094bafbb1837bf738309547679c36a975d6062d88e3e1b",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "ggml-cpu-sse42.dll",
+            "bytes": 996352,
+            "sha256": "1c88a990ec509c598e483bd3516f076c56f16522adb3126072e9f4bc50dcd50b",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "ggml-cpu-x64.dll",
+            "bytes": 988160,
+            "sha256": "21d910dce6de6058b2d462a0194fd4ffb20374a32646e35e3f0faddfbe6f5d2e",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "ggml-cpu-zen4.dll",
+            "bytes": 1752064,
+            "sha256": "d1274bb744a2b9e7dfc2c0f593769ad7cb3036d98ea0743a188308d5c960058e",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "ggml-cuda.dll",
+            "bytes": 793202176,
+            "sha256": "e92d29b0b0f73281bb9a335a3d23af5958d2275f5979ba589932f5195dd0bb9c",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "ggml-rpc-server.exe",
+            "bytes": 121344,
+            "sha256": "08488f42c453321bcc7f097f5b94a8c9209ed73d1b5bacb7387841e141c21101",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "ggml-rpc.dll",
+            "bytes": 253952,
+            "sha256": "5461ee016bfccef6cba7f36dab67686c290f17f8827989897e7e89a0e3492dc1",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "ggml.dll",
+            "bytes": 78848,
+            "sha256": "239dd5f90a67e21211211879d64c321cad04755db7f783065600a2b2d8b6ddeb",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "libomp.dll",
+            "bytes": 856064,
+            "sha256": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "LLVM OpenMP 随包许可（含 LLVM 例外）",
+            "scope": "OpenMP 运行库"
+          },
+          {
+            "file": "llama-batched-bench-impl.dll",
+            "bytes": 62976,
+            "sha256": "09445e479c05257ac088a0c7b6be1d9b828ea068792752877cb8d4ccf9d8c5e3",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "llama-batched-bench.exe",
+            "bytes": 10240,
+            "sha256": "689b45606c6dbda0702bd43165c75db1a5b30504bdd3df45c8f8e12983c57dd9",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-bench-impl.dll",
+            "bytes": 408576,
+            "sha256": "6458f70223fb96bdbd77ffb69408e454b16d670f72db488f921100c6ac95acac",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "llama-bench.exe",
+            "bytes": 9728,
+            "sha256": "9a0855cbaac7762eb75f271c6247b6fca4ba5ba4ee67b1b7a8410c1af45e4b2d",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-cli-impl.dll",
+            "bytes": 3448320,
+            "sha256": "65f6195b0d6bb3cacaa790174ce42cf20cdfd242c06de3286918369fb6f5585a",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "llama-cli.exe",
+            "bytes": 9728,
+            "sha256": "503397d43de23b7cdc94f9a1a8dec0fac68ef10d2b0e4ae2f372e4458a56bf54",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-common.dll",
+            "bytes": 8875520,
+            "sha256": "2e2771d315d23cb02722b995a3229a733fcbfa54fed6652c2130ebea9a4e59eb",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "llama-completion-impl.dll",
+            "bytes": 142848,
+            "sha256": "e0895188c4c3c4711a9b7c5cc07dfaff0c5682088d11a5d4cc05c7226a01fb54",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "llama-completion.exe",
+            "bytes": 10240,
+            "sha256": "240fbf489ee0fce2fbc13b4414f71858219b04830f94e2e9e50741f7b04b0aa6",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-connect.exe",
+            "bytes": 11804160,
+            "sha256": "b3d08d4e2fdc4e27722903bf7716c47b2caad6fa9790d211f172acaf0055a82b",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-fit-params-impl.dll",
+            "bytes": 48640,
+            "sha256": "531d6d87f6ce7e29591cade78071e2d4eceda6b5d00477f2078d3ed5d34afb25",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "llama-fit-params.exe",
+            "bytes": 10240,
+            "sha256": "08581fd2563430c203dd9a99ea74ce9abe85f14bb2310fe0fc188a1996abd3a5",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-gemma3-cli.exe",
+            "bytes": 27648,
+            "sha256": "765b9474c93e17be93e8f144baec07f640c79d4afef6945f56e452f7d7a804e7",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-gguf-split.exe",
+            "bytes": 61952,
+            "sha256": "e447366b67f0e81ff6ed5b0d852eea99f2412fd4f25c2d7478375618b8cf1c5c",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-imatrix.exe",
+            "bytes": 257024,
+            "sha256": "4bd9dc0bf791e2d08490af10157e0bb033d360cde6793c03191d050aa62ac4a9",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-llava-cli.exe",
+            "bytes": 27648,
+            "sha256": "765b9474c93e17be93e8f144baec07f640c79d4afef6945f56e452f7d7a804e7",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-minicpmv-cli.exe",
+            "bytes": 27648,
+            "sha256": "765b9474c93e17be93e8f144baec07f640c79d4afef6945f56e452f7d7a804e7",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-mtmd-cli.exe",
+            "bytes": 99840,
+            "sha256": "54dcb88a6efa8a08e3baaef08683fb6caadb559a397aca8967d7cfcf277fb470",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-mtmd-debug.exe",
+            "bytes": 57856,
+            "sha256": "4a8a47f9595ea0d93e19de0a77a1433f370707abf4777f622b40050ae1412bd4",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-perplexity-impl.dll",
+            "bytes": 199168,
+            "sha256": "73e92628e1500935a8569c9c8f53ca6970853170ab30e8424b1c0dddaf44b4d3",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "llama-perplexity.exe",
+            "bytes": 10240,
+            "sha256": "0210e539847e43b60ccb4bcb5f224d539dd2c891a6a5216c5cfefbf2dfef0522",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-quantize-impl.dll",
+            "bytes": 167424,
+            "sha256": "a5c096eeba5e7c8c7c76557862106923decd3556a0735e0b66021bd33b255b99",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "llama-quantize.exe",
+            "bytes": 10240,
+            "sha256": "23ecfde3ad67f00ea6ebaf84df4c81cceb3c5e50baaef819eb7a87eb0db4377f",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-qwen2vl-cli.exe",
+            "bytes": 27648,
+            "sha256": "765b9474c93e17be93e8f144baec07f640c79d4afef6945f56e452f7d7a804e7",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-results.exe",
+            "bytes": 48128,
+            "sha256": "9ce5b3f1a3e113b86dea4219cf880ea6129ae0b282be442b17240f371a10b14e",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-server-impl.dll",
+            "bytes": 10350592,
+            "sha256": "68c6b07f25f1deb2a21895a34c0d5f4135a8a062c62a1b45de31096001ee1829",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "llama-server.exe",
+            "bytes": 10240,
+            "sha256": "1785a6c4931107ed6e72e6d9ddb72ad14e3ebbf08358ce970efc8d3281ef6016",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "业务推理服务入口"
+          },
+          {
+            "file": "llama-tokenize.exe",
+            "bytes": 60416,
+            "sha256": "c02bc0e8e8ffb356b47b34425a02b1af7dc836c992da1e056265043481fcf2a1",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama-tts.exe",
+            "bytes": 49664,
+            "sha256": "45756a5d6412787286642eed8d8e239fcc0405f1be8984781696fbed6cc5d79b",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "llama.dll",
+            "bytes": 4438528,
+            "sha256": "5ca9b1faacbb6af4248e9748e137822cee6f0a7cb785eeaad28c3cb37c97507a",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          },
+          {
+            "file": "llama.exe",
+            "bytes": 3477504,
+            "sha256": "2084ebd7918d4b1c35e5300baeaaf8e186b99f9b1738c520ffa62847537db8bc",
+            "listed_by_runtime_manifest": false,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "随发行包提供的其他命令行程序，未按业务程序计入"
+          },
+          {
+            "file": "mtmd.dll",
+            "bytes": 3492352,
+            "sha256": "6ff7388b6e6de15dead05d07b29927fc75aba3a442739a442da6b122b32edccd",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "llama.cpp 仓库主体 MIT，嵌入组件另计",
+            "scope": "发布包内动态库，未逐库确认是否实际加载"
+          }
+        ]
+      },
+      "cuda.zip": {
+        "size": 391443627,
+        "sha256": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6",
+        "binaries": [
+          {
+            "file": "cublas64_12.dll",
+            "bytes": 100033536,
+            "sha256": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "NVIDIA CUDA Toolkit EULA",
+            "scope": "GGUF 运行时的 NVIDIA 组件"
+          },
+          {
+            "file": "cublasLt64_12.dll",
+            "bytes": 473551360,
+            "sha256": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "NVIDIA CUDA Toolkit EULA",
+            "scope": "GGUF 运行时的 NVIDIA 组件"
+          },
+          {
+            "file": "cudart64_12.dll",
+            "bytes": 553984,
+            "sha256": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc",
+            "listed_by_runtime_manifest": true,
+            "license_basis": "NVIDIA CUDA Toolkit EULA",
+            "scope": "GGUF 运行时的 NVIDIA 组件"
+          }
+        ]
+      }
+    }
+  },
+  "host_tools": [
+    {
+      "name": "CPython",
+      "version": "3.11.9",
+      "license": "PSF 及安装包所附组件条款",
+      "source": "https://www.python.org/downloads/release/python-3119/",
+      "license_source": "https://github.com/python/cpython/blob/v3.11.9/LICENSE",
+      "scope": "项目虚拟环境的解释器。",
+      "evidence": ".venv/pyvenv.cfg 的 version 及解释器版本，系统解释器 LICENSE.txt",
+      "license_sha256": "e502c6b880ff58d614901495a9009c136539cd0b1e2a2abb8fc00b934c203419"
+    },
+    {
+      "name": "Node.js",
+      "version": "24.14.0",
+      "license": "MIT 及 Node 附录内第三方条款",
+      "source": "https://nodejs.org/en/blog/release/v24.14.0",
+      "license_source": "https://github.com/nodejs/node/blob/v24.14.0/LICENSE",
+      "license_git_blob": "403ea3c5717087b20e9cddaa2b4881256b6b4858",
+      "scope": "前端构建和离线打包所用的主机运行时。",
+      "evidence": "本机 node.exe 文件版本和官方同标签 LICENSE。"
+    },
+    {
+      "name": "npm CLI",
+      "version": "11.9.0",
+      "license": "Artistic-2.0 及随包组件条款",
+      "source": "https://github.com/npm/cli/releases/tag/v11.9.0",
+      "license_source": "https://github.com/npm/cli/blob/v11.9.0/LICENSE",
+      "license_git_blob": "0b6c2287459632e4aaf63bd7d53eb9ba054b57ea",
+      "scope": "本机前端包管理工具，单列于 npm 依赖树之外。",
+      "evidence": "本机 npm/package.json 及 LICENSE，统一为 LF 后的 LICENSE Git blob 与官方标签一致。",
+      "package_json_sha256": "f7ea2559297e6115dffa9486e805998018e634c4e93f1ec1409fb9acf906608e"
+    },
+    {
+      "name": "PyMuPDF",
+      "version": "1.28.2",
+      "license": "GNU Affero GPL 3.0 或 Artifex 商业许可",
+      "source": "https://pypi.org/project/pymupdf/1.28.2/",
+      "license_source": "https://pymupdf.readthedocs.io/en/latest/about.html#license-and-copyright",
+      "scope": "11_复现实验与质量核验/inspect5.py 导入 fitz 读取旧 PDF。此版本来自系统 Python，未列入项目虚拟环境，未追溯历史进程实际版本或商业授权。",
+      "evidence": "本机系统 Python 的 pymupdf-1.28.2.dist-info/METADATA 和 COPYING。",
+      "metadata_sha256": "5c1fc460889bd3ff8d213e6c0f29154a8cd3576505f4844d7c3e089fa45eed40"
+    }
+  ]
+}

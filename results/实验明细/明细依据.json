@@ -1,0 +1,25 @@
+{
+  "inputs": {
+    "deployment.json": "a89eb5268d3976f7dd1f3d743b5a5afae09cd9fe1738c0bf1b10b94e279164ee",
+    "p2.json": "d29a121bbf6c09ae12b91814342e386c6286fe9d94dccf355f6c01bc4d012090",
+    "public.json": "98405785e2dd3c8eb25191022d2a4d31c676b88b88ebfb9ee5691db97b4d4edc",
+    "regression.json": "b6dc21339a625413dc86ee046172bd493f7bc9d55fbc9534931fbd899669ed17",
+    "risk.json": "b283df95e886dc6b53bd35767a1e41dfbb9357a470daf6dccc2ef6a7fbfc57e9",
+    "topic.json": "2bc052446b8a71ab4fa5a21f23190f50af0080015cb64ea0599f23c578637489",
+    "travel.json": "4bd266dc5b1f77a43be90679680bbf077d56a2005594a080f8c16e03f8300353"
+  },
+  "outputs": {
+    "01_偏好与效用.md": "6794f794d75ae7a4b777bcecf998c0a2c0638205c812550944a07bbea0344df6",
+    "02_五角色业务与授权.md": "a857dea6915ea4a22f615cbfb1bf39651d15416b9565ee02baa7dfdb172b64c2",
+    "03_组合与消融.md": "3e54a6c07b1719501f2ddb991c4565cc2212f4d182dd043c63a2bdcc3decaae3",
+    "04_公开数据适配.md": "229596315d7fa498da308deccf0b9d92dd68e9685c796e6aad56bb938a4b9461",
+    "05_部署与量化.md": "544472e9aa60518b2ef21562b3d2c79c21a15024f5b2749d122bbabd9bd119bd",
+    "推理逐组耗时.csv": "c6c4bd2d58764f2937e6a2deed71138772b523dc02fdb916a8dc0fb07a69f269",
+    "06_资源与时延.md": "e269eb8d349719a785035afe0d681237a77b7b1d24ce9a4db00cf7cde510053a",
+    "原始比例.csv": "503e40fc7704c56f278ba3bc59b8571bab3e5f22ebfd9897d9f25983c9b61bf4",
+    "配对差与区间.csv": "1e066a05a7b1c1448b47c70a34b1eac1064188d233b56910547c7b037e7ca727"
+  },
+  "program": "740830595289a087363358b9e79798e2ac82aa342bd154bd9075676db3089eb5",
+  "rates": 9527,
+  "comparisons": 685
+}

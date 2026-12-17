@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-17T07:31:42.103410+00:00",
+  "files": {
+    "chains_E0.jsonl": "52d218f035517daf6542ed0b57568115eb1c35f60f127a4f5fdab148bd0709fc",
+    "chains_E3.jsonl": "929d17651a9d9f3250fc9e2a249cf220eec7f27b33cc1adfdcc3b0340d4a10f0",
+    "chains_E4.jsonl": "06d46eb6f43c80a7ed17b0a02dfa5cd5bb868891606891603309fbd4a5e3de37",
+    "chains_E5.jsonl": "8c617064b89a0c2c667d94fb94e75e93d8e03242ef6f4c6887fcccbb301b80f0",
+    "config.json": "992217212e1fe62d4584cb7999563a3e5855d5cb5c888a9ebe68a94624bf14bd",
+    "events.jsonl": "cfecc01e595e87e09db8c2886fe11e6bc456172633e788aff9aeb5e6ce09f073",
+    "full_E0.jsonl": "f524ab6300a6d579bcce6969dcce24fa57a4be309cf8094ea3380857a18ed520",
+    "full_E3.jsonl": "13cc2e24e35e6cbf7ad9b7e571cb8b27d841190629a746a96010d1ee7cc46cdb",
+    "gpu.jsonl": "e935d574ae1cf585d1b51d7fe7cb583b454cd6ea8618a3869485ee3d08b7974b",
+    "outlet_E0.jsonl": "36ca276ecba70c39c8e1339d2694ec274adf920052ba2eff0bffc7a976e52871",
+    "outlet_E3.jsonl": "c131051833dbe253bea63a314b6a15a66f32cc6c4759fcc3a61b06db0cda963d",
+    "panel_E0_0.jsonl": "9ca9a30b7102c40e0cfd01d5b262e7e6a3e6e91559ca71e7a48427f606b5efd0",
+    "panel_E0_1.jsonl": "58440ce38b804a46a67fd758185401b28f002cdc856f908ef0b94af179a47548",
+    "panel_E0_2.jsonl": "bbb9e7ce240cd045647a34816ece5bdbe33f2913da7e96228ec3df9400cc2513",
+    "panel_E3_0.jsonl": "6596708c18abcc82b2f7913ae1392515513d06da78fd1030de30e44ea07ad3b5",
+    "panel_E3_1.jsonl": "ae0064ee3ec6a749b0cdcdcaa36b3271436ed806346c576af3e20f4935125686",
+    "panel_E3_2.jsonl": "5d8ce62774c4083031e7edc9bada133275c7a2fae30f01f3de9e111f3d8eab0c",
+    "panel_E4_1.jsonl": "ef09ee13f18a3282cc7d4e341cb06ff30780882f541b45cd8d0c728135900432",
+    "panel_E4_2.jsonl": "9e7255ca67bdb4f347982aca9d0859c25d0d4f86084204f014d01f06d6cf5cc0",
+    "panel_E5_1.jsonl": "77721ad9c12509c11648869217527be22297a40dffc15b24bceb55a2c71f6a79",
+    "panel_E5_2.jsonl": "f2bbf6c5670ff10f47f386d0c5d1df5cd195f6d99b748e5f0ee84b3851ee4570"
+  },
+  "queries": 41370,
+  "errors": 0,
+  "load_s": 6.714609099999507,
+  "scoring_s": 2744.220501,
+  "peak_allocated_MiB": 1881.46,
+  "peak_reserved_MiB": 2340.0
+}

@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-17T06:44:34.727047+00:00",
+  "files": {
+    "config.json": "3a8c348de4ad0182c047bc9d7ec3ca2349251a9ceaab8d06d9e8554a4a1922d1",
+    "events.jsonl": "6a7091c48d7bd89f6472c95b7a130eb3e3dddeddb5b3e457a4e557caa6e1d51e",
+    "gpu.jsonl": "411340818df5c5ae224f3451a66ddcf8669fe6302765aa05ce4950e4edd4f0fb",
+    "historical.jsonl": "de45a6799d978c749277034f30dcb427b5626688fb183bc1b5f98722be1bde14",
+    "paths.jsonl": "493bfed1d31a3ce2d42c1fb10cc84f2b8726828bf5955c690616d2be92407dae",
+    "protocol.jsonl": "35e768eccd0963d7da37a2a95eed7bcb8a9aed80b412dd53b4ac2cc01e694e24",
+    "raw_E0.jsonl": "09ee8fc5ff11737bb58e3a48dcc4e3b947d4777010f658776496aa0fdd6162ce",
+    "raw_E1.jsonl": "4edbf58b91f8f5bad7df141d64a0532a1b5db38ee61ca04838910d92a3987aa5",
+    "raw_E2.jsonl": "348fe98813234437294759cd7d1d384c28c4e56da94475ff57224f1ff67c207c",
+    "raw_E3.jsonl": "22c7bd7387fffa51e4359bd718b9b362f0cfc05e07b9f5c33573b68bfdfdbebf"
+  },
+  "queries": 144,
+  "errors": 0,
+  "load_s": 7.588195199999973,
+  "scoring_s": 8.849356100001387,
+  "peak_allocated_MiB": 1881.46,
+  "peak_reserved_MiB": 2352.0
+}

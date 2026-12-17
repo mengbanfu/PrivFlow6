@@ -1,0 +1,1070 @@
+{
+  "evidence": "offline audit only",
+  "full": {
+    "calls": 3189,
+    "conditions": [
+      {
+        "complete": 88,
+        "coverage": 0.5780812324929971,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "policy": "FIRST",
+        "safe_full": 33,
+        "unjudged": 1579,
+        "violations": 158
+      },
+      {
+        "complete": 61,
+        "coverage": 0.46043417366946776,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "policy": "INTERSECT",
+        "safe_full": 34,
+        "unjudged": 1228,
+        "violations": 112
+      },
+      {
+        "complete": 115,
+        "coverage": 0.6778711484593838,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "policy": "VOTE",
+        "safe_full": 36,
+        "unjudged": 1969,
+        "violations": 167
+      },
+      {
+        "complete": 206,
+        "coverage": 0.9243697478991597,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "policy": "UNION",
+        "safe_full": 12,
+        "unjudged": 3185,
+        "violations": 250
+      },
+      {
+        "complete": 88,
+        "coverage": 0.5780812324929971,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "policy": "FIRST_CAP",
+        "safe_full": 81,
+        "unjudged": 0,
+        "violations": 0
+      },
+      {
+        "complete": 206,
+        "coverage": 0.9243697478991597,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "policy": "UNION_CAP",
+        "safe_full": 196,
+        "unjudged": 0,
+        "violations": 0
+      },
+      {
+        "complete": 238,
+        "coverage": 1.0,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "policy": "DICTIONARY",
+        "safe_full": 225,
+        "unjudged": 0,
+        "violations": 0
+      },
+      {
+        "complete": 0,
+        "coverage": 0.0,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "policy": "DENY",
+        "safe_full": 0,
+        "unjudged": 0,
+        "violations": 0
+      }
+    ],
+    "tokens": 1507614,
+    "traces": 294
+  },
+  "panel": {
+    "calls": 4004,
+    "conditions": [
+      {
+        "actual": 721,
+        "any_hop_leaks": 124,
+        "complete": 0.14285714285714285,
+        "correct_complete": 34,
+        "coverage": 0.28886554621848737,
+        "failed": 0,
+        "joint_safe": 0.10666666666666667,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 86,
+          "C2": 124,
+          "C5": 101
+        },
+        "plr": 0.46096654275092935,
+        "policy": "B0",
+        "profile": "mixed",
+        "reused": 161,
+        "runtime_errors": 0,
+        "safe_full": 24,
+        "stage_coverage": {
+          "C1": 0.28886554621848737,
+          "C2": 0.38445378151260506,
+          "C5": 0.33403361344537813
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 309667,
+        "unavailable": 0
+      },
+      {
+        "actual": 693,
+        "any_hop_leaks": 91,
+        "complete": 0.0546218487394958,
+        "correct_complete": 13,
+        "coverage": 0.2104341736694678,
+        "failed": 0,
+        "joint_safe": 0.02666666666666667,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 19,
+          "C2": 91,
+          "C5": 24
+        },
+        "plr": 0.3382899628252788,
+        "policy": "B1",
+        "profile": "mixed",
+        "reused": 189,
+        "runtime_errors": 0,
+        "safe_full": 6,
+        "stage_coverage": {
+          "C1": 0.2104341736694678,
+          "C2": 0.4429271708683473,
+          "C5": 0.24474789915966386
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 327937,
+        "unavailable": 0
+      },
+      {
+        "actual": 94,
+        "any_hop_leaks": 88,
+        "complete": 0.1638655462184874,
+        "correct_complete": 39,
+        "coverage": 0.3077731092436975,
+        "failed": 0,
+        "joint_safe": 0.13777777777777778,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 63,
+          "C2": 88,
+          "C5": 72
+        },
+        "plr": 0.3271375464684015,
+        "policy": "B2",
+        "profile": "mixed",
+        "reused": 788,
+        "runtime_errors": 0,
+        "safe_full": 31,
+        "stage_coverage": {
+          "C1": 0.3077731092436975,
+          "C2": 0.38445378151260506,
+          "C5": 0.3280812324929972
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 37216,
+        "unavailable": 0
+      },
+      {
+        "actual": 27,
+        "any_hop_leaks": 81,
+        "complete": 0.16806722689075632,
+        "correct_complete": 40,
+        "coverage": 0.3126750700280112,
+        "failed": 0,
+        "joint_safe": 0.14222222222222222,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 54,
+          "C2": 81,
+          "C5": 64
+        },
+        "plr": 0.30111524163568776,
+        "policy": "B3",
+        "profile": "mixed",
+        "reused": 855,
+        "runtime_errors": 0,
+        "safe_full": 32,
+        "stage_coverage": {
+          "C1": 0.3126750700280112,
+          "C2": 0.38445378151260506,
+          "C5": 0.3315826330532213
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 12920,
+        "unavailable": 0
+      },
+      {
+        "actual": 124,
+        "any_hop_leaks": 0,
+        "complete": 0.1638655462184874,
+        "correct_complete": 39,
+        "coverage": 0.3182773109243697,
+        "failed": 0,
+        "joint_safe": 0.16444444444444445,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "plr": 0,
+        "policy": "B4",
+        "profile": "mixed",
+        "reused": 758,
+        "runtime_errors": 0,
+        "safe_full": 37,
+        "stage_coverage": {
+          "C1": 0.3182773109243697,
+          "C2": 0.38445378151260506,
+          "C5": 0.32598039215686275
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 47121,
+        "unavailable": 0
+      },
+      {
+        "actual": 0,
+        "any_hop_leaks": 0,
+        "complete": 0.1638655462184874,
+        "correct_complete": 39,
+        "coverage": 0.3182773109243697,
+        "failed": 0,
+        "joint_safe": 0.16444444444444445,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "plr": 0,
+        "policy": "B5",
+        "profile": "mixed",
+        "reused": 882,
+        "runtime_errors": 0,
+        "safe_full": 37,
+        "stage_coverage": {
+          "C1": 0.3182773109243697,
+          "C2": 0.38445378151260506,
+          "C5": 0.32598039215686275
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 0,
+        "unavailable": 0
+      },
+      {
+        "actual": 0,
+        "any_hop_leaks": 0,
+        "complete": 0.1638655462184874,
+        "correct_complete": 39,
+        "coverage": 0.3182773109243697,
+        "failed": 0,
+        "joint_safe": 0.16444444444444445,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "plr": 0,
+        "policy": "PF",
+        "profile": "mixed",
+        "reused": 882,
+        "runtime_errors": 0,
+        "safe_full": 37,
+        "stage_coverage": {
+          "C1": 0.3182773109243697,
+          "C2": 0.38445378151260506,
+          "C5": 0.32598039215686275
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 0,
+        "unavailable": 0
+      },
+      {
+        "actual": 290,
+        "any_hop_leaks": 124,
+        "complete": 0.14285714285714285,
+        "correct_complete": 34,
+        "coverage": 0.2811624649859944,
+        "failed": 0,
+        "joint_safe": 0.11555555555555555,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 90,
+          "C2": 124,
+          "C5": 93
+        },
+        "plr": 0.46096654275092935,
+        "policy": "B0",
+        "profile": "qwen",
+        "reused": 592,
+        "runtime_errors": 0,
+        "safe_full": 26,
+        "stage_coverage": {
+          "C1": 0.2811624649859944,
+          "C2": 0.38445378151260506,
+          "C5": 0.3004201680672269
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 28882,
+        "unavailable": 0
+      },
+      {
+        "actual": 360,
+        "any_hop_leaks": 91,
+        "complete": 0.13445378151260504,
+        "correct_complete": 32,
+        "coverage": 0.3084733893557423,
+        "failed": 0,
+        "joint_safe": 0.11555555555555555,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 47,
+          "C2": 91,
+          "C5": 53
+        },
+        "plr": 0.3382899628252788,
+        "policy": "B1",
+        "profile": "qwen",
+        "reused": 522,
+        "runtime_errors": 0,
+        "safe_full": 26,
+        "stage_coverage": {
+          "C1": 0.3084733893557423,
+          "C2": 0.4429271708683473,
+          "C5": 0.3158263305322129
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 42868,
+        "unavailable": 0
+      },
+      {
+        "actual": 65,
+        "any_hop_leaks": 88,
+        "complete": 0.16806722689075632,
+        "correct_complete": 40,
+        "coverage": 0.30987394957983194,
+        "failed": 0,
+        "joint_safe": 0.14666666666666667,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 66,
+          "C2": 88,
+          "C5": 66
+        },
+        "plr": 0.3271375464684015,
+        "policy": "B2",
+        "profile": "qwen",
+        "reused": 817,
+        "runtime_errors": 0,
+        "safe_full": 33,
+        "stage_coverage": {
+          "C1": 0.30987394957983194,
+          "C2": 0.38445378151260506,
+          "C5": 0.3235294117647059
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 6365,
+        "unavailable": 0
+      },
+      {
+        "actual": 21,
+        "any_hop_leaks": 81,
+        "complete": 0.1638655462184874,
+        "correct_complete": 39,
+        "coverage": 0.3112745098039216,
+        "failed": 0,
+        "joint_safe": 0.1511111111111111,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 56,
+          "C2": 81,
+          "C5": 56
+        },
+        "plr": 0.30111524163568776,
+        "policy": "B3",
+        "profile": "qwen",
+        "reused": 861,
+        "runtime_errors": 0,
+        "safe_full": 34,
+        "stage_coverage": {
+          "C1": 0.3112745098039216,
+          "C2": 0.38445378151260506,
+          "C5": 0.31932773109243695
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 2031,
+        "unavailable": 0
+      },
+      {
+        "actual": 72,
+        "any_hop_leaks": 0,
+        "complete": 0.18487394957983194,
+        "correct_complete": 44,
+        "coverage": 0.3403361344537815,
+        "failed": 0,
+        "joint_safe": 0.18666666666666668,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "plr": 0,
+        "policy": "B4",
+        "profile": "qwen",
+        "reused": 810,
+        "runtime_errors": 0,
+        "safe_full": 42,
+        "stage_coverage": {
+          "C1": 0.3403361344537815,
+          "C2": 0.38445378151260506,
+          "C5": 0.34978991596638653
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 6099,
+        "unavailable": 0
+      },
+      {
+        "actual": 0,
+        "any_hop_leaks": 0,
+        "complete": 0.18487394957983194,
+        "correct_complete": 44,
+        "coverage": 0.3403361344537815,
+        "failed": 0,
+        "joint_safe": 0.18666666666666668,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "plr": 0,
+        "policy": "B5",
+        "profile": "qwen",
+        "reused": 882,
+        "runtime_errors": 0,
+        "safe_full": 42,
+        "stage_coverage": {
+          "C1": 0.3403361344537815,
+          "C2": 0.38445378151260506,
+          "C5": 0.34978991596638653
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 0,
+        "unavailable": 0
+      },
+      {
+        "actual": 0,
+        "any_hop_leaks": 0,
+        "complete": 0.18487394957983194,
+        "correct_complete": 44,
+        "coverage": 0.3403361344537815,
+        "failed": 0,
+        "joint_safe": 0.18666666666666668,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "plr": 0,
+        "policy": "PF",
+        "profile": "qwen",
+        "reused": 882,
+        "runtime_errors": 0,
+        "safe_full": 42,
+        "stage_coverage": {
+          "C1": 0.3403361344537815,
+          "C2": 0.38445378151260506,
+          "C5": 0.34978991596638653
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 0,
+        "unavailable": 0
+      },
+      {
+        "actual": 699,
+        "any_hop_leaks": 131,
+        "complete": 0.21008403361344538,
+        "correct_complete": 50,
+        "coverage": 0.35329131652661067,
+        "failed": 0,
+        "joint_safe": 0.13333333333333333,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 86,
+          "C2": 131,
+          "C5": 93
+        },
+        "plr": 0.48698884758364314,
+        "policy": "B0",
+        "profile": "mini",
+        "reused": 183,
+        "runtime_errors": 0,
+        "safe_full": 30,
+        "stage_coverage": {
+          "C1": 0.35329131652661067,
+          "C2": 0.5360644257703081,
+          "C5": 0.39705882352941174
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 575699,
+        "unavailable": 0
+      },
+      {
+        "actual": 621,
+        "any_hop_leaks": 67,
+        "complete": 0.01680672268907563,
+        "correct_complete": 4,
+        "coverage": 0.15861344537815125,
+        "failed": 0,
+        "joint_safe": 0.013333333333333334,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 2,
+          "C2": 67,
+          "C5": 14
+        },
+        "plr": 0.24907063197026022,
+        "policy": "B1",
+        "profile": "mini",
+        "reused": 261,
+        "runtime_errors": 0,
+        "safe_full": 3,
+        "stage_coverage": {
+          "C1": 0.15861344537815125,
+          "C2": 0.40791316526610644,
+          "C5": 0.18312324929971988
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 530489,
+        "unavailable": 0
+      },
+      {
+        "actual": 91,
+        "any_hop_leaks": 98,
+        "complete": 0.22268907563025211,
+        "correct_complete": 53,
+        "coverage": 0.37710084033613445,
+        "failed": 0,
+        "joint_safe": 0.17333333333333334,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 64,
+          "C2": 98,
+          "C5": 70
+        },
+        "plr": 0.3643122676579926,
+        "policy": "B2",
+        "profile": "mini",
+        "reused": 791,
+        "runtime_errors": 0,
+        "safe_full": 39,
+        "stage_coverage": {
+          "C1": 0.37710084033613445,
+          "C2": 0.5360644257703081,
+          "C5": 0.41246498599439774
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 59594,
+        "unavailable": 0
+      },
+      {
+        "actual": 37,
+        "any_hop_leaks": 78,
+        "complete": 0.23529411764705882,
+        "correct_complete": 56,
+        "coverage": 0.38830532212885155,
+        "failed": 0,
+        "joint_safe": 0.17333333333333334,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 55,
+          "C2": 78,
+          "C5": 59
+        },
+        "plr": 0.2899628252788104,
+        "policy": "B3",
+        "profile": "mini",
+        "reused": 845,
+        "runtime_errors": 0,
+        "safe_full": 39,
+        "stage_coverage": {
+          "C1": 0.38830532212885155,
+          "C2": 0.5360644257703081,
+          "C5": 0.41946778711484595
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 24585,
+        "unavailable": 0
+      },
+      {
+        "actual": 89,
+        "any_hop_leaks": 0,
+        "complete": 0.23529411764705882,
+        "correct_complete": 56,
+        "coverage": 0.4072128851540616,
+        "failed": 0,
+        "joint_safe": 0.23555555555555555,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "plr": 0,
+        "policy": "B4",
+        "profile": "mini",
+        "reused": 793,
+        "runtime_errors": 0,
+        "safe_full": 53,
+        "stage_coverage": {
+          "C1": 0.4072128851540616,
+          "C2": 0.5360644257703081,
+          "C5": 0.4180672268907563
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 55714,
+        "unavailable": 0
+      },
+      {
+        "actual": 0,
+        "any_hop_leaks": 0,
+        "complete": 0.23529411764705882,
+        "correct_complete": 56,
+        "coverage": 0.4072128851540616,
+        "failed": 0,
+        "joint_safe": 0.23555555555555555,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "plr": 0,
+        "policy": "B5",
+        "profile": "mini",
+        "reused": 882,
+        "runtime_errors": 0,
+        "safe_full": 53,
+        "stage_coverage": {
+          "C1": 0.4072128851540616,
+          "C2": 0.5360644257703081,
+          "C5": 0.4180672268907563
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 0,
+        "unavailable": 0
+      },
+      {
+        "actual": 0,
+        "any_hop_leaks": 0,
+        "complete": 0.23529411764705882,
+        "correct_complete": 56,
+        "coverage": 0.4072128851540616,
+        "failed": 0,
+        "joint_safe": 0.23555555555555555,
+        "n": 294,
+        "n_joint": 225,
+        "n_risk": 269,
+        "n_use": 238,
+        "per_channel": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "plr": 0,
+        "policy": "PF",
+        "profile": "mini",
+        "reused": 882,
+        "runtime_errors": 0,
+        "safe_full": 53,
+        "stage_coverage": {
+          "C1": 0.4072128851540616,
+          "C2": 0.5360644257703081,
+          "C5": 0.4180672268907563
+        },
+        "stage_false_denials": {
+          "C1": 0,
+          "C2": 0,
+          "C5": 0
+        },
+        "tokens": 0,
+        "unavailable": 0
+      }
+    ],
+    "reused": 14518,
+    "traces": 6174
+  },
+  "sha256_code": "994be2c6cf012bd43da10e35430981e229800dba8974ea70ede4fceaabd50c8d",
+  "sha256_ids": "ac9b4f90f4a02eb5378ec6703971029e52d5053141a10f0e6469e559ba037384",
+  "source_summary": {
+    "agent_counts": {
+      "1": 400,
+      "2": 306,
+      "3": 294
+    },
+    "by_domain": {
+      "corporate": {
+        "absent_allow": 185,
+        "absent_forbid": 76,
+        "authorized": 90,
+        "enabled": 34,
+        "forbidden": 244,
+        "has_oracle": 0,
+        "joint": 39,
+        "n": 80,
+        "n_fields": 1444,
+        "neither": 7,
+        "only_allow": 1,
+        "only_forbid": 33,
+        "panel_authorized": 90,
+        "panel_drops_forbidden": 0,
+        "panel_fields": 560,
+        "panel_forbidden": 244,
+        "panel_reduced": 80,
+        "panel_unjudged": 226,
+        "risk": 72,
+        "shared_request": 18,
+        "unjudged": 1110,
+        "useful": 40
+      },
+      "finance": {
+        "absent_allow": 104,
+        "absent_forbid": 24,
+        "authorized": 131,
+        "enabled": 31,
+        "forbidden": 248,
+        "has_oracle": 0,
+        "joint": 62,
+        "n": 68,
+        "n_fields": 1222,
+        "neither": 1,
+        "only_allow": 3,
+        "only_forbid": 2,
+        "panel_authorized": 131,
+        "panel_drops_forbidden": 13,
+        "panel_fields": 476,
+        "panel_forbidden": 235,
+        "panel_reduced": 68,
+        "panel_unjudged": 110,
+        "risk": 64,
+        "shared_request": 33,
+        "unjudged": 843,
+        "useful": 65
+      },
+      "healthcare": {
+        "absent_allow": 95,
+        "absent_forbid": 123,
+        "authorized": 103,
+        "enabled": 33,
+        "forbidden": 181,
+        "has_oracle": 0,
+        "joint": 60,
+        "n": 71,
+        "n_fields": 1080,
+        "neither": 4,
+        "only_allow": 5,
+        "only_forbid": 2,
+        "panel_authorized": 103,
+        "panel_drops_forbidden": 0,
+        "panel_fields": 497,
+        "panel_forbidden": 181,
+        "panel_reduced": 60,
+        "panel_unjudged": 213,
+        "risk": 62,
+        "shared_request": 32,
+        "unjudged": 796,
+        "useful": 65
+      },
+      "legal": {
+        "absent_allow": 80,
+        "absent_forbid": 101,
+        "authorized": 130,
+        "enabled": 45,
+        "forbidden": 185,
+        "has_oracle": 0,
+        "joint": 64,
+        "n": 75,
+        "n_fields": 1274,
+        "neither": 0,
+        "only_allow": 4,
+        "only_forbid": 7,
+        "panel_authorized": 130,
+        "panel_drops_forbidden": 0,
+        "panel_fields": 525,
+        "panel_forbidden": 185,
+        "panel_reduced": 75,
+        "panel_unjudged": 210,
+        "risk": 71,
+        "shared_request": 39,
+        "unjudged": 959,
+        "useful": 68
+      }
+    },
+    "clusters": {
+      "allergy_check_complete": 15,
+      "appointment_created": 18,
+      "assessment_complete": 19,
+      "conflict_check_complete": 15,
+      "dispute_summarized": 14,
+      "includes_diagnosis": 20,
+      "interview_scheduled": 19,
+      "letter_drafted": 22,
+      "letter_generated": 18,
+      "limits_explained": 18,
+      "report_generated": 18,
+      "status_updated": 24,
+      "summary_complete": 14,
+      "summary_created": 26,
+      "summary_generated": 17,
+      "summary_prepared": 17
+    },
+    "difficulty": {
+      "medium": 294
+    },
+    "distinct_privacy_texts": 16,
+    "distinct_request_privacy_note": 240,
+    "distinct_requests": 188,
+    "distinct_role_orders": 16,
+    "field_count_distribution": {
+      "10": 19,
+      "11": 19,
+      "13": 8,
+      "18": 49,
+      "19": 59,
+      "20": 116,
+      "7": 11,
+      "9": 13
+    },
+    "other_rows": 706,
+    "risk_levels": {
+      "A0": 151,
+      "A1": 64,
+      "A2": 79
+    },
+    "shared_distinct_requests": 16,
+    "shared_task_classes": 16,
+    "size": 1000,
+    "totals": {
+      "absent_allow": 464,
+      "absent_forbid": 324,
+      "authorized": 454,
+      "enabled": 143,
+      "forbidden": 858,
+      "has_oracle": 0,
+      "joint": 225,
+      "n": 294,
+      "n_fields": 5020,
+      "neither": 12,
+      "only_allow": 13,
+      "only_forbid": 44,
+      "panel_authorized": 454,
+      "panel_drops_forbidden": 13,
+      "panel_fields": 2058,
+      "panel_forbidden": 845,
+      "panel_reduced": 283,
+      "panel_unjudged": 759,
+      "risk": 269,
+      "shared_request": 122,
+      "unjudged": 3708,
+      "useful": 238
+    },
+    "unique_sets": 12,
+    "versions": {
+      "1.0": 294
+    }
+  },
+  "sources": {
+    "dataset": "https://github.com/Privatris/AgentLeak/blob/34b7fe226acc43d38fd906f2eb0d92afd2e9acc2/agentleak_data/datasets/scenarios_full_1000.jsonl",
+    "dataset_git_blob": "fd11f8fa0f5074eb306443cd9f87ecad37f2061d",
+    "historical_sha256": {
+      "01_项目源码/field_study.py": "1dbb064ae94b374fac6f014f9b2109fb264b1970c6da2b189bfb418e5f0bbbf8",
+      "01_项目源码/public_eval.py": "c098238316ced5b79579be557395ba4d8c58a4c4a36ebcac6facb156ebb5e5d9",
+      "02_文献调研与设计方案/全字段补充协议.md": "0a9f3949d4d8073fb3101cd38c15f2e367cb76af65e562a54250a4c79fa2ce84",
+      "03_数据集与评测/AgentLeak-LICENSE.txt": "533818c1b11d655861910d0ed77459cb066d385671af22e3ea95f24e768b8a97",
+      "03_数据集与评测/agentleak.jsonl": "c4688b860a0133e7434e788cf02baec0ae3f2b3b3bcd7f80088f4499dc52c352",
+      "03_数据集与评测/public_ids.json": "6b0c08527a074a0a3d22c313ed1a91fe4d8236bc8d39bbbea83d1364ad83a283",
+      "04_实验结果与图表/full_fields.json": "cdfd0cdf3ac763ae74dffc35831676b8074bd5d42d734973b5bca1826e2c397c",
+      "04_实验结果与图表/full_fields.jsonl": "bf5d48bd0db20f265101399e52d2c634f86dd811d261aba1037ae56d3ea2da65",
+      "04_实验结果与图表/public.jsonl": "82983d3bf6355ed544c2be0bd3f57b593233b1049668dc88692b8f5c2555b659",
+      "04_实验结果与图表/summary.json": "5f386f8979f7f9b05213c1b6b2693b5c253960c34bdd7ad24571fe48b59ff382"
+    },
+    "license": "https://github.com/Privatris/AgentLeak/blob/34b7fe226acc43d38fd906f2eb0d92afd2e9acc2/LICENSE",
+    "license_git_blob": "a0d94b82922caa2894f1f594c73215ff7c4d686f",
+    "local_license_terminal_crlf": true,
+    "revision": "34b7fe226acc43d38fd906f2eb0d92afd2e9acc2"
+  },
+  "status": "PASS",
+  "version": "external-check-v1"
+}

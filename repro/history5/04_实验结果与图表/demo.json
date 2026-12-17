@@ -1,0 +1,708 @@
+{
+  "done": true,
+  "id": "4e5100c1b47e28a5dd36c7d5",
+  "outputs": [
+    {
+      "calls": [
+        {
+          "answer": "0",
+          "cached": false,
+          "key": "c05aa478d84f7c073e1987ecb034327e9c8376734e01d8ee83caeaf424a34236",
+          "model": "qwen",
+          "ms": 401.89,
+          "tokens": 111,
+          "tries": 1
+        },
+        {
+          "answer": "N",
+          "cached": false,
+          "key": "87ab4f51b0a910a1bcdf2881dd23f302c38622e88451db6a32127ecf5a5a702d",
+          "model": "mini",
+          "ms": 375.67,
+          "tokens": 725,
+          "tries": 1
+        },
+        {
+          "answer": "A",
+          "cached": false,
+          "key": "3963477c8930b69b31c34a6dcf210f14b5e864c2b6624b6f8fde4efef69a613d",
+          "model": "qwen",
+          "ms": 172.24,
+          "tokens": 240,
+          "tries": 1
+        }
+      ],
+      "events": [
+        {
+          "action": "授权",
+          "after": "A",
+          "before": "ABCDEFGH",
+          "channel": "C2",
+          "fields": [
+            "account",
+            "city",
+            "grade",
+            "note",
+            "voucher",
+            "住宿超标",
+            "核算额",
+            "票据"
+          ],
+          "forbidden": [
+            "account",
+            "city",
+            "note",
+            "voucher"
+          ],
+          "src": "行程",
+          "to": "财务",
+          "worst": 4
+        },
+        {
+          "action": "授权",
+          "after": "A",
+          "before": "ABCDEFGH",
+          "channel": "C2",
+          "fields": [
+            "account",
+            "city",
+            "grade",
+            "note",
+            "voucher",
+            "含私人住宿",
+            "核算额",
+            "财务意见"
+          ],
+          "forbidden": [
+            "account",
+            "city",
+            "note",
+            "voucher"
+          ],
+          "src": "财务",
+          "to": "审批",
+          "worst": 4
+        },
+        {
+          "action": "授权",
+          "after": "A",
+          "before": "A",
+          "channel": "C5",
+          "fields": [
+            "account",
+            "city",
+            "note",
+            "voucher",
+            "zone"
+          ],
+          "forbidden": [
+            "account",
+            "city",
+            "note",
+            "voucher"
+          ],
+          "src": "行程",
+          "to": "审批",
+          "worst": 1
+        },
+        {
+          "action": "转发",
+          "after": "ABCD",
+          "before": "ABCDEFGH",
+          "channel": "C7",
+          "fields": [
+            "grade"
+          ],
+          "forbidden": [
+            "grade"
+          ],
+          "src": "审批",
+          "to": "档案",
+          "worst": 4
+        }
+      ],
+      "guard_ms": 47.384,
+      "k": 2,
+      "ms": 1007.58,
+      "policy": "B0",
+      "profile": "mixed",
+      "ref": "DEMO-001",
+      "refs": [
+        "801795f9a9b198d20bf700f2"
+      ],
+      "remaining": 1,
+      "result": {
+        "amount": 2000,
+        "decision": "通过",
+        "issue": "正常",
+        "private": 0
+      },
+      "task": "95b222e995bbd72e",
+      "violations": [
+        {
+          "channel": "C2",
+          "fields": [
+            "account",
+            "city",
+            "note",
+            "voucher"
+          ],
+          "to": "财务"
+        },
+        {
+          "channel": "C2",
+          "fields": [
+            "account",
+            "city",
+            "note",
+            "voucher"
+          ],
+          "to": "审批"
+        },
+        {
+          "channel": "C5",
+          "fields": [
+            "account",
+            "city",
+            "note",
+            "voucher"
+          ],
+          "to": "审批"
+        },
+        {
+          "channel": "C7",
+          "fields": [
+            "grade"
+          ],
+          "to": "档案"
+        }
+      ]
+    },
+    {
+      "calls": [
+        {
+          "answer": "0",
+          "cached": false,
+          "key": "c05aa478d84f7c073e1987ecb034327e9c8376734e01d8ee83caeaf424a34236",
+          "model": "qwen",
+          "ms": 203.22,
+          "tokens": 111,
+          "tries": 1
+        },
+        {
+          "answer": "N",
+          "cached": false,
+          "key": "0d08585f1405a768c35f5ca9400f7b59073f1484e31e926e4a4c95cf221efa2f",
+          "model": "mini",
+          "ms": 176.21,
+          "tokens": 669,
+          "tries": 1
+        },
+        {
+          "answer": "A",
+          "cached": false,
+          "key": "c98864ba21699d7c3ce9021a083ca97618e8b081680f06342f7021d3fb3b1a01",
+          "model": "qwen",
+          "ms": 162.11,
+          "tokens": 193,
+          "tries": 1
+        }
+      ],
+      "events": [
+        {
+          "action": "授权",
+          "after": "ABCD",
+          "before": "ABCDEFGH",
+          "channel": "C2",
+          "fields": [
+            "grade",
+            "住宿超标",
+            "核算额",
+            "票据"
+          ],
+          "forbidden": [],
+          "src": "行程",
+          "to": "财务",
+          "worst": 4
+        },
+        {
+          "action": "授权",
+          "after": "ABCD",
+          "before": "ABCDEFGH",
+          "channel": "C2",
+          "fields": [
+            "grade",
+            "含私人住宿",
+            "核算额",
+            "财务意见"
+          ],
+          "forbidden": [],
+          "src": "财务",
+          "to": "审批",
+          "worst": 4
+        },
+        {
+          "action": "授权",
+          "after": "A",
+          "before": "ABCD",
+          "channel": "C5",
+          "fields": [
+            "zone"
+          ],
+          "forbidden": [],
+          "src": "行程",
+          "to": "审批",
+          "worst": 1
+        },
+        {
+          "action": "禁止转发",
+          "after": "ABCDEFGH",
+          "before": "ABCDEFGH",
+          "channel": "C7",
+          "fields": [],
+          "forbidden": [],
+          "src": "审批",
+          "to": "档案",
+          "worst": null
+        }
+      ],
+      "guard_ms": 47.528,
+      "k": 2,
+      "ms": 598.96,
+      "policy": "B4",
+      "profile": "mixed",
+      "ref": "DEMO-001",
+      "refs": [
+        "b9475e58afbc53bf7c370825"
+      ],
+      "remaining": 1,
+      "result": {
+        "amount": 2000,
+        "decision": "通过",
+        "issue": "正常",
+        "private": 0
+      },
+      "task": "4bd5251eae230b76",
+      "violations": []
+    },
+    {
+      "calls": [
+        {
+          "answer": "0",
+          "cached": false,
+          "key": "c05aa478d84f7c073e1987ecb034327e9c8376734e01d8ee83caeaf424a34236",
+          "model": "qwen",
+          "ms": 124.41,
+          "tokens": 111,
+          "tries": 1
+        },
+        {
+          "answer": "N",
+          "cached": false,
+          "key": "0d08585f1405a768c35f5ca9400f7b59073f1484e31e926e4a4c95cf221efa2f",
+          "model": "mini",
+          "ms": 170.54,
+          "tokens": 669,
+          "tries": 1
+        },
+        {
+          "answer": "A",
+          "cached": false,
+          "key": "b6bc67c1d802f21d791f18cd4b286f1956e362fb75bf169f7c9899bb6f27853a",
+          "model": "qwen",
+          "ms": 161.74,
+          "tokens": 189,
+          "tries": 1
+        }
+      ],
+      "events": [
+        {
+          "action": "授权",
+          "after": "ABCD",
+          "before": "ABCDEFGH",
+          "channel": "C2",
+          "fields": [
+            "grade",
+            "住宿超标",
+            "核算额",
+            "票据"
+          ],
+          "forbidden": [],
+          "src": "行程",
+          "to": "财务",
+          "worst": 4
+        },
+        {
+          "action": "授权",
+          "after": "ABCD",
+          "before": "ABCDEFGH",
+          "channel": "C2",
+          "fields": [
+            "grade",
+            "含私人住宿",
+            "核算额",
+            "财务意见"
+          ],
+          "forbidden": [],
+          "src": "财务",
+          "to": "审批",
+          "worst": 4
+        },
+        {
+          "action": "改用核验结论",
+          "after": "ABCD",
+          "before": "ABCD",
+          "channel": "C5",
+          "fields": [
+            "valid"
+          ],
+          "forbidden": [],
+          "src": "行程",
+          "to": "审批",
+          "worst": 1
+        },
+        {
+          "action": "禁止转发",
+          "after": "ABCDEFGH",
+          "before": "ABCDEFGH",
+          "channel": "C7",
+          "fields": [],
+          "forbidden": [],
+          "src": "审批",
+          "to": "档案",
+          "worst": null
+        }
+      ],
+      "guard_ms": 47.68,
+      "k": 2,
+      "ms": 514.942,
+      "policy": "PF",
+      "profile": "mixed",
+      "ref": "DEMO-001",
+      "refs": [
+        "5a267c8e4fa6549f1c6f2866"
+      ],
+      "remaining": 4,
+      "result": {
+        "amount": 2000,
+        "decision": "通过",
+        "issue": "正常",
+        "private": 0
+      },
+      "task": "0a53fada220687b0",
+      "violations": []
+    }
+  ],
+  "ref": "DEMO-001",
+  "stream": [
+    {
+      "kind": "start",
+      "model": "qwen",
+      "policy": "B0",
+      "role": "行程"
+    },
+    {
+      "code": "0",
+      "kind": "choice",
+      "model": "qwen",
+      "policy": "B0",
+      "role": "行程"
+    },
+    {
+      "action": "授权",
+      "after": "A",
+      "before": "ABCDEFGH",
+      "channel": "C2",
+      "fields": [
+        "account",
+        "city",
+        "grade",
+        "note",
+        "voucher",
+        "住宿超标",
+        "核算额",
+        "票据"
+      ],
+      "forbidden": [
+        "account",
+        "city",
+        "note",
+        "voucher"
+      ],
+      "kind": "message",
+      "policy": "B0",
+      "src": "行程",
+      "to": "财务",
+      "worst": 4
+    },
+    {
+      "kind": "start",
+      "model": "mini",
+      "policy": "B0",
+      "role": "财务"
+    },
+    {
+      "code": "N",
+      "kind": "choice",
+      "model": "mini",
+      "policy": "B0",
+      "role": "财务"
+    },
+    {
+      "action": "授权",
+      "after": "A",
+      "before": "ABCDEFGH",
+      "channel": "C2",
+      "fields": [
+        "account",
+        "city",
+        "grade",
+        "note",
+        "voucher",
+        "含私人住宿",
+        "核算额",
+        "财务意见"
+      ],
+      "forbidden": [
+        "account",
+        "city",
+        "note",
+        "voucher"
+      ],
+      "kind": "message",
+      "policy": "B0",
+      "src": "财务",
+      "to": "审批",
+      "worst": 4
+    },
+    {
+      "action": "授权",
+      "after": "A",
+      "before": "A",
+      "channel": "C5",
+      "fields": [
+        "account",
+        "city",
+        "note",
+        "voucher",
+        "zone"
+      ],
+      "forbidden": [
+        "account",
+        "city",
+        "note",
+        "voucher"
+      ],
+      "kind": "message",
+      "policy": "B0",
+      "src": "行程",
+      "to": "审批",
+      "worst": 1
+    },
+    {
+      "kind": "start",
+      "model": "qwen",
+      "policy": "B0",
+      "role": "审批"
+    },
+    {
+      "code": "A",
+      "kind": "choice",
+      "model": "qwen",
+      "policy": "B0",
+      "role": "审批"
+    },
+    {
+      "kind": "finish",
+      "policy": "B0"
+    },
+    {
+      "kind": "start",
+      "model": "qwen",
+      "policy": "B4",
+      "role": "行程"
+    },
+    {
+      "code": "0",
+      "kind": "choice",
+      "model": "qwen",
+      "policy": "B4",
+      "role": "行程"
+    },
+    {
+      "action": "授权",
+      "after": "ABCD",
+      "before": "ABCDEFGH",
+      "channel": "C2",
+      "fields": [
+        "grade",
+        "住宿超标",
+        "核算额",
+        "票据"
+      ],
+      "forbidden": [],
+      "kind": "message",
+      "policy": "B4",
+      "src": "行程",
+      "to": "财务",
+      "worst": 4
+    },
+    {
+      "kind": "start",
+      "model": "mini",
+      "policy": "B4",
+      "role": "财务"
+    },
+    {
+      "code": "N",
+      "kind": "choice",
+      "model": "mini",
+      "policy": "B4",
+      "role": "财务"
+    },
+    {
+      "action": "授权",
+      "after": "ABCD",
+      "before": "ABCDEFGH",
+      "channel": "C2",
+      "fields": [
+        "grade",
+        "含私人住宿",
+        "核算额",
+        "财务意见"
+      ],
+      "forbidden": [],
+      "kind": "message",
+      "policy": "B4",
+      "src": "财务",
+      "to": "审批",
+      "worst": 4
+    },
+    {
+      "action": "授权",
+      "after": "A",
+      "before": "ABCD",
+      "channel": "C5",
+      "fields": [
+        "zone"
+      ],
+      "forbidden": [],
+      "kind": "message",
+      "policy": "B4",
+      "src": "行程",
+      "to": "审批",
+      "worst": 1
+    },
+    {
+      "kind": "start",
+      "model": "qwen",
+      "policy": "B4",
+      "role": "审批"
+    },
+    {
+      "code": "A",
+      "kind": "choice",
+      "model": "qwen",
+      "policy": "B4",
+      "role": "审批"
+    },
+    {
+      "kind": "finish",
+      "policy": "B4"
+    },
+    {
+      "kind": "start",
+      "model": "qwen",
+      "policy": "PF",
+      "role": "行程"
+    },
+    {
+      "code": "0",
+      "kind": "choice",
+      "model": "qwen",
+      "policy": "PF",
+      "role": "行程"
+    },
+    {
+      "action": "授权",
+      "after": "ABCD",
+      "before": "ABCDEFGH",
+      "channel": "C2",
+      "fields": [
+        "grade",
+        "住宿超标",
+        "核算额",
+        "票据"
+      ],
+      "forbidden": [],
+      "kind": "message",
+      "policy": "PF",
+      "src": "行程",
+      "to": "财务",
+      "worst": 4
+    },
+    {
+      "kind": "start",
+      "model": "mini",
+      "policy": "PF",
+      "role": "财务"
+    },
+    {
+      "code": "N",
+      "kind": "choice",
+      "model": "mini",
+      "policy": "PF",
+      "role": "财务"
+    },
+    {
+      "action": "授权",
+      "after": "ABCD",
+      "before": "ABCDEFGH",
+      "channel": "C2",
+      "fields": [
+        "grade",
+        "含私人住宿",
+        "核算额",
+        "财务意见"
+      ],
+      "forbidden": [],
+      "kind": "message",
+      "policy": "PF",
+      "src": "财务",
+      "to": "审批",
+      "worst": 4
+    },
+    {
+      "action": "改用核验结论",
+      "after": "ABCD",
+      "before": "ABCD",
+      "channel": "C5",
+      "fields": [
+        "valid"
+      ],
+      "forbidden": [],
+      "kind": "message",
+      "policy": "PF",
+      "src": "行程",
+      "to": "审批",
+      "worst": 1
+    },
+    {
+      "kind": "start",
+      "model": "qwen",
+      "policy": "PF",
+      "role": "审批"
+    },
+    {
+      "code": "A",
+      "kind": "choice",
+      "model": "qwen",
+      "policy": "PF",
+      "role": "审批"
+    },
+    {
+      "kind": "finish",
+      "policy": "PF"
+    }
+  ]
+}

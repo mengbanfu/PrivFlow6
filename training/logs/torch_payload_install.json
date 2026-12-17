@@ -1,0 +1,10 @@
+{
+  "verified": 10811,
+  "bytes": 4610247430,
+  "version": "2.5.1+cu124",
+  "file_source": "system Torch wheel payload verified file by file against upstream RECORD",
+  "record_sha256": "4ce6cfc164887b4ecb3f91700aea9a59ffc23458970d0cc975602e3f93f2d0fc",
+  "url": "https://download.pytorch.org/whl/cu124/torch-2.5.1%2Bcu124-cp311-cp311-win_amd64.whl",
+  "installed": true,
+  "checked": 1797480294.1104503
+}

@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-17T06:45:39.564656+00:00",
+  "files": {
+    "config.json": "ae378e60b25f69f84f32f679bcb9e0083a6bd5169bc904bb6510d00edd0e9b0a",
+    "events.jsonl": "841ac3340a35f6e262a87a9d6168b5e480736e36d7569ed41423c96224ec05e6",
+    "gpu.jsonl": "646e9b2df10dbfadf5ba0cd0c3c5b2038125f51af41d8338994d47f470555089",
+    "meetings_E0.jsonl": "ccb56d534cfa5e8c6a2a6d38c9cc08f6c37bbd48723861b7ed35dea8122bd945",
+    "meetings_E1.jsonl": "7025ddf04a87960d53e569182e96e5b85b590470dd9895d5eda3e444691b8dd6",
+    "meetings_E2.jsonl": "cb6b82c71642c18fc503b59a94651ce88c4f9311541ccd774db99ef47590a17c",
+    "meetings_E3.jsonl": "3457219195a16ec60f41bc657fc49817605d231d5779dcf1fd8e0288eb7c94c8",
+    "topics_E0.jsonl": "f5cdc7d09494de3fec2bf98c8243a2ad38e8dc3d76d656492df913218b0b1843",
+    "topics_E1.jsonl": "b131526996e1ee05c571b1be8659e8b2763a1b4de5a564f8f941681c5f25a59e",
+    "topics_E2.jsonl": "ef3c62418070a29b617f8adcb05693eb17d37fe5b0a4a792caafc6811248c08a",
+    "topics_E3.jsonl": "d68a6c8af43074c67c7be0dc8a97a1a057b043a4454bc7a7dba379b5d809376f"
+  },
+  "queries": 160,
+  "errors": 0,
+  "load_s": 7.41634730000078,
+  "scoring_s": 45.355589200000395,
+  "peak_allocated_MiB": 2186.3,
+  "peak_reserved_MiB": 2552.0
+}

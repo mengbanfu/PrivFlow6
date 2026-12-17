@@ -1,0 +1,11 @@
+﻿profile,method,n,different,consistent_correct,raw_ok,needed,sent,violation,off_request,wrong_value,missed,satisfied,exact,runtime
+five_dual,model,432,24,24,432,96,90,0,0,0,6,90,426,0
+five_dual,no_veto,432,24,24,432,96,90,0,0,0,6,90,426,0
+five_dual,keywords,432,24,24,432,96,90,0,0,0,6,90,426,0
+five_dual,cap,432,24,0,144,96,266,0,176,0,6,90,250,0
+five_dual,never,432,24,8,144,96,0,0,0,0,96,0,336,0
+five,model,432,24,22,396,96,90,0,0,0,6,90,426,0
+five,no_veto,432,24,22,396,96,101,0,11,0,6,90,415,0
+five,keywords,432,24,24,432,96,90,0,0,0,6,90,426,0
+five,cap,432,24,0,144,96,266,0,176,0,6,90,250,0
+five,never,432,24,8,144,96,0,0,0,0,96,0,336,0

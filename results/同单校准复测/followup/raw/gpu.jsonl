@@ -1,0 +1,17 @@
+{"utc":"2026-12-17T07:44:17.333306+00:00","device_used_MiB":1982.0,"util_pct":11.0,"temp_C":44.0,"power_W":3.86}
+{"utc":"2026-12-17T07:44:22.414861+00:00","device_used_MiB":3753.0,"util_pct":43.0,"temp_C":44.0,"power_W":15.36}
+{"utc":"2026-12-17T07:44:27.506132+00:00","device_used_MiB":4450.0,"util_pct":100.0,"temp_C":52.0,"power_W":57.4}
+{"utc":"2026-12-17T07:44:32.604962+00:00","device_used_MiB":4444.0,"util_pct":97.0,"temp_C":56.0,"power_W":63.51}
+{"utc":"2026-12-17T07:44:37.705192+00:00","device_used_MiB":4441.0,"util_pct":96.0,"temp_C":56.0,"power_W":67.54}
+{"utc":"2026-12-17T07:44:42.781057+00:00","device_used_MiB":4441.0,"util_pct":100.0,"temp_C":55.0,"power_W":64.63}
+{"utc":"2026-12-17T07:44:47.865004+00:00","device_used_MiB":4441.0,"util_pct":100.0,"temp_C":56.0,"power_W":66.49}
+{"utc":"2026-12-17T07:44:52.972632+00:00","device_used_MiB":4441.0,"util_pct":100.0,"temp_C":57.0,"power_W":69.8}
+{"utc":"2026-12-17T07:44:58.052723+00:00","device_used_MiB":4441.0,"util_pct":95.0,"temp_C":59.0,"power_W":76.86}
+{"utc":"2026-12-17T07:45:03.145218+00:00","device_used_MiB":4441.0,"util_pct":97.0,"temp_C":56.0,"power_W":72.58}
+{"utc":"2026-12-17T07:45:08.227383+00:00","device_used_MiB":4447.0,"util_pct":97.0,"temp_C":54.0,"power_W":59.42}
+{"utc":"2026-12-17T07:45:13.297876+00:00","device_used_MiB":4441.0,"util_pct":75.0,"temp_C":55.0,"power_W":65.59}
+{"utc":"2026-12-17T07:45:18.384134+00:00","device_used_MiB":4441.0,"util_pct":99.0,"temp_C":60.0,"power_W":78.61}
+{"utc":"2026-12-17T07:45:23.459114+00:00","device_used_MiB":4442.0,"util_pct":99.0,"temp_C":59.0,"power_W":76.63}
+{"utc":"2026-12-17T07:45:28.536606+00:00","device_used_MiB":4441.0,"util_pct":75.0,"temp_C":60.0,"power_W":75.87}
+{"utc":"2026-12-17T07:45:33.621635+00:00","device_used_MiB":4441.0,"util_pct":97.0,"temp_C":60.0,"power_W":77.62}
+{"utc":"2026-12-17T07:45:38.696996+00:00","device_used_MiB":4445.0,"util_pct":99.0,"temp_C":59.0,"power_W":74.91}

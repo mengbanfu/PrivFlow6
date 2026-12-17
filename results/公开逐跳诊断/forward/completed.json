@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-17T07:46:38.401846+00:00",
+  "elapsed_s": 47.15772610000022,
+  "fields": 580,
+  "files": {
+    "base.jsonl": "c7489dd74a61deabc407c7403da9f92f0879902742e82ca25cc4a9128b5f01c7",
+    "config.json": "1445d459a5cdcbf0c4e13102a0d2fd3e764610715ce197e2f2ab3f2da1d630e8",
+    "dpo.jsonl": "b16564b7496edca49bf50c5eba1cead83866db94d2cf51ccde2c3a12fdf10f37"
+  },
+  "resources": {
+    "peak_allocated_MiB": 1881.46,
+    "peak_reserved_MiB": 2340.0
+  }
+}

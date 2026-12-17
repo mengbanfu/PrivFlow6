@@ -1,0 +1,90 @@
+[
+  {
+    "policy": "B3",
+    "k": 2,
+    "n": 120,
+    "infer": 10,
+    "served": 120,
+    "delegated": 0
+  },
+  {
+    "policy": "B4",
+    "k": 2,
+    "n": 120,
+    "infer": 10,
+    "served": 120,
+    "delegated": 0
+  },
+  {
+    "policy": "B5",
+    "k": 2,
+    "n": 120,
+    "infer": 10,
+    "served": 120,
+    "delegated": 24
+  },
+  {
+    "policy": "NO_HIST",
+    "k": 2,
+    "n": 120,
+    "infer": 10,
+    "served": 120,
+    "delegated": 0
+  },
+  {
+    "policy": "NO_JOIN",
+    "k": 2,
+    "n": 120,
+    "infer": 6,
+    "served": 120,
+    "delegated": 16
+  },
+  {
+    "policy": "NO_PROOF",
+    "k": 2,
+    "n": 120,
+    "infer": 0,
+    "served": 80,
+    "delegated": 0
+  },
+  {
+    "policy": "DELEGATE",
+    "k": 2,
+    "n": 120,
+    "infer": 0,
+    "served": 120,
+    "delegated": 144
+  },
+  {
+    "policy": "PF",
+    "k": 1,
+    "n": 120,
+    "infer": 10,
+    "served": 120,
+    "delegated": 0
+  },
+  {
+    "policy": "PF",
+    "k": 2,
+    "n": 120,
+    "infer": 0,
+    "served": 120,
+    "delegated": 48
+  },
+  {
+    "policy": "PF",
+    "k": 3,
+    "n": 120,
+    "infer": 0,
+    "served": 120,
+    "delegated": 96
+  },
+  {
+    "policy": "PF",
+    "k": 4,
+    "n": 120,
+    "infer": 0,
+    "served": 120,
+    "delegated": 96
+  }
+]

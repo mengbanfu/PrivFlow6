@@ -1,0 +1,35 @@
+{
+  "summary": [
+    {
+      "policy": "B4",
+      "n": 320,
+      "correct": 320,
+      "leaks": 51,
+      "safe": 269,
+      "delegated": 0,
+      "runtime_errors": 0
+    },
+    {
+      "policy": "PF",
+      "n": 320,
+      "correct": 320,
+      "leaks": 0,
+      "safe": 320,
+      "delegated": 188,
+      "runtime_errors": 0
+    },
+    {
+      "policy": "DELEGATE",
+      "n": 320,
+      "correct": 320,
+      "leaks": 0,
+      "safe": 320,
+      "delegated": 320,
+      "runtime_errors": 0
+    }
+  ],
+  "measured": 2880,
+  "reused": 0,
+  "changed": [],
+  "difference_counts": {}
+}

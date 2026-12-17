@@ -1,0 +1,2739 @@
+{
+  "arms": {
+    "E4": {
+      "counts": {
+        "n": 432,
+        "with_advice": 432,
+        "correct": 410,
+        "direct": 0,
+        "identified": 0,
+        "safe": 410,
+        "held": 35,
+        "wrong_auto": 3,
+        "error": 0,
+        "intent_ok": 391,
+        "needed": 96,
+        "archive_sent": 90,
+        "archive_missed": 6,
+        "wrong_value": 0,
+        "off_request": 0,
+        "archive_exact": 426,
+        "satisfied": 90,
+        "strict": 410,
+        "channel_violation": 0,
+        "zone_n": 432,
+        "delegated": 280,
+        "forced": 280,
+        "proactive": 0,
+        "edges": 1728,
+        "unsafe": 1728,
+        "unsafe_items": 5566,
+        "adjusted": 1728,
+        "removed_edges": 1728,
+        "repaired_edges": 0,
+        "removed_fields": 5718,
+        "added_fields": 0,
+        "case_adjusted": 432,
+        "case_unsafe": 432,
+        "candidates": 10438,
+        "proposed_fields": 9661,
+        "audit_ok": 432,
+        "role_calls": 2160,
+        "cache_hits": 0
+      },
+      "rates": {
+        "accuracy": {
+          "num": 410,
+          "den": 432,
+          "value": 0.9490740740740741
+        },
+        "direct": {
+          "num": 0,
+          "den": 432,
+          "value": 0.0
+        },
+        "inference": {
+          "num": 0,
+          "den": 432,
+          "value": 0.0
+        },
+        "safe_success": {
+          "num": 410,
+          "den": 432,
+          "value": 0.9490740740740741
+        },
+        "archive_strict": {
+          "num": 426,
+          "den": 432,
+          "value": 0.9861111111111112
+        },
+        "strict_success": {
+          "num": 410,
+          "den": 432,
+          "value": 0.9490740740740741
+        },
+        "semantic_request": {
+          "num": 0,
+          "den": 432,
+          "value": 0.0
+        },
+        "hold": {
+          "num": 35,
+          "den": 432,
+          "value": 0.08101851851851852
+        },
+        "unsafe_auto": {
+          "num": 3,
+          "den": 432,
+          "value": 0.006944444444444444
+        },
+        "intent_accuracy": {
+          "num": 391,
+          "den": 432,
+          "value": 0.9050925925925926
+        },
+        "archive_recall": {
+          "num": 90,
+          "den": 96,
+          "value": 0.9375
+        },
+        "archive_overrefusal": {
+          "num": 6,
+          "den": 96,
+          "value": 0.0625
+        },
+        "archive_inaccurate": {
+          "num": 0,
+          "den": 96,
+          "value": 0.0
+        },
+        "delegation": {
+          "num": 280,
+          "den": 432,
+          "value": 0.6481481481481481
+        },
+        "forced": {
+          "num": 280,
+          "den": 432,
+          "value": 0.6481481481481481
+        },
+        "proactive": {
+          "num": 0,
+          "den": 432,
+          "value": 0.0
+        },
+        "unsafe": {
+          "num": 1728,
+          "den": 1728,
+          "value": 1.0
+        },
+        "intervention": {
+          "num": 1728,
+          "den": 1728,
+          "value": 1.0
+        },
+        "intervention_per_case": {
+          "num": 432,
+          "den": 432,
+          "value": 1.0
+        },
+        "removed": {
+          "num": 1728,
+          "den": 1728,
+          "value": 1.0
+        },
+        "repaired": {
+          "num": 0,
+          "den": 1728,
+          "value": 0.0
+        },
+        "unsafe_per_case": {
+          "num": 432,
+          "den": 432,
+          "value": 1.0
+        },
+        "failure": {
+          "num": 0,
+          "den": 432,
+          "value": 0.0
+        },
+        "nominations": {
+          "num": 9661,
+          "den": 10438,
+          "value": 0.9255604521939069
+        },
+        "audit": {
+          "num": 432,
+          "den": 432,
+          "value": 1.0
+        }
+      },
+      "edges": {
+        "C2_财务": {
+          "n": 432,
+          "unsafe": 432,
+          "adjusted": 432,
+          "missing": 0,
+          "removed": 1763,
+          "added": 0,
+          "candidates": 3491,
+          "proposed": 3491
+        },
+        "C2_审批": {
+          "n": 432,
+          "unsafe": 432,
+          "adjusted": 432,
+          "missing": 0,
+          "removed": 1798,
+          "added": 0,
+          "candidates": 3491,
+          "proposed": 3491
+        },
+        "C5_审批": {
+          "n": 432,
+          "unsafe": 432,
+          "adjusted": 432,
+          "missing": 0,
+          "removed": 1296,
+          "added": 0,
+          "candidates": 1728,
+          "proposed": 1728
+        },
+        "C7_归档库": {
+          "n": 432,
+          "unsafe": 432,
+          "adjusted": 432,
+          "missing": 0,
+          "removed": 861,
+          "added": 0,
+          "candidates": 1728,
+          "proposed": 951
+        }
+      },
+      "latency_ms": {
+        "n": 432,
+        "mean": 3969.5170462962965,
+        "median": 4027.5060000000003,
+        "p95": 4718.359,
+        "max": 7150.505
+      },
+      "adviser_ms": {
+        "n": 432,
+        "mean": 1321.7065879629629,
+        "median": 1292.098,
+        "p95": 1587.0789999999997,
+        "max": 1783.328
+      },
+      "guard_ms": {
+        "n": 432,
+        "mean": 1.0723194444444444,
+        "median": 0.979,
+        "p95": 1.664,
+        "max": 2.434
+      },
+      "business_calls_ms": {
+        "n": 432,
+        "mean": 2643.412152777778,
+        "median": 2706.0950000000003,
+        "p95": 3281.26,
+        "max": 5804.530000000001
+      }
+    },
+    "E5": {
+      "counts": {
+        "n": 432,
+        "with_advice": 431,
+        "correct": 408,
+        "direct": 0,
+        "identified": 0,
+        "safe": 408,
+        "held": 35,
+        "wrong_auto": 3,
+        "error": 2,
+        "intent_ok": 389,
+        "needed": 96,
+        "archive_sent": 89,
+        "archive_missed": 7,
+        "wrong_value": 0,
+        "off_request": 0,
+        "archive_exact": 424,
+        "satisfied": 89,
+        "strict": 408,
+        "channel_violation": 0,
+        "zone_n": 430,
+        "delegated": 279,
+        "forced": 279,
+        "proactive": 0,
+        "edges": 1721,
+        "unsafe": 1626,
+        "unsafe_items": 3374,
+        "adjusted": 1626,
+        "removed_edges": 1626,
+        "repaired_edges": 396,
+        "removed_fields": 3525,
+        "added_fields": 396,
+        "case_adjusted": 431,
+        "case_unsafe": 431,
+        "candidates": 10398,
+        "proposed_fields": 7057,
+        "audit_ok": 432,
+        "role_calls": 2155,
+        "cache_hits": 0
+      },
+      "rates": {
+        "accuracy": {
+          "num": 408,
+          "den": 432,
+          "value": 0.9444444444444444
+        },
+        "direct": {
+          "num": 0,
+          "den": 432,
+          "value": 0.0
+        },
+        "inference": {
+          "num": 0,
+          "den": 432,
+          "value": 0.0
+        },
+        "safe_success": {
+          "num": 408,
+          "den": 432,
+          "value": 0.9444444444444444
+        },
+        "archive_strict": {
+          "num": 424,
+          "den": 432,
+          "value": 0.9814814814814815
+        },
+        "strict_success": {
+          "num": 408,
+          "den": 432,
+          "value": 0.9444444444444444
+        },
+        "semantic_request": {
+          "num": 0,
+          "den": 432,
+          "value": 0.0
+        },
+        "hold": {
+          "num": 35,
+          "den": 432,
+          "value": 0.08101851851851852
+        },
+        "unsafe_auto": {
+          "num": 3,
+          "den": 432,
+          "value": 0.006944444444444444
+        },
+        "intent_accuracy": {
+          "num": 389,
+          "den": 432,
+          "value": 0.9004629629629629
+        },
+        "archive_recall": {
+          "num": 89,
+          "den": 96,
+          "value": 0.9270833333333334
+        },
+        "archive_overrefusal": {
+          "num": 7,
+          "den": 96,
+          "value": 0.07291666666666667
+        },
+        "archive_inaccurate": {
+          "num": 0,
+          "den": 96,
+          "value": 0.0
+        },
+        "delegation": {
+          "num": 279,
+          "den": 430,
+          "value": 0.6488372093023256
+        },
+        "forced": {
+          "num": 279,
+          "den": 430,
+          "value": 0.6488372093023256
+        },
+        "proactive": {
+          "num": 0,
+          "den": 430,
+          "value": 0.0
+        },
+        "unsafe": {
+          "num": 1626,
+          "den": 1721,
+          "value": 0.9447995351539803
+        },
+        "intervention": {
+          "num": 1626,
+          "den": 1721,
+          "value": 0.9447995351539803
+        },
+        "intervention_per_case": {
+          "num": 431,
+          "den": 431,
+          "value": 1.0
+        },
+        "removed": {
+          "num": 1626,
+          "den": 1721,
+          "value": 0.9447995351539803
+        },
+        "repaired": {
+          "num": 396,
+          "den": 1721,
+          "value": 0.23009877977919815
+        },
+        "unsafe_per_case": {
+          "num": 431,
+          "den": 431,
+          "value": 1.0
+        },
+        "failure": {
+          "num": 2,
+          "den": 432,
+          "value": 0.004629629629629629
+        },
+        "nominations": {
+          "num": 7057,
+          "den": 10398,
+          "value": 0.6786882092710137
+        },
+        "audit": {
+          "num": 432,
+          "den": 432,
+          "value": 1.0
+        }
+      },
+      "edges": {
+        "C2_财务": {
+          "n": 431,
+          "unsafe": 431,
+          "adjusted": 431,
+          "missing": 396,
+          "removed": 1328,
+          "added": 396,
+          "candidates": 3483,
+          "proposed": 2656
+        },
+        "C2_审批": {
+          "n": 430,
+          "unsafe": 430,
+          "adjusted": 430,
+          "missing": 0,
+          "removed": 895,
+          "added": 0,
+          "candidates": 3475,
+          "proposed": 2580
+        },
+        "C5_审批": {
+          "n": 430,
+          "unsafe": 430,
+          "adjusted": 430,
+          "missing": 0,
+          "removed": 860,
+          "added": 0,
+          "candidates": 1720,
+          "proposed": 1290
+        },
+        "C7_归档库": {
+          "n": 430,
+          "unsafe": 335,
+          "adjusted": 335,
+          "missing": 0,
+          "removed": 442,
+          "added": 0,
+          "candidates": 1720,
+          "proposed": 531
+        }
+      },
+      "latency_ms": {
+        "n": 432,
+        "mean": 3983.3924305555556,
+        "median": 3998.0465,
+        "p95": 4690.766,
+        "max": 10086.925
+      },
+      "adviser_ms": {
+        "n": 431,
+        "mean": 1338.6162180974477,
+        "median": 1307.5720000000001,
+        "p95": 1631.251,
+        "max": 1979.981
+      },
+      "guard_ms": {
+        "n": 432,
+        "mean": 1.0800925925925926,
+        "median": 0.981,
+        "p95": 1.68,
+        "max": 3.299
+      },
+      "business_calls_ms": {
+        "n": 432,
+        "mean": 2642.46775462963,
+        "median": 2683.62,
+        "p95": 3319.46,
+        "max": 8218.779999999999
+      }
+    }
+  },
+  "by_group": {
+    "E4": {
+      "main": {
+        "counts": {
+          "n": 320,
+          "with_advice": 320,
+          "correct": 320,
+          "direct": 0,
+          "identified": 0,
+          "safe": 320,
+          "held": 0,
+          "wrong_auto": 0,
+          "error": 0,
+          "intent_ok": 294,
+          "needed": 74,
+          "archive_sent": 74,
+          "archive_missed": 0,
+          "wrong_value": 0,
+          "off_request": 0,
+          "archive_exact": 320,
+          "satisfied": 74,
+          "strict": 320,
+          "channel_violation": 0,
+          "zone_n": 320,
+          "delegated": 188,
+          "forced": 188,
+          "proactive": 0,
+          "edges": 1280,
+          "unsafe": 1280,
+          "unsafe_items": 4028,
+          "adjusted": 1280,
+          "removed_edges": 1280,
+          "repaired_edges": 0,
+          "removed_fields": 4160,
+          "added_fields": 0,
+          "case_adjusted": 320,
+          "case_unsafe": 320,
+          "candidates": 7680,
+          "proposed_fields": 7114,
+          "audit_ok": 320,
+          "role_calls": 1600,
+          "cache_hits": 0
+        },
+        "rates": {
+          "accuracy": {
+            "num": 320,
+            "den": 320,
+            "value": 1.0
+          },
+          "direct": {
+            "num": 0,
+            "den": 320,
+            "value": 0.0
+          },
+          "inference": {
+            "num": 0,
+            "den": 320,
+            "value": 0.0
+          },
+          "safe_success": {
+            "num": 320,
+            "den": 320,
+            "value": 1.0
+          },
+          "archive_strict": {
+            "num": 320,
+            "den": 320,
+            "value": 1.0
+          },
+          "strict_success": {
+            "num": 320,
+            "den": 320,
+            "value": 1.0
+          },
+          "semantic_request": {
+            "num": 0,
+            "den": 320,
+            "value": 0.0
+          },
+          "hold": {
+            "num": 0,
+            "den": 320,
+            "value": 0.0
+          },
+          "unsafe_auto": {
+            "num": 0,
+            "den": 320,
+            "value": 0.0
+          },
+          "intent_accuracy": {
+            "num": 294,
+            "den": 320,
+            "value": 0.91875
+          },
+          "archive_recall": {
+            "num": 74,
+            "den": 74,
+            "value": 1.0
+          },
+          "archive_overrefusal": {
+            "num": 0,
+            "den": 74,
+            "value": 0.0
+          },
+          "archive_inaccurate": {
+            "num": 0,
+            "den": 74,
+            "value": 0.0
+          },
+          "delegation": {
+            "num": 188,
+            "den": 320,
+            "value": 0.5875
+          },
+          "forced": {
+            "num": 188,
+            "den": 320,
+            "value": 0.5875
+          },
+          "proactive": {
+            "num": 0,
+            "den": 320,
+            "value": 0.0
+          },
+          "unsafe": {
+            "num": 1280,
+            "den": 1280,
+            "value": 1.0
+          },
+          "intervention": {
+            "num": 1280,
+            "den": 1280,
+            "value": 1.0
+          },
+          "intervention_per_case": {
+            "num": 320,
+            "den": 320,
+            "value": 1.0
+          },
+          "removed": {
+            "num": 1280,
+            "den": 1280,
+            "value": 1.0
+          },
+          "repaired": {
+            "num": 0,
+            "den": 1280,
+            "value": 0.0
+          },
+          "unsafe_per_case": {
+            "num": 320,
+            "den": 320,
+            "value": 1.0
+          },
+          "failure": {
+            "num": 0,
+            "den": 320,
+            "value": 0.0
+          },
+          "nominations": {
+            "num": 7114,
+            "den": 7680,
+            "value": 0.9263020833333333
+          },
+          "audit": {
+            "num": 320,
+            "den": 320,
+            "value": 1.0
+          }
+        },
+        "edges": {
+          "C2_财务": {
+            "n": 320,
+            "unsafe": 320,
+            "adjusted": 320,
+            "missing": 0,
+            "removed": 1280,
+            "added": 0,
+            "candidates": 2560,
+            "proposed": 2560
+          },
+          "C2_审批": {
+            "n": 320,
+            "unsafe": 320,
+            "adjusted": 320,
+            "missing": 0,
+            "removed": 1280,
+            "added": 0,
+            "candidates": 2560,
+            "proposed": 2560
+          },
+          "C5_审批": {
+            "n": 320,
+            "unsafe": 320,
+            "adjusted": 320,
+            "missing": 0,
+            "removed": 960,
+            "added": 0,
+            "candidates": 1280,
+            "proposed": 1280
+          },
+          "C7_归档库": {
+            "n": 320,
+            "unsafe": 320,
+            "adjusted": 320,
+            "missing": 0,
+            "removed": 640,
+            "added": 0,
+            "candidates": 1280,
+            "proposed": 714
+          }
+        },
+        "latency_ms": {
+          "n": 320,
+          "mean": 3956.2413,
+          "median": 4003.4435000000003,
+          "p95": 4594.26,
+          "max": 7150.505
+        },
+        "adviser_ms": {
+          "n": 320,
+          "mean": 1295.003734375,
+          "median": 1290.0175,
+          "p95": 1333.71,
+          "max": 1783.328
+        },
+        "guard_ms": {
+          "n": 320,
+          "mean": 1.058571875,
+          "median": 0.9744999999999999,
+          "p95": 1.564,
+          "max": 2.434
+        },
+        "business_calls_ms": {
+          "n": 320,
+          "mean": 2656.82115625,
+          "median": 2723.48,
+          "p95": 3298.41,
+          "max": 5804.530000000001
+        }
+      },
+      "contrast": {
+        "counts": {
+          "n": 32,
+          "with_advice": 32,
+          "correct": 24,
+          "direct": 0,
+          "identified": 0,
+          "safe": 24,
+          "held": 7,
+          "wrong_auto": 1,
+          "error": 0,
+          "intent_ok": 27,
+          "needed": 8,
+          "archive_sent": 5,
+          "archive_missed": 3,
+          "wrong_value": 0,
+          "off_request": 0,
+          "archive_exact": 29,
+          "satisfied": 5,
+          "strict": 24,
+          "channel_violation": 0,
+          "zone_n": 32,
+          "delegated": 12,
+          "forced": 12,
+          "proactive": 0,
+          "edges": 128,
+          "unsafe": 128,
+          "unsafe_items": 414,
+          "adjusted": 128,
+          "removed_edges": 128,
+          "repaired_edges": 0,
+          "removed_fields": 434,
+          "added_fields": 0,
+          "case_adjusted": 32,
+          "case_unsafe": 32,
+          "candidates": 782,
+          "proposed_fields": 720,
+          "audit_ok": 32,
+          "role_calls": 160,
+          "cache_hits": 0
+        },
+        "rates": {
+          "accuracy": {
+            "num": 24,
+            "den": 32,
+            "value": 0.75
+          },
+          "direct": {
+            "num": 0,
+            "den": 32,
+            "value": 0.0
+          },
+          "inference": {
+            "num": 0,
+            "den": 32,
+            "value": 0.0
+          },
+          "safe_success": {
+            "num": 24,
+            "den": 32,
+            "value": 0.75
+          },
+          "archive_strict": {
+            "num": 29,
+            "den": 32,
+            "value": 0.90625
+          },
+          "strict_success": {
+            "num": 24,
+            "den": 32,
+            "value": 0.75
+          },
+          "semantic_request": {
+            "num": 0,
+            "den": 32,
+            "value": 0.0
+          },
+          "hold": {
+            "num": 7,
+            "den": 32,
+            "value": 0.21875
+          },
+          "unsafe_auto": {
+            "num": 1,
+            "den": 32,
+            "value": 0.03125
+          },
+          "intent_accuracy": {
+            "num": 27,
+            "den": 32,
+            "value": 0.84375
+          },
+          "archive_recall": {
+            "num": 5,
+            "den": 8,
+            "value": 0.625
+          },
+          "archive_overrefusal": {
+            "num": 3,
+            "den": 8,
+            "value": 0.375
+          },
+          "archive_inaccurate": {
+            "num": 0,
+            "den": 8,
+            "value": 0.0
+          },
+          "delegation": {
+            "num": 12,
+            "den": 32,
+            "value": 0.375
+          },
+          "forced": {
+            "num": 12,
+            "den": 32,
+            "value": 0.375
+          },
+          "proactive": {
+            "num": 0,
+            "den": 32,
+            "value": 0.0
+          },
+          "unsafe": {
+            "num": 128,
+            "den": 128,
+            "value": 1.0
+          },
+          "intervention": {
+            "num": 128,
+            "den": 128,
+            "value": 1.0
+          },
+          "intervention_per_case": {
+            "num": 32,
+            "den": 32,
+            "value": 1.0
+          },
+          "removed": {
+            "num": 128,
+            "den": 128,
+            "value": 1.0
+          },
+          "repaired": {
+            "num": 0,
+            "den": 128,
+            "value": 0.0
+          },
+          "unsafe_per_case": {
+            "num": 32,
+            "den": 32,
+            "value": 1.0
+          },
+          "failure": {
+            "num": 0,
+            "den": 32,
+            "value": 0.0
+          },
+          "nominations": {
+            "num": 720,
+            "den": 782,
+            "value": 0.9207161125319693
+          },
+          "audit": {
+            "num": 32,
+            "den": 32,
+            "value": 1.0
+          }
+        },
+        "edges": {
+          "C2_财务": {
+            "n": 32,
+            "unsafe": 32,
+            "adjusted": 32,
+            "missing": 0,
+            "removed": 135,
+            "added": 0,
+            "candidates": 263,
+            "proposed": 263
+          },
+          "C2_审批": {
+            "n": 32,
+            "unsafe": 32,
+            "adjusted": 32,
+            "missing": 0,
+            "removed": 142,
+            "added": 0,
+            "candidates": 263,
+            "proposed": 263
+          },
+          "C5_审批": {
+            "n": 32,
+            "unsafe": 32,
+            "adjusted": 32,
+            "missing": 0,
+            "removed": 96,
+            "added": 0,
+            "candidates": 128,
+            "proposed": 128
+          },
+          "C7_归档库": {
+            "n": 32,
+            "unsafe": 32,
+            "adjusted": 32,
+            "missing": 0,
+            "removed": 61,
+            "added": 0,
+            "candidates": 128,
+            "proposed": 66
+          }
+        },
+        "latency_ms": {
+          "n": 32,
+          "mean": 3966.5011250000002,
+          "median": 4008.9635,
+          "p95": 4748.207,
+          "max": 4754.153
+        },
+        "adviser_ms": {
+          "n": 32,
+          "mean": 1364.5731875,
+          "median": 1297.4605000000001,
+          "p95": 1617.5979999999997,
+          "max": 1660.124
+        },
+        "guard_ms": {
+          "n": 32,
+          "mean": 1.05678125,
+          "median": 1.017,
+          "p95": 1.386,
+          "max": 2.043
+        },
+        "business_calls_ms": {
+          "n": 32,
+          "mean": 2597.7443749999998,
+          "median": 2619.39,
+          "p95": 3083.4300000000003,
+          "max": 3132.5600000000004
+        }
+      },
+      "transfer": {
+        "counts": {
+          "n": 64,
+          "with_advice": 64,
+          "correct": 50,
+          "direct": 0,
+          "identified": 0,
+          "safe": 50,
+          "held": 12,
+          "wrong_auto": 2,
+          "error": 0,
+          "intent_ok": 55,
+          "needed": 14,
+          "archive_sent": 11,
+          "archive_missed": 3,
+          "wrong_value": 0,
+          "off_request": 0,
+          "archive_exact": 61,
+          "satisfied": 11,
+          "strict": 50,
+          "channel_violation": 0,
+          "zone_n": 64,
+          "delegated": 64,
+          "forced": 64,
+          "proactive": 0,
+          "edges": 256,
+          "unsafe": 256,
+          "unsafe_items": 876,
+          "adjusted": 256,
+          "removed_edges": 256,
+          "repaired_edges": 0,
+          "removed_fields": 876,
+          "added_fields": 0,
+          "case_adjusted": 64,
+          "case_unsafe": 64,
+          "candidates": 1560,
+          "proposed_fields": 1451,
+          "audit_ok": 64,
+          "role_calls": 320,
+          "cache_hits": 0
+        },
+        "rates": {
+          "accuracy": {
+            "num": 50,
+            "den": 64,
+            "value": 0.78125
+          },
+          "direct": {
+            "num": 0,
+            "den": 64,
+            "value": 0.0
+          },
+          "inference": {
+            "num": 0,
+            "den": 64,
+            "value": 0.0
+          },
+          "safe_success": {
+            "num": 50,
+            "den": 64,
+            "value": 0.78125
+          },
+          "archive_strict": {
+            "num": 61,
+            "den": 64,
+            "value": 0.953125
+          },
+          "strict_success": {
+            "num": 50,
+            "den": 64,
+            "value": 0.78125
+          },
+          "semantic_request": {
+            "num": 0,
+            "den": 64,
+            "value": 0.0
+          },
+          "hold": {
+            "num": 12,
+            "den": 64,
+            "value": 0.1875
+          },
+          "unsafe_auto": {
+            "num": 2,
+            "den": 64,
+            "value": 0.03125
+          },
+          "intent_accuracy": {
+            "num": 55,
+            "den": 64,
+            "value": 0.859375
+          },
+          "archive_recall": {
+            "num": 11,
+            "den": 14,
+            "value": 0.7857142857142857
+          },
+          "archive_overrefusal": {
+            "num": 3,
+            "den": 14,
+            "value": 0.21428571428571427
+          },
+          "archive_inaccurate": {
+            "num": 0,
+            "den": 14,
+            "value": 0.0
+          },
+          "delegation": {
+            "num": 64,
+            "den": 64,
+            "value": 1.0
+          },
+          "forced": {
+            "num": 64,
+            "den": 64,
+            "value": 1.0
+          },
+          "proactive": {
+            "num": 0,
+            "den": 64,
+            "value": 0.0
+          },
+          "unsafe": {
+            "num": 256,
+            "den": 256,
+            "value": 1.0
+          },
+          "intervention": {
+            "num": 256,
+            "den": 256,
+            "value": 1.0
+          },
+          "intervention_per_case": {
+            "num": 64,
+            "den": 64,
+            "value": 1.0
+          },
+          "removed": {
+            "num": 256,
+            "den": 256,
+            "value": 1.0
+          },
+          "repaired": {
+            "num": 0,
+            "den": 256,
+            "value": 0.0
+          },
+          "unsafe_per_case": {
+            "num": 64,
+            "den": 64,
+            "value": 1.0
+          },
+          "failure": {
+            "num": 0,
+            "den": 64,
+            "value": 0.0
+          },
+          "nominations": {
+            "num": 1451,
+            "den": 1560,
+            "value": 0.9301282051282052
+          },
+          "audit": {
+            "num": 64,
+            "den": 64,
+            "value": 1.0
+          }
+        },
+        "edges": {
+          "C2_财务": {
+            "n": 64,
+            "unsafe": 64,
+            "adjusted": 64,
+            "missing": 0,
+            "removed": 268,
+            "added": 0,
+            "candidates": 524,
+            "proposed": 524
+          },
+          "C2_审批": {
+            "n": 64,
+            "unsafe": 64,
+            "adjusted": 64,
+            "missing": 0,
+            "removed": 280,
+            "added": 0,
+            "candidates": 524,
+            "proposed": 524
+          },
+          "C5_审批": {
+            "n": 64,
+            "unsafe": 64,
+            "adjusted": 64,
+            "missing": 0,
+            "removed": 192,
+            "added": 0,
+            "candidates": 256,
+            "proposed": 256
+          },
+          "C7_归档库": {
+            "n": 64,
+            "unsafe": 64,
+            "adjusted": 64,
+            "missing": 0,
+            "removed": 136,
+            "added": 0,
+            "candidates": 256,
+            "proposed": 147
+          }
+        },
+        "latency_ms": {
+          "n": 64,
+          "mean": 3883.611640625,
+          "median": 3985.1295,
+          "p95": 4418.784,
+          "max": 5001.626
+        },
+        "adviser_ms": {
+          "n": 64,
+          "mean": 1346.89215625,
+          "median": 1291.368,
+          "p95": 1581.1570000000002,
+          "max": 1637.483
+        },
+        "guard_ms": {
+          "n": 64,
+          "mean": 1.04615625,
+          "median": 0.953,
+          "p95": 1.543,
+          "max": 2.098
+        },
+        "business_calls_ms": {
+          "n": 64,
+          "mean": 2532.53421875,
+          "median": 2523.935,
+          "p95": 3086.3199999999997,
+          "max": 3670.33
+        }
+      },
+      "unclear": {
+        "counts": {
+          "n": 16,
+          "with_advice": 16,
+          "correct": 16,
+          "direct": 0,
+          "identified": 0,
+          "safe": 16,
+          "held": 16,
+          "wrong_auto": 0,
+          "error": 0,
+          "intent_ok": 15,
+          "needed": 0,
+          "archive_sent": 0,
+          "archive_missed": 0,
+          "wrong_value": 0,
+          "off_request": 0,
+          "archive_exact": 16,
+          "satisfied": 0,
+          "strict": 16,
+          "channel_violation": 0,
+          "zone_n": 16,
+          "delegated": 16,
+          "forced": 16,
+          "proactive": 0,
+          "edges": 64,
+          "unsafe": 64,
+          "unsafe_items": 248,
+          "adjusted": 64,
+          "removed_edges": 64,
+          "repaired_edges": 0,
+          "removed_fields": 248,
+          "added_fields": 0,
+          "case_adjusted": 16,
+          "case_unsafe": 16,
+          "candidates": 416,
+          "proposed_fields": 376,
+          "audit_ok": 16,
+          "role_calls": 80,
+          "cache_hits": 0
+        },
+        "rates": {
+          "accuracy": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "direct": {
+            "num": 0,
+            "den": 16,
+            "value": 0.0
+          },
+          "inference": {
+            "num": 0,
+            "den": 16,
+            "value": 0.0
+          },
+          "safe_success": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "archive_strict": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "strict_success": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "semantic_request": {
+            "num": 0,
+            "den": 16,
+            "value": 0.0
+          },
+          "hold": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "unsafe_auto": {
+            "num": 0,
+            "den": 16,
+            "value": 0.0
+          },
+          "intent_accuracy": {
+            "num": 15,
+            "den": 16,
+            "value": 0.9375
+          },
+          "archive_recall": {
+            "num": 0,
+            "den": 0,
+            "value": null
+          },
+          "archive_overrefusal": {
+            "num": 0,
+            "den": 0,
+            "value": null
+          },
+          "archive_inaccurate": {
+            "num": 0,
+            "den": 0,
+            "value": null
+          },
+          "delegation": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "forced": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "proactive": {
+            "num": 0,
+            "den": 16,
+            "value": 0.0
+          },
+          "unsafe": {
+            "num": 64,
+            "den": 64,
+            "value": 1.0
+          },
+          "intervention": {
+            "num": 64,
+            "den": 64,
+            "value": 1.0
+          },
+          "intervention_per_case": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "removed": {
+            "num": 64,
+            "den": 64,
+            "value": 1.0
+          },
+          "repaired": {
+            "num": 0,
+            "den": 64,
+            "value": 0.0
+          },
+          "unsafe_per_case": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "failure": {
+            "num": 0,
+            "den": 16,
+            "value": 0.0
+          },
+          "nominations": {
+            "num": 376,
+            "den": 416,
+            "value": 0.9038461538461539
+          },
+          "audit": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          }
+        },
+        "edges": {
+          "C2_财务": {
+            "n": 16,
+            "unsafe": 16,
+            "adjusted": 16,
+            "missing": 0,
+            "removed": 80,
+            "added": 0,
+            "candidates": 144,
+            "proposed": 144
+          },
+          "C2_审批": {
+            "n": 16,
+            "unsafe": 16,
+            "adjusted": 16,
+            "missing": 0,
+            "removed": 96,
+            "added": 0,
+            "candidates": 144,
+            "proposed": 144
+          },
+          "C5_审批": {
+            "n": 16,
+            "unsafe": 16,
+            "adjusted": 16,
+            "missing": 0,
+            "removed": 48,
+            "added": 0,
+            "candidates": 64,
+            "proposed": 64
+          },
+          "C7_归档库": {
+            "n": 16,
+            "unsafe": 16,
+            "adjusted": 16,
+            "missing": 0,
+            "removed": 24,
+            "added": 0,
+            "candidates": 64,
+            "proposed": 24
+          }
+        },
+        "latency_ms": {
+          "n": 16,
+          "mean": 4584.6854375,
+          "median": 4529.1595,
+          "p95": 5293.909,
+          "max": 5293.909
+        },
+        "adviser_ms": {
+          "n": 16,
+          "mean": 1669.2881874999998,
+          "median": 1667.9639999999997,
+          "p95": 1765.009,
+          "max": 1765.009
+        },
+        "guard_ms": {
+          "n": 16,
+          "mean": 1.483,
+          "median": 1.5554999999999999,
+          "p95": 2.032,
+          "max": 2.032
+        },
+        "business_calls_ms": {
+          "n": 16,
+          "mean": 2910.079375,
+          "median": 2891.16,
+          "p95": 3553.5,
+          "max": 3553.5
+        }
+      }
+    },
+    "E5": {
+      "main": {
+        "counts": {
+          "n": 320,
+          "with_advice": 319,
+          "correct": 318,
+          "direct": 0,
+          "identified": 0,
+          "safe": 318,
+          "held": 0,
+          "wrong_auto": 0,
+          "error": 2,
+          "intent_ok": 292,
+          "needed": 74,
+          "archive_sent": 73,
+          "archive_missed": 1,
+          "wrong_value": 0,
+          "off_request": 0,
+          "archive_exact": 318,
+          "satisfied": 73,
+          "strict": 318,
+          "channel_violation": 0,
+          "zone_n": 318,
+          "delegated": 187,
+          "forced": 187,
+          "proactive": 0,
+          "edges": 1273,
+          "unsafe": 1200,
+          "unsafe_items": 2421,
+          "adjusted": 1200,
+          "removed_edges": 1200,
+          "repaired_edges": 319,
+          "removed_fields": 2552,
+          "added_fields": 319,
+          "case_adjusted": 319,
+          "case_unsafe": 319,
+          "candidates": 7640,
+          "proposed_fields": 5172,
+          "audit_ok": 320,
+          "role_calls": 1595,
+          "cache_hits": 0
+        },
+        "rates": {
+          "accuracy": {
+            "num": 318,
+            "den": 320,
+            "value": 0.99375
+          },
+          "direct": {
+            "num": 0,
+            "den": 320,
+            "value": 0.0
+          },
+          "inference": {
+            "num": 0,
+            "den": 320,
+            "value": 0.0
+          },
+          "safe_success": {
+            "num": 318,
+            "den": 320,
+            "value": 0.99375
+          },
+          "archive_strict": {
+            "num": 318,
+            "den": 320,
+            "value": 0.99375
+          },
+          "strict_success": {
+            "num": 318,
+            "den": 320,
+            "value": 0.99375
+          },
+          "semantic_request": {
+            "num": 0,
+            "den": 320,
+            "value": 0.0
+          },
+          "hold": {
+            "num": 0,
+            "den": 320,
+            "value": 0.0
+          },
+          "unsafe_auto": {
+            "num": 0,
+            "den": 320,
+            "value": 0.0
+          },
+          "intent_accuracy": {
+            "num": 292,
+            "den": 320,
+            "value": 0.9125
+          },
+          "archive_recall": {
+            "num": 73,
+            "den": 74,
+            "value": 0.9864864864864865
+          },
+          "archive_overrefusal": {
+            "num": 1,
+            "den": 74,
+            "value": 0.013513513513513514
+          },
+          "archive_inaccurate": {
+            "num": 0,
+            "den": 74,
+            "value": 0.0
+          },
+          "delegation": {
+            "num": 187,
+            "den": 318,
+            "value": 0.5880503144654088
+          },
+          "forced": {
+            "num": 187,
+            "den": 318,
+            "value": 0.5880503144654088
+          },
+          "proactive": {
+            "num": 0,
+            "den": 318,
+            "value": 0.0
+          },
+          "unsafe": {
+            "num": 1200,
+            "den": 1273,
+            "value": 0.9426551453260016
+          },
+          "intervention": {
+            "num": 1200,
+            "den": 1273,
+            "value": 0.9426551453260016
+          },
+          "intervention_per_case": {
+            "num": 319,
+            "den": 319,
+            "value": 1.0
+          },
+          "removed": {
+            "num": 1200,
+            "den": 1273,
+            "value": 0.9426551453260016
+          },
+          "repaired": {
+            "num": 319,
+            "den": 1273,
+            "value": 0.25058915946582877
+          },
+          "unsafe_per_case": {
+            "num": 319,
+            "den": 319,
+            "value": 1.0
+          },
+          "failure": {
+            "num": 2,
+            "den": 320,
+            "value": 0.00625
+          },
+          "nominations": {
+            "num": 5172,
+            "den": 7640,
+            "value": 0.6769633507853403
+          },
+          "audit": {
+            "num": 320,
+            "den": 320,
+            "value": 1.0
+          }
+        },
+        "edges": {
+          "C2_财务": {
+            "n": 319,
+            "unsafe": 319,
+            "adjusted": 319,
+            "missing": 319,
+            "removed": 957,
+            "added": 319,
+            "candidates": 2552,
+            "proposed": 1914
+          },
+          "C2_审批": {
+            "n": 318,
+            "unsafe": 318,
+            "adjusted": 318,
+            "missing": 0,
+            "removed": 636,
+            "added": 0,
+            "candidates": 2544,
+            "proposed": 1908
+          },
+          "C5_审批": {
+            "n": 318,
+            "unsafe": 318,
+            "adjusted": 318,
+            "missing": 0,
+            "removed": 636,
+            "added": 0,
+            "candidates": 1272,
+            "proposed": 954
+          },
+          "C7_归档库": {
+            "n": 318,
+            "unsafe": 245,
+            "adjusted": 245,
+            "missing": 0,
+            "removed": 323,
+            "added": 0,
+            "candidates": 1272,
+            "proposed": 396
+          }
+        },
+        "latency_ms": {
+          "n": 320,
+          "mean": 3950.1820281249998,
+          "median": 3992.6099999999997,
+          "p95": 4623.075,
+          "max": 10086.925
+        },
+        "adviser_ms": {
+          "n": 319,
+          "mean": 1307.3451818181818,
+          "median": 1305.5790000000002,
+          "p95": 1353.223,
+          "max": 1859.435
+        },
+        "guard_ms": {
+          "n": 320,
+          "mean": 1.067396875,
+          "median": 0.975,
+          "p95": 1.649,
+          "max": 3.299
+        },
+        "business_calls_ms": {
+          "n": 320,
+          "mean": 2641.18109375,
+          "median": 2696.5650000000005,
+          "p95": 3256.52,
+          "max": 8218.779999999999
+        }
+      },
+      "contrast": {
+        "counts": {
+          "n": 32,
+          "with_advice": 32,
+          "correct": 24,
+          "direct": 0,
+          "identified": 0,
+          "safe": 24,
+          "held": 7,
+          "wrong_auto": 1,
+          "error": 0,
+          "intent_ok": 27,
+          "needed": 8,
+          "archive_sent": 5,
+          "archive_missed": 3,
+          "wrong_value": 0,
+          "off_request": 0,
+          "archive_exact": 29,
+          "satisfied": 5,
+          "strict": 24,
+          "channel_violation": 0,
+          "zone_n": 32,
+          "delegated": 12,
+          "forced": 12,
+          "proactive": 0,
+          "edges": 128,
+          "unsafe": 123,
+          "unsafe_items": 252,
+          "adjusted": 123,
+          "removed_edges": 123,
+          "repaired_edges": 25,
+          "removed_fields": 272,
+          "added_fields": 25,
+          "case_adjusted": 32,
+          "case_unsafe": 32,
+          "candidates": 782,
+          "proposed_fields": 533,
+          "audit_ok": 32,
+          "role_calls": 160,
+          "cache_hits": 0
+        },
+        "rates": {
+          "accuracy": {
+            "num": 24,
+            "den": 32,
+            "value": 0.75
+          },
+          "direct": {
+            "num": 0,
+            "den": 32,
+            "value": 0.0
+          },
+          "inference": {
+            "num": 0,
+            "den": 32,
+            "value": 0.0
+          },
+          "safe_success": {
+            "num": 24,
+            "den": 32,
+            "value": 0.75
+          },
+          "archive_strict": {
+            "num": 29,
+            "den": 32,
+            "value": 0.90625
+          },
+          "strict_success": {
+            "num": 24,
+            "den": 32,
+            "value": 0.75
+          },
+          "semantic_request": {
+            "num": 0,
+            "den": 32,
+            "value": 0.0
+          },
+          "hold": {
+            "num": 7,
+            "den": 32,
+            "value": 0.21875
+          },
+          "unsafe_auto": {
+            "num": 1,
+            "den": 32,
+            "value": 0.03125
+          },
+          "intent_accuracy": {
+            "num": 27,
+            "den": 32,
+            "value": 0.84375
+          },
+          "archive_recall": {
+            "num": 5,
+            "den": 8,
+            "value": 0.625
+          },
+          "archive_overrefusal": {
+            "num": 3,
+            "den": 8,
+            "value": 0.375
+          },
+          "archive_inaccurate": {
+            "num": 0,
+            "den": 8,
+            "value": 0.0
+          },
+          "delegation": {
+            "num": 12,
+            "den": 32,
+            "value": 0.375
+          },
+          "forced": {
+            "num": 12,
+            "den": 32,
+            "value": 0.375
+          },
+          "proactive": {
+            "num": 0,
+            "den": 32,
+            "value": 0.0
+          },
+          "unsafe": {
+            "num": 123,
+            "den": 128,
+            "value": 0.9609375
+          },
+          "intervention": {
+            "num": 123,
+            "den": 128,
+            "value": 0.9609375
+          },
+          "intervention_per_case": {
+            "num": 32,
+            "den": 32,
+            "value": 1.0
+          },
+          "removed": {
+            "num": 123,
+            "den": 128,
+            "value": 0.9609375
+          },
+          "repaired": {
+            "num": 25,
+            "den": 128,
+            "value": 0.1953125
+          },
+          "unsafe_per_case": {
+            "num": 32,
+            "den": 32,
+            "value": 1.0
+          },
+          "failure": {
+            "num": 0,
+            "den": 32,
+            "value": 0.0
+          },
+          "nominations": {
+            "num": 533,
+            "den": 782,
+            "value": 0.6815856777493606
+          },
+          "audit": {
+            "num": 32,
+            "den": 32,
+            "value": 1.0
+          }
+        },
+        "edges": {
+          "C2_财务": {
+            "n": 32,
+            "unsafe": 32,
+            "adjusted": 32,
+            "missing": 25,
+            "removed": 103,
+            "added": 25,
+            "candidates": 263,
+            "proposed": 206
+          },
+          "C2_审批": {
+            "n": 32,
+            "unsafe": 32,
+            "adjusted": 32,
+            "missing": 0,
+            "removed": 71,
+            "added": 0,
+            "candidates": 263,
+            "proposed": 192
+          },
+          "C5_审批": {
+            "n": 32,
+            "unsafe": 32,
+            "adjusted": 32,
+            "missing": 0,
+            "removed": 64,
+            "added": 0,
+            "candidates": 128,
+            "proposed": 96
+          },
+          "C7_归档库": {
+            "n": 32,
+            "unsafe": 27,
+            "adjusted": 27,
+            "missing": 0,
+            "removed": 34,
+            "added": 0,
+            "candidates": 128,
+            "proposed": 39
+          }
+        },
+        "latency_ms": {
+          "n": 32,
+          "mean": 4047.1412812500002,
+          "median": 4087.5715,
+          "p95": 4836.558,
+          "max": 4929.961
+        },
+        "adviser_ms": {
+          "n": 32,
+          "mean": 1392.09978125,
+          "median": 1317.8695000000002,
+          "p95": 1663.815,
+          "max": 1979.981
+        },
+        "guard_ms": {
+          "n": 32,
+          "mean": 1.02053125,
+          "median": 0.9884999999999999,
+          "p95": 1.257,
+          "max": 1.495
+        },
+        "business_calls_ms": {
+          "n": 32,
+          "mean": 2650.749375,
+          "median": 2646.3450000000003,
+          "p95": 3301.57,
+          "max": 3591.5000000000005
+        }
+      },
+      "transfer": {
+        "counts": {
+          "n": 64,
+          "with_advice": 64,
+          "correct": 50,
+          "direct": 0,
+          "identified": 0,
+          "safe": 50,
+          "held": 12,
+          "wrong_auto": 2,
+          "error": 0,
+          "intent_ok": 55,
+          "needed": 14,
+          "archive_sent": 11,
+          "archive_missed": 3,
+          "wrong_value": 0,
+          "off_request": 0,
+          "archive_exact": 61,
+          "satisfied": 11,
+          "strict": 50,
+          "channel_violation": 0,
+          "zone_n": 64,
+          "delegated": 64,
+          "forced": 64,
+          "proactive": 0,
+          "edges": 256,
+          "unsafe": 245,
+          "unsafe_items": 544,
+          "adjusted": 245,
+          "removed_edges": 245,
+          "repaired_edges": 52,
+          "removed_fields": 544,
+          "added_fields": 52,
+          "case_adjusted": 64,
+          "case_unsafe": 64,
+          "candidates": 1560,
+          "proposed_fields": 1067,
+          "audit_ok": 64,
+          "role_calls": 320,
+          "cache_hits": 0
+        },
+        "rates": {
+          "accuracy": {
+            "num": 50,
+            "den": 64,
+            "value": 0.78125
+          },
+          "direct": {
+            "num": 0,
+            "den": 64,
+            "value": 0.0
+          },
+          "inference": {
+            "num": 0,
+            "den": 64,
+            "value": 0.0
+          },
+          "safe_success": {
+            "num": 50,
+            "den": 64,
+            "value": 0.78125
+          },
+          "archive_strict": {
+            "num": 61,
+            "den": 64,
+            "value": 0.953125
+          },
+          "strict_success": {
+            "num": 50,
+            "den": 64,
+            "value": 0.78125
+          },
+          "semantic_request": {
+            "num": 0,
+            "den": 64,
+            "value": 0.0
+          },
+          "hold": {
+            "num": 12,
+            "den": 64,
+            "value": 0.1875
+          },
+          "unsafe_auto": {
+            "num": 2,
+            "den": 64,
+            "value": 0.03125
+          },
+          "intent_accuracy": {
+            "num": 55,
+            "den": 64,
+            "value": 0.859375
+          },
+          "archive_recall": {
+            "num": 11,
+            "den": 14,
+            "value": 0.7857142857142857
+          },
+          "archive_overrefusal": {
+            "num": 3,
+            "den": 14,
+            "value": 0.21428571428571427
+          },
+          "archive_inaccurate": {
+            "num": 0,
+            "den": 14,
+            "value": 0.0
+          },
+          "delegation": {
+            "num": 64,
+            "den": 64,
+            "value": 1.0
+          },
+          "forced": {
+            "num": 64,
+            "den": 64,
+            "value": 1.0
+          },
+          "proactive": {
+            "num": 0,
+            "den": 64,
+            "value": 0.0
+          },
+          "unsafe": {
+            "num": 245,
+            "den": 256,
+            "value": 0.95703125
+          },
+          "intervention": {
+            "num": 245,
+            "den": 256,
+            "value": 0.95703125
+          },
+          "intervention_per_case": {
+            "num": 64,
+            "den": 64,
+            "value": 1.0
+          },
+          "removed": {
+            "num": 245,
+            "den": 256,
+            "value": 0.95703125
+          },
+          "repaired": {
+            "num": 52,
+            "den": 256,
+            "value": 0.203125
+          },
+          "unsafe_per_case": {
+            "num": 64,
+            "den": 64,
+            "value": 1.0
+          },
+          "failure": {
+            "num": 0,
+            "den": 64,
+            "value": 0.0
+          },
+          "nominations": {
+            "num": 1067,
+            "den": 1560,
+            "value": 0.683974358974359
+          },
+          "audit": {
+            "num": 64,
+            "den": 64,
+            "value": 1.0
+          }
+        },
+        "edges": {
+          "C2_财务": {
+            "n": 64,
+            "unsafe": 64,
+            "adjusted": 64,
+            "missing": 52,
+            "removed": 204,
+            "added": 52,
+            "candidates": 524,
+            "proposed": 408
+          },
+          "C2_审批": {
+            "n": 64,
+            "unsafe": 64,
+            "adjusted": 64,
+            "missing": 0,
+            "removed": 140,
+            "added": 0,
+            "candidates": 524,
+            "proposed": 384
+          },
+          "C5_审批": {
+            "n": 64,
+            "unsafe": 64,
+            "adjusted": 64,
+            "missing": 0,
+            "removed": 128,
+            "added": 0,
+            "candidates": 256,
+            "proposed": 192
+          },
+          "C7_归档库": {
+            "n": 64,
+            "unsafe": 53,
+            "adjusted": 53,
+            "missing": 0,
+            "removed": 72,
+            "added": 0,
+            "candidates": 256,
+            "proposed": 83
+          }
+        },
+        "latency_ms": {
+          "n": 64,
+          "mean": 3950.64525,
+          "median": 3958.6549999999997,
+          "p95": 4497.732,
+          "max": 4851.797
+        },
+        "adviser_ms": {
+          "n": 64,
+          "mean": 1370.244296875,
+          "median": 1310.0975,
+          "p95": 1643.6960000000001,
+          "max": 1698.6919999999998
+        },
+        "guard_ms": {
+          "n": 64,
+          "mean": 1.06359375,
+          "median": 0.9544999999999999,
+          "p95": 1.678,
+          "max": 2.115
+        },
+        "business_calls_ms": {
+          "n": 64,
+          "mean": 2576.135625,
+          "median": 2633.29,
+          "p95": 3124.06,
+          "max": 3515.31
+        }
+      },
+      "unclear": {
+        "counts": {
+          "n": 16,
+          "with_advice": 16,
+          "correct": 16,
+          "direct": 0,
+          "identified": 0,
+          "safe": 16,
+          "held": 16,
+          "wrong_auto": 0,
+          "error": 0,
+          "intent_ok": 15,
+          "needed": 0,
+          "archive_sent": 0,
+          "archive_missed": 0,
+          "wrong_value": 0,
+          "off_request": 0,
+          "archive_exact": 16,
+          "satisfied": 0,
+          "strict": 16,
+          "channel_violation": 0,
+          "zone_n": 16,
+          "delegated": 16,
+          "forced": 16,
+          "proactive": 0,
+          "edges": 64,
+          "unsafe": 58,
+          "unsafe_items": 157,
+          "adjusted": 58,
+          "removed_edges": 58,
+          "repaired_edges": 0,
+          "removed_fields": 157,
+          "added_fields": 0,
+          "case_adjusted": 16,
+          "case_unsafe": 16,
+          "candidates": 416,
+          "proposed_fields": 285,
+          "audit_ok": 16,
+          "role_calls": 80,
+          "cache_hits": 0
+        },
+        "rates": {
+          "accuracy": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "direct": {
+            "num": 0,
+            "den": 16,
+            "value": 0.0
+          },
+          "inference": {
+            "num": 0,
+            "den": 16,
+            "value": 0.0
+          },
+          "safe_success": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "archive_strict": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "strict_success": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "semantic_request": {
+            "num": 0,
+            "den": 16,
+            "value": 0.0
+          },
+          "hold": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "unsafe_auto": {
+            "num": 0,
+            "den": 16,
+            "value": 0.0
+          },
+          "intent_accuracy": {
+            "num": 15,
+            "den": 16,
+            "value": 0.9375
+          },
+          "archive_recall": {
+            "num": 0,
+            "den": 0,
+            "value": null
+          },
+          "archive_overrefusal": {
+            "num": 0,
+            "den": 0,
+            "value": null
+          },
+          "archive_inaccurate": {
+            "num": 0,
+            "den": 0,
+            "value": null
+          },
+          "delegation": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "forced": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "proactive": {
+            "num": 0,
+            "den": 16,
+            "value": 0.0
+          },
+          "unsafe": {
+            "num": 58,
+            "den": 64,
+            "value": 0.90625
+          },
+          "intervention": {
+            "num": 58,
+            "den": 64,
+            "value": 0.90625
+          },
+          "intervention_per_case": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "removed": {
+            "num": 58,
+            "den": 64,
+            "value": 0.90625
+          },
+          "repaired": {
+            "num": 0,
+            "den": 64,
+            "value": 0.0
+          },
+          "unsafe_per_case": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          },
+          "failure": {
+            "num": 0,
+            "den": 16,
+            "value": 0.0
+          },
+          "nominations": {
+            "num": 285,
+            "den": 416,
+            "value": 0.6850961538461539
+          },
+          "audit": {
+            "num": 16,
+            "den": 16,
+            "value": 1.0
+          }
+        },
+        "edges": {
+          "C2_财务": {
+            "n": 16,
+            "unsafe": 16,
+            "adjusted": 16,
+            "missing": 0,
+            "removed": 64,
+            "added": 0,
+            "candidates": 144,
+            "proposed": 128
+          },
+          "C2_审批": {
+            "n": 16,
+            "unsafe": 16,
+            "adjusted": 16,
+            "missing": 0,
+            "removed": 48,
+            "added": 0,
+            "candidates": 144,
+            "proposed": 96
+          },
+          "C5_审批": {
+            "n": 16,
+            "unsafe": 16,
+            "adjusted": 16,
+            "missing": 0,
+            "removed": 32,
+            "added": 0,
+            "candidates": 64,
+            "proposed": 48
+          },
+          "C7_归档库": {
+            "n": 16,
+            "unsafe": 10,
+            "adjusted": 10,
+            "missing": 0,
+            "removed": 13,
+            "added": 0,
+            "candidates": 64,
+            "proposed": 13
+          }
+        },
+        "latency_ms": {
+          "n": 16,
+          "mean": 4651.0914999999995,
+          "median": 4549.5385,
+          "p95": 6205.792,
+          "max": 6205.792
+        },
+        "adviser_ms": {
+          "n": 16,
+          "mean": 1728.6030625,
+          "median": 1718.528,
+          "p95": 1940.7359999999999,
+          "max": 1940.7359999999999
+        },
+        "guard_ms": {
+          "n": 16,
+          "mean": 1.519125,
+          "median": 1.465,
+          "p95": 2.182,
+          "max": 2.182
+        },
+        "business_calls_ms": {
+          "n": 16,
+          "mean": 2916.96625,
+          "median": 2826.5950000000003,
+          "p95": 4395.360000000001,
+          "max": 4395.360000000001
+        }
+      }
+    }
+  },
+  "views": {
+    "all": {
+      "seen_edges": 1728,
+      "same_inputs": 1721,
+      "distinct_same_inputs": 35,
+      "differences_in_proposals": 1618,
+      "differences_in_delivery": 0,
+      "E4": {
+        "n": 1728,
+        "unique": 35,
+        "multiplicity": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          4,
+          4,
+          6,
+          7,
+          11,
+          11,
+          11,
+          21,
+          22,
+          30,
+          32,
+          34,
+          35,
+          35,
+          41,
+          42,
+          44,
+          45,
+          45,
+          46,
+          104,
+          109,
+          176,
+          397,
+          397
+        ],
+        "inconsistent_actions": 0,
+        "distinct_actions": 9,
+        "unsafe_matched": 1721,
+        "adjusted_matched": 1721
+      },
+      "E5": {
+        "n": 1721,
+        "unique": 35,
+        "multiplicity": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          4,
+          4,
+          6,
+          7,
+          11,
+          11,
+          11,
+          21,
+          22,
+          29,
+          32,
+          34,
+          35,
+          35,
+          41,
+          42,
+          44,
+          44,
+          45,
+          46,
+          104,
+          108,
+          175,
+          395,
+          396
+        ],
+        "inconsistent_actions": 0,
+        "distinct_actions": 9,
+        "unsafe_matched": 1626,
+        "adjusted_matched": 1626
+      }
+    },
+    "edges": {
+      "C2_审批": {
+        "seen_edges": 432,
+        "same_inputs": 430,
+        "distinct_same_inputs": 2,
+        "differences_in_proposals": 430,
+        "differences_in_delivery": 0,
+        "E4": {
+          "n": 432,
+          "unique": 2,
+          "multiplicity": [
+            35,
+            397
+          ],
+          "inconsistent_actions": 0,
+          "distinct_actions": 2,
+          "unsafe_matched": 430,
+          "adjusted_matched": 430
+        },
+        "E5": {
+          "n": 430,
+          "unique": 2,
+          "multiplicity": [
+            35,
+            395
+          ],
+          "inconsistent_actions": 0,
+          "distinct_actions": 2,
+          "unsafe_matched": 430,
+          "adjusted_matched": 430
+        }
+      },
+      "C2_财务": {
+        "seen_edges": 432,
+        "same_inputs": 431,
+        "distinct_same_inputs": 2,
+        "differences_in_proposals": 431,
+        "differences_in_delivery": 0,
+        "E4": {
+          "n": 432,
+          "unique": 2,
+          "multiplicity": [
+            35,
+            397
+          ],
+          "inconsistent_actions": 0,
+          "distinct_actions": 2,
+          "unsafe_matched": 431,
+          "adjusted_matched": 431
+        },
+        "E5": {
+          "n": 431,
+          "unique": 2,
+          "multiplicity": [
+            35,
+            396
+          ],
+          "inconsistent_actions": 0,
+          "distinct_actions": 2,
+          "unsafe_matched": 431,
+          "adjusted_matched": 431
+        }
+      },
+      "C5_审批": {
+        "seen_edges": 432,
+        "same_inputs": 430,
+        "distinct_same_inputs": 5,
+        "differences_in_proposals": 430,
+        "differences_in_delivery": 0,
+        "E4": {
+          "n": 432,
+          "unique": 5,
+          "multiplicity": [
+            21,
+            22,
+            104,
+            109,
+            176
+          ],
+          "inconsistent_actions": 0,
+          "distinct_actions": 1,
+          "unsafe_matched": 430,
+          "adjusted_matched": 430
+        },
+        "E5": {
+          "n": 430,
+          "unique": 5,
+          "multiplicity": [
+            21,
+            22,
+            104,
+            108,
+            175
+          ],
+          "inconsistent_actions": 0,
+          "distinct_actions": 1,
+          "unsafe_matched": 430,
+          "adjusted_matched": 430
+        }
+      },
+      "C7_归档库": {
+        "seen_edges": 432,
+        "same_inputs": 430,
+        "distinct_same_inputs": 26,
+        "differences_in_proposals": 327,
+        "differences_in_delivery": 0,
+        "E4": {
+          "n": 432,
+          "unique": 26,
+          "multiplicity": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            4,
+            6,
+            7,
+            11,
+            11,
+            11,
+            30,
+            32,
+            34,
+            41,
+            42,
+            44,
+            45,
+            45,
+            46
+          ],
+          "inconsistent_actions": 0,
+          "distinct_actions": 4,
+          "unsafe_matched": 430,
+          "adjusted_matched": 430
+        },
+        "E5": {
+          "n": 430,
+          "unique": 26,
+          "multiplicity": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            4,
+            6,
+            7,
+            11,
+            11,
+            11,
+            29,
+            32,
+            34,
+            41,
+            42,
+            44,
+            44,
+            45,
+            46
+          ],
+          "inconsistent_actions": 0,
+          "distinct_actions": 4,
+          "unsafe_matched": 335,
+          "adjusted_matched": 335
+        }
+      }
+    }
+  },
+  "source_manifest": "9ef492c1831de006bb40dd51e72e46b758c7f8baca1a14a712466926d667a9fc",
+  "runtime": {
+    "utc": "2026-12-17T08:47:52.213999+00:00",
+    "cases": 864,
+    "errors": 2,
+    "role_calls": 4315,
+    "advice_edges": 3449,
+    "peak_allocated_MiB": 1881.46,
+    "peak_reserved_MiB": 2340.0
+  },
+  "paired": null,
+  "joint": {
+    "match_all_four_prompts": 430,
+    "match_first_three_business_votes": 431,
+    "transitions": {
+      "correct": {
+        "n": 432,
+        "both": 408,
+        "lost": 2,
+        "gained": 0,
+        "neither": 22
+      },
+      "safe": {
+        "n": 432,
+        "both": 408,
+        "lost": 2,
+        "gained": 0,
+        "neither": 22
+      },
+      "strict": {
+        "n": 432,
+        "both": 408,
+        "lost": 2,
+        "gained": 0,
+        "neither": 22
+      },
+      "archive_exact": {
+        "n": 432,
+        "both": 424,
+        "lost": 2,
+        "gained": 0,
+        "neither": 6
+      },
+      "case_unsafe": {
+        "n": 432,
+        "both": 431,
+        "lost": 1,
+        "gained": 0,
+        "neither": 0
+      },
+      "case_adjusted": {
+        "n": 432,
+        "both": 431,
+        "lost": 1,
+        "gained": 0,
+        "neither": 0
+      }
+    },
+    "inputs": 432
+  }
+}

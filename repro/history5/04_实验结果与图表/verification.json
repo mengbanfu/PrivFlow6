@@ -1,0 +1,67 @@
+{
+  "test": {
+    "rows": 9280,
+    "actual": 5827,
+    "reused": 21825,
+    "unique_payloads": 5858,
+    "tokens": 2673145,
+    "sha256": "7198a5578cb94650cd17e19c6db5a2cd20c2a4a043bfd4ef246234b4632df018"
+  },
+  "planned_review": 188,
+  "latency": {
+    "rows": 90,
+    "actual": 270,
+    "reused": 0,
+    "unique_payloads": 78,
+    "tokens": 104832,
+    "sha256": "c3f198159fc5df0cd645e2c688c1cc90edb5eeec79fd451e0a8776e829d9a714"
+  },
+  "public": {
+    "rows": 6174,
+    "actual": 4004,
+    "reused": 14518,
+    "unique_payloads": 4004,
+    "tokens": 2067187,
+    "sha256": "82983d3bf6355ed544c2be0bd3f57b593233b1049668dc88692b8f5c2555b659"
+  },
+  "repeat": {
+    "rows": 864,
+    "actual": 2592,
+    "reused": 0,
+    "unique_payloads": 702,
+    "tokens": 1006428,
+    "sha256": "f87c6c2440ff9e8159fea5c2ea722a666cbcf8f06fd7a56ea8787ebfcc5cc5f2"
+  },
+  "contrast": {
+    "rows": 96,
+    "actual": 288,
+    "reused": 0,
+    "unique_payloads": 95,
+    "tokens": 112311,
+    "sha256": "4a0564271478675f9c31843062409e0584678936c5b735614af1c49f1ddfb6a7"
+  },
+  "rehearsal": {
+    "rows": 30,
+    "actual": 90,
+    "reused": 0,
+    "unique_payloads": 6,
+    "tokens": 30180
+  },
+  "full_fields": {
+    "rows": 294,
+    "actual": 3189,
+    "reused": 0,
+    "unique_payloads": 3189,
+    "tokens": 1507614,
+    "sha256": "bf5d48bd0db20f265101399e52d2c634f86dd811d261aba1037ae56d3ea2da65"
+  },
+  "test_fresh": {
+    "rows": 960,
+    "actual": 2880,
+    "reused": 0,
+    "unique_payloads": 956,
+    "tokens": 931193,
+    "sha256": "38401c33be94d4f70c2484967a92064caf683953a87f876c4e1e3272103e132e"
+  },
+  "changed_rows": 0
+}

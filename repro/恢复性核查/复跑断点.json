@@ -1,0 +1,42 @@
+{
+  "checked_utc": "2026-12-17T10:57:00.769605+00:00",
+  "last_boot_utc": "2026-12-17T09:35:31.5000000Z",
+  "source": "Get-CimInstance Win32_OperatingSystem.LastBootUpTime.ToUniversalTime().ToString('o')",
+  "cause": "unknown",
+  "prefix": {
+    "05_实验结果与图表/regression/formal/config.json": {
+      "length": 6239,
+      "sha256": "d6ccd3b1c5a11ae3057f892d9ea7b3b9422a1a018d69e871694173ef277adc3c",
+      "lines": 102
+    },
+    "05_实验结果与图表/regression/formal/traces.jsonl": {
+      "length": 7570461,
+      "sha256": "5650f3213bc2933ac57aeb0b736ce051b4634107d01887fa498182ec85baca5d",
+      "lines": 630,
+      "last_utc": "2026-12-17T09:35:05.746533+00:00"
+    },
+    "05_实验结果与图表/regression/formal/gpu.jsonl": {
+      "length": 62072,
+      "sha256": "a1d767c142fdcc8e1882c08c98bea9e50c84f85fe02b0be3fd54ba42e7e05e75",
+      "lines": 546,
+      "last_utc": "2026-12-17T09:35:06.830689+00:00"
+    },
+    "05_实验结果与图表/regression/formal/events.jsonl": {
+      "length": 10124,
+      "sha256": "36b8375ce11abb3a7909d41e14de6d67023763b0efe1aa4ef30a1391c89a7579",
+      "lines": 57,
+      "last_utc": "2026-12-17T09:34:38.652897+00:00"
+    },
+    "11_复现实验与质量核验/恢复性核查/formal.jsonl": {
+      "length": 38544,
+      "sha256": "260ce9b81a53d64544210cd1d945458920dd4fa9b16b9dd9b3a737eda998c556",
+      "lines": 282,
+      "last_utc": "2026-12-17T09:35:03.213430+00:00"
+    },
+    "11_复现实验与质量核验/恢复性核查/复跑-重启前.txt": {
+      "length": 10622,
+      "sha256": "e3b32beb9e97ea9836f5431e10ce2c846a553fd94a9b300916a8e0cdb70e6cc5",
+      "lines": 65
+    }
+  }
+}

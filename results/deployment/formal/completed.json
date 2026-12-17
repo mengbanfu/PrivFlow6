@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-17T07:34:41.701061+00:00",
+  "files": {
+    "BF16_Adapter.jsonl": "7a3658df4fc65271eaca3301fc81ef71b06d6f154d8b01a66fce9e3e5da0699f",
+    "BF16_Adapter_greedy.json": "d821f51307b36bb97c0bb1d79e5af416edf6d95e947efd8ca2f2f5d389b2a420",
+    "BF16_Base.jsonl": "6d92fc4ef57b61d4114af18a1a1c79b2b25a2a33c7eca287769d4aa5407f24b7",
+    "BF16_Base_greedy.json": "d821f51307b36bb97c0bb1d79e5af416edf6d95e947efd8ca2f2f5d389b2a420",
+    "BF16_Merged.jsonl": "d9b8d5b1343a51eaefc252ce8459fc125ff040296a89ef3b7fa7ab33feab843a",
+    "BF16_Merged_greedy.json": "d821f51307b36bb97c0bb1d79e5af416edf6d95e947efd8ca2f2f5d389b2a420",
+    "config.json": "1d89f94105654fe2a226648cc74aafb74ca05ab29104542ff78b4190bdd98011",
+    "events.jsonl": "1d850604eb19f4513df61b200febdd28e1b500bf39120c0ee7fad72c87d283ad",
+    "gpu.jsonl": "83a18167a2a1864ce1802833bb9f4edb0b50cec1ce92dbb16c0a5b2bc4809585",
+    "NF4_Adapter.jsonl": "79fc8b048f9b85c5c45d2b1f01238f142f7626586a88be617a6a223458f05ab9",
+    "NF4_Adapter_greedy.json": "d821f51307b36bb97c0bb1d79e5af416edf6d95e947efd8ca2f2f5d389b2a420",
+    "NF4_Base.jsonl": "2ecea645407740990750f8faf696f7022490f0bd8b34c256c7d07fe02d7e3cfc",
+    "NF4_Base_greedy.json": "d821f51307b36bb97c0bb1d79e5af416edf6d95e947efd8ca2f2f5d389b2a420",
+    "NF4_DisabledAgain.jsonl": "373e375c610915e440f013c5db735f09b859e1246ee5731fa0fb084aea1cce8a",
+    "NF4_DisabledAgain_greedy.json": "d821f51307b36bb97c0bb1d79e5af416edf6d95e947efd8ca2f2f5d389b2a420",
+    "NF4_Single_Adapter.jsonl": "16297180c317f6a579cf3d97e6e8c1c9d09bf68b62963e62d265ba1dd8146c87",
+    "NF4_Single_Adapter_greedy.json": "d821f51307b36bb97c0bb1d79e5af416edf6d95e947efd8ca2f2f5d389b2a420",
+    "NF4_Single_Base.jsonl": "15d941ac87543406490cb6ad7b8cd9cc20c5babf59081bd2a322bc44526a7e68",
+    "NF4_Single_Base_greedy.json": "d821f51307b36bb97c0bb1d79e5af416edf6d95e947efd8ca2f2f5d389b2a420"
+  }
+}

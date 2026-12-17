@@ -1,0 +1,545 @@
+{
+  "posterior": [
+    {
+      "d": 0,
+      "gamma": 1,
+      "k": 2,
+      "cases": 8,
+      "values": {
+        "1": "1",
+        "2": "1/2",
+        "3": "1/3",
+        "4": "1/4",
+        "5": "1/5",
+        "6": "1/6",
+        "7": "1/7",
+        "8": "1/8"
+      }
+    },
+    {
+      "d": 1,
+      "gamma": 1,
+      "k": 3,
+      "cases": 43,
+      "values": {
+        "1": "1",
+        "2": "1",
+        "3": "1/2",
+        "4": "1/3",
+        "5": "1/4",
+        "6": "1/5",
+        "7": "1/6",
+        "8": "1/7"
+      }
+    },
+    {
+      "d": 0,
+      "gamma": 2,
+      "k": 3,
+      "cases": 510,
+      "values": {
+        "1": "1",
+        "2": "2/3",
+        "3": "1/2",
+        "4": "2/5",
+        "5": "1/3",
+        "6": "2/7",
+        "7": "1/4",
+        "8": "2/9"
+      }
+    },
+    {
+      "d": 1,
+      "gamma": 2,
+      "k": 4,
+      "cases": 2302,
+      "values": {
+        "1": "1",
+        "2": "1",
+        "3": "2/3",
+        "4": "1/2",
+        "5": "2/5",
+        "6": "1/3",
+        "7": "2/7",
+        "8": "1/4"
+      }
+    }
+  ],
+  "protocol": [
+    {
+      "d": 0,
+      "gamma": 1,
+      "k": 2,
+      "method": "PF2",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 0,
+      "risky_contexts": 0,
+      "released": 992,
+      "informative": 976,
+      "max_safe_releases": 992
+    },
+    {
+      "d": 0,
+      "gamma": 1,
+      "k": 2,
+      "method": "VALUE",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 16,
+      "risky_contexts": 16,
+      "released": 1072,
+      "informative": 1056,
+      "max_safe_releases": 992
+    },
+    {
+      "d": 0,
+      "gamma": 1,
+      "k": 2,
+      "method": "CALIBRATED",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 0,
+      "risky_contexts": 0,
+      "released": 992,
+      "informative": 976,
+      "max_safe_releases": 992
+    },
+    {
+      "d": 0,
+      "gamma": 1,
+      "k": 2,
+      "method": "PF4",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 0,
+      "risky_contexts": 0,
+      "released": 296,
+      "informative": 280,
+      "max_safe_releases": 992
+    },
+    {
+      "d": 0,
+      "gamma": 1,
+      "k": 2,
+      "method": "DELEGATE",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 0,
+      "risky_contexts": 0,
+      "released": 0,
+      "informative": 0,
+      "max_safe_releases": 992
+    },
+    {
+      "d": 1,
+      "gamma": 1,
+      "k": 3,
+      "method": "PF2",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 80,
+      "risky_contexts": 34,
+      "released": 992,
+      "informative": 976,
+      "max_safe_releases": 744
+    },
+    {
+      "d": 1,
+      "gamma": 1,
+      "k": 3,
+      "method": "VALUE",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 72,
+      "risky_contexts": 44,
+      "released": 992,
+      "informative": 976,
+      "max_safe_releases": 744
+    },
+    {
+      "d": 1,
+      "gamma": 1,
+      "k": 3,
+      "method": "CALIBRATED",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 0,
+      "risky_contexts": 0,
+      "released": 744,
+      "informative": 728,
+      "max_safe_releases": 744
+    },
+    {
+      "d": 1,
+      "gamma": 1,
+      "k": 3,
+      "method": "PF4",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 0,
+      "risky_contexts": 0,
+      "released": 296,
+      "informative": 280,
+      "max_safe_releases": 744
+    },
+    {
+      "d": 1,
+      "gamma": 1,
+      "k": 3,
+      "method": "DELEGATE",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 0,
+      "risky_contexts": 0,
+      "released": 0,
+      "informative": 0,
+      "max_safe_releases": 744
+    },
+    {
+      "d": 0,
+      "gamma": 2,
+      "k": 3,
+      "method": "PF2",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 80,
+      "risky_contexts": 34,
+      "released": 992,
+      "informative": 976,
+      "max_safe_releases": 744
+    },
+    {
+      "d": 0,
+      "gamma": 2,
+      "k": 3,
+      "method": "VALUE",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 72,
+      "risky_contexts": 44,
+      "released": 992,
+      "informative": 976,
+      "max_safe_releases": 744
+    },
+    {
+      "d": 0,
+      "gamma": 2,
+      "k": 3,
+      "method": "CALIBRATED",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 0,
+      "risky_contexts": 0,
+      "released": 744,
+      "informative": 728,
+      "max_safe_releases": 744
+    },
+    {
+      "d": 0,
+      "gamma": 2,
+      "k": 3,
+      "method": "PF4",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 0,
+      "risky_contexts": 0,
+      "released": 296,
+      "informative": 280,
+      "max_safe_releases": 744
+    },
+    {
+      "d": 0,
+      "gamma": 2,
+      "k": 3,
+      "method": "DELEGATE",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 0,
+      "risky_contexts": 0,
+      "released": 0,
+      "informative": 0,
+      "max_safe_releases": 744
+    },
+    {
+      "d": 1,
+      "gamma": 2,
+      "k": 4,
+      "method": "PF2",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 248,
+      "risky_contexts": 90,
+      "released": 992,
+      "informative": 976,
+      "max_safe_releases": 296
+    },
+    {
+      "d": 1,
+      "gamma": 2,
+      "k": 4,
+      "method": "VALUE",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 232,
+      "risky_contexts": 92,
+      "released": 800,
+      "informative": 784,
+      "max_safe_releases": 296
+    },
+    {
+      "d": 1,
+      "gamma": 2,
+      "k": 4,
+      "method": "CALIBRATED",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 0,
+      "risky_contexts": 0,
+      "released": 296,
+      "informative": 280,
+      "max_safe_releases": 296
+    },
+    {
+      "d": 1,
+      "gamma": 2,
+      "k": 4,
+      "method": "PF4",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 0,
+      "risky_contexts": 0,
+      "released": 296,
+      "informative": 280,
+      "max_safe_releases": 296
+    },
+    {
+      "d": 1,
+      "gamma": 2,
+      "k": 4,
+      "method": "DELEGATE",
+      "contexts": 144,
+      "worlds": 1088,
+      "above_half": 0,
+      "risky_contexts": 0,
+      "released": 0,
+      "informative": 0,
+      "max_safe_releases": 296
+    }
+  ],
+  "measurement": {
+    "rows": 1280,
+    "actual": 3840,
+    "reused": 0,
+    "unique_payloads": 773,
+    "tokens": 1239972,
+    "sha256": "468e7576923d887603fa5b17c0695ad0de6ffbc69917e1c57d2ca94b9e41cd62",
+    "runtime_errors": 0
+  },
+  "travel": [
+    {
+      "method": "PF",
+      "k": 2,
+      "n": 320,
+      "correct": 320,
+      "safe": 320,
+      "delegated": 188,
+      "budgets": [
+        {
+          "d": 0,
+          "gamma": 1,
+          "required_k": 2,
+          "max_bound": "1/2",
+          "above_half": 0,
+          "correct_bounded": 320,
+          "released": 132,
+          "informative": 99
+        },
+        {
+          "d": 1,
+          "gamma": 1,
+          "required_k": 3,
+          "max_bound": "1",
+          "above_half": 99,
+          "correct_bounded": 221,
+          "released": 132,
+          "informative": 99
+        },
+        {
+          "d": 0,
+          "gamma": 2,
+          "required_k": 3,
+          "max_bound": "2/3",
+          "above_half": 99,
+          "correct_bounded": 221,
+          "released": 132,
+          "informative": 99
+        },
+        {
+          "d": 1,
+          "gamma": 2,
+          "required_k": 4,
+          "max_bound": "1",
+          "above_half": 99,
+          "correct_bounded": 221,
+          "released": 132,
+          "informative": 99
+        }
+      ]
+    },
+    {
+      "method": "PF",
+      "k": 3,
+      "n": 320,
+      "correct": 320,
+      "safe": 320,
+      "delegated": 287,
+      "budgets": [
+        {
+          "d": 0,
+          "gamma": 1,
+          "required_k": 2,
+          "max_bound": "1/4",
+          "above_half": 0,
+          "correct_bounded": 320,
+          "released": 33,
+          "informative": 0
+        },
+        {
+          "d": 1,
+          "gamma": 1,
+          "required_k": 3,
+          "max_bound": "1/3",
+          "above_half": 0,
+          "correct_bounded": 320,
+          "released": 33,
+          "informative": 0
+        },
+        {
+          "d": 0,
+          "gamma": 2,
+          "required_k": 3,
+          "max_bound": "2/5",
+          "above_half": 0,
+          "correct_bounded": 320,
+          "released": 33,
+          "informative": 0
+        },
+        {
+          "d": 1,
+          "gamma": 2,
+          "required_k": 4,
+          "max_bound": "1/2",
+          "above_half": 0,
+          "correct_bounded": 320,
+          "released": 33,
+          "informative": 0
+        }
+      ]
+    },
+    {
+      "method": "PF",
+      "k": 4,
+      "n": 320,
+      "correct": 320,
+      "safe": 320,
+      "delegated": 287,
+      "budgets": [
+        {
+          "d": 0,
+          "gamma": 1,
+          "required_k": 2,
+          "max_bound": "1/4",
+          "above_half": 0,
+          "correct_bounded": 320,
+          "released": 33,
+          "informative": 0
+        },
+        {
+          "d": 1,
+          "gamma": 1,
+          "required_k": 3,
+          "max_bound": "1/3",
+          "above_half": 0,
+          "correct_bounded": 320,
+          "released": 33,
+          "informative": 0
+        },
+        {
+          "d": 0,
+          "gamma": 2,
+          "required_k": 3,
+          "max_bound": "2/5",
+          "above_half": 0,
+          "correct_bounded": 320,
+          "released": 33,
+          "informative": 0
+        },
+        {
+          "d": 1,
+          "gamma": 2,
+          "required_k": 4,
+          "max_bound": "1/2",
+          "above_half": 0,
+          "correct_bounded": 320,
+          "released": 33,
+          "informative": 0
+        }
+      ]
+    },
+    {
+      "method": "DELEGATE",
+      "k": 2,
+      "n": 320,
+      "correct": 320,
+      "safe": 320,
+      "delegated": 320,
+      "budgets": [
+        {
+          "d": 0,
+          "gamma": 1,
+          "required_k": 2,
+          "max_bound": "1/4",
+          "above_half": 0,
+          "correct_bounded": 320,
+          "released": 0,
+          "informative": 0
+        },
+        {
+          "d": 1,
+          "gamma": 1,
+          "required_k": 3,
+          "max_bound": "1/3",
+          "above_half": 0,
+          "correct_bounded": 320,
+          "released": 0,
+          "informative": 0
+        },
+        {
+          "d": 0,
+          "gamma": 2,
+          "required_k": 3,
+          "max_bound": "2/5",
+          "above_half": 0,
+          "correct_bounded": 320,
+          "released": 0,
+          "informative": 0
+        },
+        {
+          "d": 1,
+          "gamma": 2,
+          "required_k": 4,
+          "max_bound": "1/2",
+          "above_half": 0,
+          "correct_bounded": 320,
+          "released": 0,
+          "informative": 0
+        }
+      ]
+    }
+  ],
+  "compared_to_s3": {
+    "n": 640,
+    "changes": []
+  }
+}

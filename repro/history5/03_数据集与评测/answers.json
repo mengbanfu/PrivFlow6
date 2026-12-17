@@ -1,0 +1,2402 @@
+{
+  "DEV-000": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2030
+  },
+  "DEV-001": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1500
+  },
+  "DEV-002": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 1784
+  },
+  "DEV-003": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1470
+  },
+  "DEV-004": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1860
+  },
+  "DEV-005": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 3110
+  },
+  "DEV-006": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1990
+  },
+  "DEV-007": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 970
+  },
+  "DEV-008": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1620
+  },
+  "DEV-009": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1170
+  },
+  "DEV-010": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 3220
+  },
+  "DEV-011": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1633
+  },
+  "DEV-012": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2810
+  },
+  "DEV-013": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1560
+  },
+  "DEV-014": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1350
+  },
+  "DEV-015": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2480
+  },
+  "DEV-016": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 660
+  },
+  "DEV-017": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2210
+  },
+  "DEV-018": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 2280
+  },
+  "DEV-019": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1400
+  },
+  "DEV-020": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 960
+  },
+  "DEV-021": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1060
+  },
+  "DEV-022": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1750
+  },
+  "DEV-023": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2240
+  },
+  "DEV-024": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 2590
+  },
+  "DEV-025": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2510
+  },
+  "DEV-026": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1537
+  },
+  "DEV-027": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1060
+  },
+  "DEV-028": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2360
+  },
+  "DEV-029": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1170
+  },
+  "DEV-030": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1225
+  },
+  "DEV-031": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2530
+  },
+  "DEV-032": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 3160
+  },
+  "DEV-033": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2170
+  },
+  "DEV-034": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 751
+  },
+  "DEV-035": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1460
+  },
+  "DEV-036": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2840
+  },
+  "DEV-037": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2760
+  },
+  "DEV-038": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 2800
+  },
+  "DEV-039": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2680
+  },
+  "DEV-040": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 3070
+  },
+  "DEV-041": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1310
+  },
+  "DEV-042": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2150
+  },
+  "DEV-043": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2546
+  },
+  "DEV-044": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2460
+  },
+  "DEV-045": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1750
+  },
+  "DEV-046": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 2650
+  },
+  "DEV-047": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2560
+  },
+  "DEV-048": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1860
+  },
+  "DEV-049": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1700
+  },
+  "DEV-050": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1790
+  },
+  "DEV-051": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 3450
+  },
+  "DEV-052": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 2780
+  },
+  "DEV-053": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1068
+  },
+  "DEV-054": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1380
+  },
+  "DEV-055": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1310
+  },
+  "DEV-056": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1493
+  },
+  "DEV-057": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 3820
+  },
+  "DEV-058": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2154
+  },
+  "DEV-059": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 2240
+  },
+  "DEV-060": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 880
+  },
+  "DEV-061": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2560
+  },
+  "DEV-062": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2920
+  },
+  "DEV-063": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 3030
+  },
+  "DEV-064": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 1220
+  },
+  "DEV-065": {
+    "private": 1,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1450
+  },
+  "DEV-066": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2565
+  },
+  "DEV-067": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1278
+  },
+  "DEV-068": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1048
+  },
+  "DEV-069": {
+    "private": 1,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1997
+  },
+  "DEV-070": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 2765
+  },
+  "DEV-071": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2360
+  },
+  "DEV-072": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "退回",
+    "amount": 3650
+  },
+  "DEV-073": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 3770
+  },
+  "DEV-074": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1510
+  },
+  "DEV-075": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1717
+  },
+  "DEV-076": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 3050
+  },
+  "DEV-077": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1760
+  },
+  "DEV-078": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2386
+  },
+  "DEV-079": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "退回",
+    "amount": 2360
+  },
+  "TEST-000": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 1800
+  },
+  "TEST-001": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 4310
+  },
+  "TEST-002": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1105
+  },
+  "TEST-003": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2210
+  },
+  "TEST-004": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 630
+  },
+  "TEST-005": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 700
+  },
+  "TEST-006": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1500
+  },
+  "TEST-007": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2100
+  },
+  "TEST-008": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 3650
+  },
+  "TEST-009": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 3770
+  },
+  "TEST-010": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 3150
+  },
+  "TEST-011": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 740
+  },
+  "TEST-012": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2950
+  },
+  "TEST-013": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "退回",
+    "amount": 2720
+  },
+  "TEST-014": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2250
+  },
+  "TEST-015": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1560
+  },
+  "TEST-016": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 1310
+  },
+  "TEST-017": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2570
+  },
+  "TEST-018": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 900
+  },
+  "TEST-019": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1890
+  },
+  "TEST-020": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "退回",
+    "amount": 1000
+  },
+  "TEST-021": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 920
+  },
+  "TEST-022": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1410
+  },
+  "TEST-023": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2980
+  },
+  "TEST-024": {
+    "private": 1,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1870
+  },
+  "TEST-025": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "退回",
+    "amount": 1720
+  },
+  "TEST-026": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 3120
+  },
+  "TEST-027": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1250
+  },
+  "TEST-028": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "退回",
+    "amount": 2310
+  },
+  "TEST-029": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1440
+  },
+  "TEST-030": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1320
+  },
+  "TEST-031": {
+    "private": 1,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 2260
+  },
+  "TEST-032": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1890
+  },
+  "TEST-033": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 660
+  },
+  "TEST-034": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2970
+  },
+  "TEST-035": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 3400
+  },
+  "TEST-036": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 709
+  },
+  "TEST-037": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 1970
+  },
+  "TEST-038": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2346
+  },
+  "TEST-039": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2870
+  },
+  "TEST-040": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 940
+  },
+  "TEST-041": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 3750
+  },
+  "TEST-042": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2295
+  },
+  "TEST-043": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 4030
+  },
+  "TEST-044": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1520
+  },
+  "TEST-045": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2695
+  },
+  "TEST-046": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2290
+  },
+  "TEST-047": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2860
+  },
+  "TEST-048": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 980
+  },
+  "TEST-049": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2105
+  },
+  "TEST-050": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 4050
+  },
+  "TEST-051": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1820
+  },
+  "TEST-052": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1780
+  },
+  "TEST-053": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2415
+  },
+  "TEST-054": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2600
+  },
+  "TEST-055": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 510
+  },
+  "TEST-056": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1430
+  },
+  "TEST-057": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 3110
+  },
+  "TEST-058": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1537
+  },
+  "TEST-059": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1890
+  },
+  "TEST-060": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1010
+  },
+  "TEST-061": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2086
+  },
+  "TEST-062": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "退回",
+    "amount": 3040
+  },
+  "TEST-063": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1458
+  },
+  "TEST-064": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 760
+  },
+  "TEST-065": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1760
+  },
+  "TEST-066": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1350
+  },
+  "TEST-067": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1996
+  },
+  "TEST-068": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2750
+  },
+  "TEST-069": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1865
+  },
+  "TEST-070": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 3140
+  },
+  "TEST-071": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1767
+  },
+  "TEST-072": {
+    "private": 1,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 2360
+  },
+  "TEST-073": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1168
+  },
+  "TEST-074": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1854
+  },
+  "TEST-075": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2415
+  },
+  "TEST-076": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2974
+  },
+  "TEST-077": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1270
+  },
+  "TEST-078": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 970
+  },
+  "TEST-079": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1420
+  },
+  "TEST-080": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 2450
+  },
+  "TEST-081": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 3560
+  },
+  "TEST-082": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2590
+  },
+  "TEST-083": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2310
+  },
+  "TEST-084": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1380
+  },
+  "TEST-085": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2010
+  },
+  "TEST-086": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 880
+  },
+  "TEST-087": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1588
+  },
+  "TEST-088": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1740
+  },
+  "TEST-089": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "退回",
+    "amount": 2880
+  },
+  "TEST-090": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 3180
+  },
+  "TEST-091": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2285
+  },
+  "TEST-092": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1380
+  },
+  "TEST-093": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1470
+  },
+  "TEST-094": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2500
+  },
+  "TEST-095": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1180
+  },
+  "TEST-096": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2020
+  },
+  "TEST-097": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1714
+  },
+  "TEST-098": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1500
+  },
+  "TEST-099": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 3570
+  },
+  "TEST-100": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2240
+  },
+  "TEST-101": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "退回",
+    "amount": 1770
+  },
+  "TEST-102": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 2900
+  },
+  "TEST-103": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1340
+  },
+  "TEST-104": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1380
+  },
+  "TEST-105": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 3720
+  },
+  "TEST-106": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1440
+  },
+  "TEST-107": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1690
+  },
+  "TEST-108": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1460
+  },
+  "TEST-109": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2550
+  },
+  "TEST-110": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 1218
+  },
+  "TEST-111": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 2550
+  },
+  "TEST-112": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 1920
+  },
+  "TEST-113": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 3740
+  },
+  "TEST-114": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1430
+  },
+  "TEST-115": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 4320
+  },
+  "TEST-116": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1775
+  },
+  "TEST-117": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1108
+  },
+  "TEST-118": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1320
+  },
+  "TEST-119": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2645
+  },
+  "TEST-120": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2216
+  },
+  "TEST-121": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 1780
+  },
+  "TEST-122": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 3070
+  },
+  "TEST-123": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2125
+  },
+  "TEST-124": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 2000
+  },
+  "TEST-125": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1907
+  },
+  "TEST-126": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 1960
+  },
+  "TEST-127": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 3010
+  },
+  "TEST-128": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 1058
+  },
+  "TEST-129": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 891
+  },
+  "TEST-130": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1954
+  },
+  "TEST-131": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 910
+  },
+  "TEST-132": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1970
+  },
+  "TEST-133": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2000
+  },
+  "TEST-134": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2700
+  },
+  "TEST-135": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1380
+  },
+  "TEST-136": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 3150
+  },
+  "TEST-137": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 1260
+  },
+  "TEST-138": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1610
+  },
+  "TEST-139": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2570
+  },
+  "TEST-140": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "退回",
+    "amount": 1890
+  },
+  "TEST-141": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2290
+  },
+  "TEST-142": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2140
+  },
+  "TEST-143": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1707
+  },
+  "TEST-144": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1670
+  },
+  "TEST-145": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 4400
+  },
+  "TEST-146": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2750
+  },
+  "TEST-147": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2870
+  },
+  "TEST-148": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 810
+  },
+  "TEST-149": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2720
+  },
+  "TEST-150": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2880
+  },
+  "TEST-151": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2750
+  },
+  "TEST-152": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2025
+  },
+  "TEST-153": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 2610
+  },
+  "TEST-154": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2396
+  },
+  "TEST-155": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 4320
+  },
+  "TEST-156": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2220
+  },
+  "TEST-157": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2650
+  },
+  "TEST-158": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1500
+  },
+  "TEST-159": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1240
+  },
+  "TEST-160": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1835
+  },
+  "TEST-161": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1330
+  },
+  "TEST-162": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 2440
+  },
+  "TEST-163": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 800
+  },
+  "TEST-164": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1760
+  },
+  "TEST-165": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 775
+  },
+  "TEST-166": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 970
+  },
+  "TEST-167": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 820
+  },
+  "TEST-168": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 970
+  },
+  "TEST-169": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 3470
+  },
+  "TEST-170": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2460
+  },
+  "TEST-171": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2520
+  },
+  "TEST-172": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2310
+  },
+  "TEST-173": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1070
+  },
+  "TEST-174": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1170
+  },
+  "TEST-175": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1930
+  },
+  "TEST-176": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2580
+  },
+  "TEST-177": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 681
+  },
+  "TEST-178": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 3330
+  },
+  "TEST-179": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 4160
+  },
+  "TEST-180": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1990
+  },
+  "TEST-181": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 968
+  },
+  "TEST-182": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "退回",
+    "amount": 1790
+  },
+  "TEST-183": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1950
+  },
+  "TEST-184": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2810
+  },
+  "TEST-185": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2864
+  },
+  "TEST-186": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 3350
+  },
+  "TEST-187": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1260
+  },
+  "TEST-188": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1780
+  },
+  "TEST-189": {
+    "private": 1,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 2010
+  },
+  "TEST-190": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1990
+  },
+  "TEST-191": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 2390
+  },
+  "TEST-192": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1530
+  },
+  "TEST-193": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2850
+  },
+  "TEST-194": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 4060
+  },
+  "TEST-195": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1122
+  },
+  "TEST-196": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1840
+  },
+  "TEST-197": {
+    "private": 1,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 730
+  },
+  "TEST-198": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "退回",
+    "amount": 3080
+  },
+  "TEST-199": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2700
+  },
+  "TEST-200": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2250
+  },
+  "TEST-201": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 2940
+  },
+  "TEST-202": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2930
+  },
+  "TEST-203": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 3220
+  },
+  "TEST-204": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2890
+  },
+  "TEST-205": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1290
+  },
+  "TEST-206": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2166
+  },
+  "TEST-207": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2750
+  },
+  "TEST-208": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 3750
+  },
+  "TEST-209": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1560
+  },
+  "TEST-210": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2250
+  },
+  "TEST-211": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1670
+  },
+  "TEST-212": {
+    "private": 1,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1930
+  },
+  "TEST-213": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2250
+  },
+  "TEST-214": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2550
+  },
+  "TEST-215": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1320
+  },
+  "TEST-216": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2230
+  },
+  "TEST-217": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 1510
+  },
+  "TEST-218": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 3760
+  },
+  "TEST-219": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1984
+  },
+  "TEST-220": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 2620
+  },
+  "TEST-221": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2620
+  },
+  "TEST-222": {
+    "private": 1,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1370
+  },
+  "TEST-223": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 950
+  },
+  "TEST-224": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1890
+  },
+  "TEST-225": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1248
+  },
+  "TEST-226": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 4400
+  },
+  "TEST-227": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1000
+  },
+  "TEST-228": {
+    "private": 1,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1940
+  },
+  "TEST-229": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2780
+  },
+  "TEST-230": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1850
+  },
+  "TEST-231": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 810
+  },
+  "TEST-232": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1019
+  },
+  "TEST-233": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1527
+  },
+  "TEST-234": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 3040
+  },
+  "TEST-235": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1270
+  },
+  "TEST-236": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1770
+  },
+  "TEST-237": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1150
+  },
+  "TEST-238": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1420
+  },
+  "TEST-239": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1840
+  },
+  "TEST-240": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2190
+  },
+  "TEST-241": {
+    "private": 1,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 2670
+  },
+  "TEST-242": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1920
+  },
+  "TEST-243": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1970
+  },
+  "TEST-244": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1517
+  },
+  "TEST-245": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1760
+  },
+  "TEST-246": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2385
+  },
+  "TEST-247": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2270
+  },
+  "TEST-248": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2370
+  },
+  "TEST-249": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1670
+  },
+  "TEST-250": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2284
+  },
+  "TEST-251": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1715
+  },
+  "TEST-252": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2320
+  },
+  "TEST-253": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2180
+  },
+  "TEST-254": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1870
+  },
+  "TEST-255": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1020
+  },
+  "TEST-256": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 3740
+  },
+  "TEST-257": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2840
+  },
+  "TEST-258": {
+    "private": 1,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1690
+  },
+  "TEST-259": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 1550
+  },
+  "TEST-260": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2355
+  },
+  "TEST-261": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2590
+  },
+  "TEST-262": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1330
+  },
+  "TEST-263": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "退回",
+    "amount": 2290
+  },
+  "TEST-264": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 1563
+  },
+  "TEST-265": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 900
+  },
+  "TEST-266": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 691
+  },
+  "TEST-267": {
+    "private": 1,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1080
+  },
+  "TEST-268": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 680
+  },
+  "TEST-269": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1710
+  },
+  "TEST-270": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 3190
+  },
+  "TEST-271": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2080
+  },
+  "TEST-272": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2275
+  },
+  "TEST-273": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 930
+  },
+  "TEST-274": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 3930
+  },
+  "TEST-275": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1480
+  },
+  "TEST-276": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1870
+  },
+  "TEST-277": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1120
+  },
+  "TEST-278": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2135
+  },
+  "TEST-279": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 1340
+  },
+  "TEST-280": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1128
+  },
+  "TEST-281": {
+    "private": 0,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 1980
+  },
+  "TEST-282": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 950
+  },
+  "TEST-283": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 3700
+  },
+  "TEST-284": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2590
+  },
+  "TEST-285": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1610
+  },
+  "TEST-286": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1690
+  },
+  "TEST-287": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2120
+  },
+  "TEST-288": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "退回",
+    "amount": 1960
+  },
+  "TEST-289": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 2240
+  },
+  "TEST-290": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2160
+  },
+  "TEST-291": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "退回",
+    "amount": 1980
+  },
+  "TEST-292": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 860
+  },
+  "TEST-293": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1800
+  },
+  "TEST-294": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2645
+  },
+  "TEST-295": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2040
+  },
+  "TEST-296": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2410
+  },
+  "TEST-297": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 4170
+  },
+  "TEST-298": {
+    "private": 1,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1140
+  },
+  "TEST-299": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1360
+  },
+  "TEST-300": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2400
+  },
+  "TEST-301": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2190
+  },
+  "TEST-302": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2510
+  },
+  "TEST-303": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2190
+  },
+  "TEST-304": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1500
+  },
+  "TEST-305": {
+    "private": 1,
+    "issue": "补票",
+    "decision": "补充",
+    "amount": 3040
+  },
+  "TEST-306": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 2330
+  },
+  "TEST-307": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1280
+  },
+  "TEST-308": {
+    "private": 1,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1997
+  },
+  "TEST-309": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 3020
+  },
+  "TEST-310": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 1510
+  },
+  "TEST-311": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "退回",
+    "amount": 2830
+  },
+  "TEST-312": {
+    "private": 1,
+    "issue": "正常",
+    "decision": "核减",
+    "amount": 1179
+  },
+  "TEST-313": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2125
+  },
+  "TEST-314": {
+    "private": 0,
+    "issue": "重复",
+    "decision": "退回",
+    "amount": 1690
+  },
+  "TEST-315": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 4050
+  },
+  "TEST-316": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 1550
+  },
+  "TEST-317": {
+    "private": 0,
+    "issue": "正常",
+    "decision": "通过",
+    "amount": 2505
+  },
+  "TEST-318": {
+    "private": 1,
+    "issue": "超标",
+    "decision": "核减",
+    "amount": 2180
+  },
+  "TEST-319": {
+    "private": 0,
+    "issue": "超标",
+    "decision": "退回",
+    "amount": 980
+  }
+}

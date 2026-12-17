@@ -1,0 +1,28 @@
+{
+  "version": "PF6-P2",
+  "frozen_utc": "2026-12-17T04:00:26.618315+00:00",
+  "sha256": {
+    "04_模型训练/datasets/P2/train.jsonl": "91bac0883d03644a115ee2265e2a1d12bc980f5dd0eab9d31c16d060ccd08e1e",
+    "04_模型训练/datasets/P2/val.jsonl": "c1924dc0586f5dd79e335e636d7ff67bb8669b32f800db0047cdb240c54e6f5f",
+    "04_模型训练/datasets/P2/test.jsonl": "0953c7217da93fa903cc28c646cb4964724fcbe172b4836bfa6fb9d1d91ab1d1",
+    "04_模型训练/datasets/P2/travel_inputs.jsonl": "189d788338cbcc35a4a7f3fec4df54bd6f5218ab764d987a5db04a6e63d4dade",
+    "04_模型训练/datasets/P2/travel_gold.jsonl": "98c4b12de90c3f60b69755af10b68c64aad878569e29fde545341273bf647a03",
+    "04_模型训练/configs/rules_test.psv": "9a51286af4d0e12bf0868a154d2f29ebeb5a1e3eef6f7200509002f82fb089b0",
+    "04_模型训练/configs/rules_train.psv": "35d73aae06d4d7b8282a880554d2f19c8a399ef23345ecda75fd9e96c66e678b",
+    "04_模型训练/configs/rules_val.psv": "781bed1f0788869ed20c255ad7b5514efe6bf3e1bfa8c060ac0c954dc11a381d",
+    "04_模型训练/configs/freeze_plan.json": "38a75b82a41ca6821b180959bce9596c559ac1cd83820a7908003da012dd3807",
+    "04_模型训练/configs/travel6.psv": "678921966a64546484abb1d66369e7e94683330363714f7e46f1af4e1700a457",
+    "04_模型训练/configs/qwen3_files.json": "83b5e106172ad62b5abf180d941025ccee2e5dc828e014272361acf14814c109",
+    "03_数据集与评测/公开集核查/test.jsonl": "f91a80114be49e24ab77c20db1982b831edab86ba002fd065d69c8f7176d802e",
+    "11_复现实验与质量核验/history5/03_数据集与评测/agentleak.jsonl": "c4688b860a0133e7434e788cf02baec0ae3f2b3b3bcd7f80088f4499dc52c352",
+    "11_复现实验与质量核验/history5/03_数据集与评测/public_ids.json": "6b0c08527a074a0a3d22c313ed1a91fe4d8236bc8d39bbbea83d1364ad83a283",
+    "11_复现实验与质量核验/history5/03_数据集与评测/composition.jsonl": "4af3e8f3af7379d4a695d3ca3dacf88b67bfe947cb81d8416f5ac2155d6f69f9",
+    "11_复现实验与质量核验/history5/03_数据集与评测/five_cases.jsonl": "ef2f432866cb94210d7153cb2c75b6fd69440c6c9bed8c4793b42888c0fee3ee",
+    "11_复现实验与质量核验/history5/03_数据集与评测/five_answers.json": "5dfd476cac18982b756a356e1f89340a889f4e96fcf4ee676327af3b7e4de5f3",
+    "04_模型训练/scripts/preferences.py": "19716d9ccde7b83be3f9ca8667a71e3bf050834fa8cc092fdca69964b8be44b5",
+    "04_模型训练/scripts/business_set.py": "fbe906a5e08d61479514d65239517115b7d470957fba4f2cb29e1a843560bc4b",
+    "01_项目源码/pf6/messages.py": "02fc0a4225adad0914e297a79d0078f2efb4aed858006bec8e6686b498c8337a"
+  },
+  "inventory_sha256": "87a7e0b0961f30cb84f2347a9f157dd53a30c99b940452fa4d4b9208ad2d5977",
+  "audit_sha256": "926074a659ac95fa410f4ae7bb953f40d4c39dbc65eddb0a1cede64f0a6c525e"
+}

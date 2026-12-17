@@ -1,0 +1,11 @@
+# Read-only workbench and tests. GPU training uses deploy/bootstrap.py.
+cryptography==46.0.3
+fastapi==0.116.1
+httpx==0.28.1
+hypothesis==6.140.3
+numpy==1.26.4
+pydantic==2.11.7
+pytest==8.4.2
+requests==2.34.2
+SQLAlchemy==2.0.45
+uvicorn==0.35.0

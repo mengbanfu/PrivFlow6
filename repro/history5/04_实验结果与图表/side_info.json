@@ -1,0 +1,71 @@
+{
+  "per_route_safe": [
+    "客运"
+  ],
+  "methods": [
+    {
+      "method": "LOCAL",
+      "n": 192,
+      "contexts": 69,
+      "unique": 44,
+      "released": 192,
+      "delegated": 0,
+      "unsafe_contexts": 30
+    },
+    {
+      "method": "VALUE",
+      "n": 192,
+      "contexts": 69,
+      "unique": 16,
+      "released": 148,
+      "delegated": 44,
+      "unsafe_contexts": 16
+    },
+    {
+      "method": "FIXED_RAIL",
+      "n": 192,
+      "contexts": 69,
+      "unique": 24,
+      "released": 128,
+      "delegated": 64,
+      "unsafe_contexts": 16
+    },
+    {
+      "method": "FIXED_SAFE",
+      "n": 192,
+      "contexts": 69,
+      "unique": 0,
+      "released": 64,
+      "delegated": 128,
+      "unsafe_contexts": 0
+    },
+    {
+      "method": "PF_COARSE",
+      "n": 192,
+      "contexts": 69,
+      "unique": 24,
+      "released": 136,
+      "delegated": 56,
+      "unsafe_contexts": 16
+    },
+    {
+      "method": "PF_KNOWN",
+      "n": 192,
+      "contexts": 69,
+      "unique": 0,
+      "released": 114,
+      "delegated": 78,
+      "unsafe_contexts": 0
+    },
+    {
+      "method": "DELEGATE",
+      "n": 192,
+      "contexts": 69,
+      "unique": 0,
+      "released": 0,
+      "delegated": 192,
+      "unsafe_contexts": 0
+    }
+  ],
+  "best_safe_releases": 114
+}

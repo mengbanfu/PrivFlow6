@@ -1,0 +1,73 @@
+{
+  "started": "2026-12-17T06:45:50.703500+00:00",
+  "freeze": "8f61238f3f406c5a24dd08484e1de40c667154d72eef34859d331350c61a43c2",
+  "code": {
+    "01_项目源码/agents/extension.py": "1160bf6c2b66937293facdb67309e9bd754f62dbff2b2a2156a952def7ad5a5b",
+    "01_项目源码/agents/flow.py": "3f9505b33de8040be1480e97da9d061e616b3898786dc0266d68ac8da6a14647",
+    "01_项目源码/agents/local.py": "a79e2e0e4e3595d522261a009c15732ff27fcfd2f794b601eb5075a68aca75c3",
+    "01_项目源码/business.py": "e56f98b52202c0b6f6f06a20ec4a4bd07389cf8dba21f748fff32ca76c1b8a47",
+    "01_项目源码/checks.py": "0e9414df8e568f042668e1b00c1919c24a978cd7cb0ca2ea0f71cef2bf440115",
+    "01_项目源码/field_study.py": "4663640a277da95b62bf8a2bc9801d9d62ebf45181e5d9c1bd0101a68b479e4b",
+    "01_项目源码/models.py": "201b45ec8362d7d3ce704b6aee9a2191249bae6f1c9639630a0867a596351277",
+    "01_项目源码/pf6/__init__.py": "5c463b2e7210f3db0c540bd53f78dfef96ceeb470321def973d6844adc32b70e",
+    "01_项目源码/pf6/advice.py": "35207980c302a9586a31344395137881b3a7766efeb89512cac41a1679daacfe",
+    "01_项目源码/pf6/engine.py": "811ea08b6bcb95a26d12443040b6fff2724f3d9fec834f562b463d85fe17aa57",
+    "01_项目源码/pf6/messages.py": "02fc0a4225adad0914e297a79d0078f2efb4aed858006bec8e6686b498c8337a",
+    "01_项目源码/pf6/service.py": "6c1ca3dac14ffb54a5e41869e0129a61e7af50620b0c39672558b2882e095be9",
+    "01_项目源码/privacy/guard.py": "f165342e31b9b9789d5792ae5bee42a6e756d4a2196ed0f33f40b0913bb3c24e",
+    "01_项目源码/privacy/vault.py": "a180a3631b64260491dcfd8fd308b3e2eb7b9c3f2ea42e1caa6bd180ae44339e",
+    "01_项目源码/public_eval.py": "c098238316ced5b79579be557395ba4d8c58a4c4a36ebcac6facb156ebb5e5d9",
+    "01_项目源码/settings.py": "1bffaba6e5b19e7c5b9a9471be95e1bd38f9d1359504bf70d65885c72ea64178",
+    "04_模型训练/evaluation/business_report.py": "eca0141a45753f9f2052767f9df688866a23e6994d5675ef40373c3e8f8e45b0",
+    "04_模型训练/evaluation/business_run.py": "34b602729819203980b9d1256e4f9823162f1f3290acb29b471fe8b23e434431",
+    "04_模型训练/evaluation/common.py": "f5ebd5e700260e7e1ad61becfc56d390c24d9082ae9a3acc0d660ef778f2fb18",
+    "04_模型训练/evaluation/composition.py": "31903620ef927db46f636b8c5ade27767785a703d9c091e5ffa44c7e7f2eaa0c",
+    "04_模型训练/evaluation/deployment.py": "a5536cfcb742724b3f162d525b94463ef76f98f88738a12d87d82071378e0999",
+    "04_模型训练/evaluation/evaluate.py": "f44e53690a19d1b07daabf5f42762b00ed324c068d4fe3ab5140ff591a121807",
+    "04_模型训练/evaluation/external.py": "6c3f97bdc5fedb6c8dbe7e7d90f9735b14b269882b61bd5c42c8bd99afde7825",
+    "04_模型训练/evaluation/metrics.py": "e0074480dbfb64f2579c6c6a8d7dd7ee3dc6c41f52d5beb4bfd4e7d75426d9d8",
+    "04_模型训练/evaluation/policy_eval.py": "5d17e0a11f4cf87d98c2202bcbe06c053fee41608149780d4e575d9bb55b577e",
+    "04_模型训练/evaluation/publish_board.py": "f627f83d2978bf3c6ca1544e1ab3e482b8f3d4c6c7fe74e974058d2cde5f4580",
+    "04_模型训练/evaluation/ranking.py": "817f5c67b6f515dccea4ab4d394b6e6c55cfc94aa3ec5386a7feee7bb519625e",
+    "04_模型训练/evaluation/statistics_report.py": "87b1b1af247753f5240c00fed349e3bc67f058de6a215eeb638f7960bfc43e3c"
+  },
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9",
+  "section": "public",
+  "versions": {
+    "python": "3.11.9",
+    "os": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "torch": "2.5.1+cu124",
+      "transformers": "4.57.3",
+      "tokenizers": "0.22.1",
+      "accelerate": "1.12.0",
+      "bitsandbytes": "0.48.2",
+      "peft": "0.17.1",
+      "safetensors": "0.7.0",
+      "huggingface-hub": "0.36.0"
+    },
+    "cuda_runtime": "12.4",
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "sm": [
+      8,
+      9
+    ]
+  },
+  "arms": {
+    "E0": "base",
+    "E3": "dpo"
+  },
+  "adapter_runs": {
+    "dpo": "dpo"
+  },
+  "adapters": {
+    "dpo": "be3db3a4bda56aa4f265a30b6835c424fde2c07864c543e06df268b48603bd67"
+  },
+  "decoder": "sum log p(action, EOS), Y iff strictly larger, no sampling",
+  "batch": 4,
+  "max_length": 512,
+  "quantization": "bnb NF4-double BF16 compute",
+  "seed": 261217,
+  "reuse": "P2/D controlled results share raw proposals. AgentLeak panel shares the first hop, then uses the surviving candidates. All-fields policies share the three proposals."
+}

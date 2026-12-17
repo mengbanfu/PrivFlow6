@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-17T08:47:52.213999+00:00",
+  "files": {
+    "config.json": "e64ecd2d3e0b04e5b06fa8e5ff6fe4847bfdd84c3a85dc7aa115076233c88e78",
+    "events.jsonl": "5362f4c139496e67d84a46ed0e1fdd14f302a173862eed6ec585f3bc72f61157",
+    "gpu.jsonl": "a0fa7220a75aa0d4347a73b2a18b7220a320d6eb6b5e3646ab91c44b8f0e07b1",
+    "traces.jsonl": "3384c2a9fbcc2d76d86962fd8a419cbabda733db4284d8ccb67be99b797bc5b7"
+  },
+  "cases": 864,
+  "errors": 2,
+  "role_calls": 4315,
+  "advice_edges": 3449,
+  "peak_allocated_MiB": 1881.46,
+  "peak_reserved_MiB": 2340.0
+}

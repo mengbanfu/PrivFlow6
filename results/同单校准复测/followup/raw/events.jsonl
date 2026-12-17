@@ -1,0 +1,5 @@
+{"utc":"2026-12-17T07:44:24.597780+00:00","action":"start","load_s":7.513344299999517}
+{"utc":"2026-12-17T07:44:50.527354+00:00","action":"scored","group":"base","n":512,"total":512,"seconds":25.341484199998376,"errors":0,"peak_allocated_MiB":1881.46,"peak_reserved_MiB":2352.0}
+{"utc":"2026-12-17T07:45:16.120373+00:00","action":"scored","group":"sft","n":512,"total":512,"seconds":25.591205299999274,"errors":0,"peak_allocated_MiB":1881.46,"peak_reserved_MiB":2352.0}
+{"utc":"2026-12-17T07:45:41.219950+00:00","action":"scored","group":"dpo","n":512,"total":512,"seconds":25.098990200000117,"errors":0,"peak_allocated_MiB":1881.46,"peak_reserved_MiB":2352.0}
+{"utc":"2026-12-17T07:45:41.220952+00:00","action":"done","queries":1536,"errors":0,"scoring_s":76.03533079999943,"load_s":7.513344299999517,"peak_allocated_MiB":1881.46,"peak_reserved_MiB":2352.0}

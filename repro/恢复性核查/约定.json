@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-17T07:57:45.951962+00:00",
+  "policy": "d76cd49457437481b85534720920521ddd91e7bfce1c9e92f74ff352e07ab1e3",
+  "prefix": {
+    "traces.jsonl": {
+      "length": 1277935,
+      "lines": 108,
+      "sha256": "b1c50df91beb0e7ffb7de22211b214bee9736443508a29afa8af353e8100e119"
+    },
+    "events.jsonl": {
+      "length": 3361,
+      "lines": 20,
+      "sha256": "ebfe177f6b610c3d3637a134eb056b64069cc9c8782e73ad2bd87ce83f1295b8"
+    },
+    "gpu.jsonl": {
+      "length": 10469,
+      "lines": 92,
+      "sha256": "12b4e9d7ffaeb5f40149b70c15c8ffe0b212189fc93edc2145ff560baf0ca15a"
+    },
+    "config.json": {
+      "length": 6239,
+      "lines": 102,
+      "sha256": "e64ecd2d3e0b04e5b06fa8e5ff6fe4847bfdd84c3a85dc7aa115076233c88e78"
+    }
+  }
+}

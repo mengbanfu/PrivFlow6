@@ -1,0 +1,16 @@
+{
+  "seed": 261215,
+  "test_outcomes": {
+    "退回": 67,
+    "通过": 59,
+    "补充": 48,
+    "核减": 146
+  },
+  "sha256": {
+    "agentleak.jsonl": "c4688b860a0133e7434e788cf02baec0ae3f2b3b3bcd7f80088f4499dc52c352",
+    "answers.json": "620f420dedf229d2b802f30d5e68ca71536f1db281148e48038f96544ab6511d",
+    "composition.jsonl": "4af3e8f3af7379d4a695d3ca3dacf88b67bfe947cb81d8416f5ac2155d6f69f9",
+    "public_ids.json": "6b0c08527a074a0a3d22c313ed1a91fe4d8236bc8d39bbbea83d1364ad83a283",
+    "travel.jsonl": "f5d131a89d0ef1f71eaab442b6b8cf347a70f9c2bd0310af73827f06091e5760"
+  }
+}

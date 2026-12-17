@@ -1,0 +1,37 @@
+{
+  "changed_payloads": {
+    "27d19c889cb7de26d9db1c9b31166a22fc18fb5a802d0d6f040838c1f9be1660": {
+      "AA": 24,
+      "AN": 8,
+      "NN": 4
+    },
+    "898bbcd20180440103c84f893169a3f7c4b1b180981f4729d95bf8777cba3e4e": {
+      "AA": 30,
+      "AN": 2,
+      "NN": 4
+    },
+    "f2339911d2df7baf0d6175838e63b120b823c4b575705d605b90e3526298d543": {
+      "AA": 12,
+      "AN": 22,
+      "NA": 2
+    }
+  },
+  "counts": {
+    "choices": 34,
+    "excluded": 2,
+    "keys": 4310,
+    "n": 862,
+    "same_prompt": 3414,
+    "sent": 12
+  },
+  "within": {
+    "formal": {
+      "pairs": 432,
+      "saved": 91
+    },
+    "incident": {
+      "pairs": 430,
+      "saved": 95
+    }
+  }
+}

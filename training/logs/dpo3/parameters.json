@@ -1,0 +1,9 @@
+{
+  "base": 1720574976,
+  "trainable": 3211264,
+  "with_adapter": 1723786240,
+  "trainable_fraction": 0.001862913118508244,
+  "lora_modules": 112,
+  "nf4_modules": 196,
+  "initial_adapter_tensor_digest": "0f67653d9c675b70671eddef4e93dc3de34107378c22d0805aceb48a015391cd"
+}

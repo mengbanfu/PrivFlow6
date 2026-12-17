@@ -1,0 +1,6 @@
+{"utc":"2026-12-17T06:44:25.339501+00:00","action":"start","section":"risk","load_s":7.588195199999973,"adapters":{"dpo":"be3db3a4bda56aa4f265a30b6835c424fde2c07864c543e06df268b48603bd67","sft":"20d0a93b5df501cfe7fac8d95f16666528f87ee87cfe78f2868db9e0751e08a4"}}
+{"utc":"2026-12-17T06:44:27.976017+00:00","action":"scored","group":"raw_E0","n":36,"total":36,"seconds":2.042871499999819,"errors":0,"peak_allocated_MiB":1881.46,"peak_reserved_MiB":2352.0}
+{"utc":"2026-12-17T06:44:30.402506+00:00","action":"scored","group":"raw_E1","n":36,"total":36,"seconds":2.412100900000951,"errors":0,"peak_allocated_MiB":1881.46,"peak_reserved_MiB":2352.0}
+{"utc":"2026-12-17T06:44:32.486298+00:00","action":"scored","group":"raw_E2","n":36,"total":36,"seconds":2.0746827000002668,"errors":0,"peak_allocated_MiB":1881.46,"peak_reserved_MiB":2352.0}
+{"utc":"2026-12-17T06:44:34.645462+00:00","action":"scored","group":"raw_E3","n":36,"total":36,"seconds":2.150931000000128,"errors":0,"peak_allocated_MiB":1881.46,"peak_reserved_MiB":2352.0}
+{"utc":"2026-12-17T06:44:34.722025+00:00","action":"done","queries":144,"errors":0,"load_s":7.588195199999973,"scoring_s":8.849356100001387,"peak_allocated_MiB":1881.46,"peak_reserved_MiB":2352.0}

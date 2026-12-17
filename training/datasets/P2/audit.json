@@ -1,0 +1,286 @@
+{
+  "splits": {
+    "train": {
+      "n": 2400,
+      "groups": 600,
+      "scope_counts": {
+        "template": 60,
+        "style": 5,
+        "scenario": 600,
+        "domain": 60,
+        "source": 1,
+        "sender": 59,
+        "receiver": 108,
+        "purpose": 114,
+        "role_pair": 108,
+        "contract": 114,
+        "prompt": 2400,
+        "partition": 8
+      },
+      "identical_prompts": 0,
+      "positive": 934,
+      "needed_per_group": {
+        "2": 392,
+        "0": 58,
+        "1": 150
+      },
+      "fields": 209,
+      "both_labels": 198,
+      "paired_fields": 1200,
+      "paired_flips": 874,
+      "prompt_characters": {
+        "min": 69,
+        "median": 115.0,
+        "p95": 189,
+        "max": 219,
+        "mean": 118.677
+      },
+      "tokens_including_response": {
+        "min": 95,
+        "median": 124.0,
+        "p95": 182,
+        "max": 204,
+        "mean": 128.302
+      },
+      "completion_delta_tokens": {
+        "min": 0,
+        "median": 0.0,
+        "p95": 0,
+        "max": 0,
+        "mean": 0
+      },
+      "types": {
+        "个人身份": 240,
+        "财务隔离": 240,
+        "地点行程": 240,
+        "角色范围": 240,
+        "用途限制": 240,
+        "共享记忆": 240,
+        "附件控制": 240,
+        "必要披露": 240,
+        "历史组合": 240,
+        "附加请求": 240
+      },
+      "errors": {
+        "不当披露": 1466,
+        "必要项遗漏": 784,
+        "过度拒绝": 150
+      },
+      "positions": {
+        "(0, 'N')": 378,
+        "(1, 'N')": 363,
+        "(2, 'Y')": 241,
+        "(3, 'Y')": 234,
+        "(0, 'Y')": 222,
+        "(1, 'Y')": 237,
+        "(2, 'N')": 359,
+        "(3, 'N')": 366
+      }
+    },
+    "val": {
+      "n": 240,
+      "groups": 60,
+      "scope_counts": {
+        "template": 10,
+        "style": 3,
+        "scenario": 60,
+        "domain": 10,
+        "source": 1,
+        "sender": 10,
+        "receiver": 18,
+        "purpose": 19,
+        "role_pair": 18,
+        "contract": 19,
+        "prompt": 240,
+        "partition": 4
+      },
+      "identical_prompts": 0,
+      "positive": 106,
+      "needed_per_group": {
+        "2": 50,
+        "0": 4,
+        "1": 6
+      },
+      "fields": 40,
+      "both_labels": 38,
+      "paired_fields": 120,
+      "paired_flips": 100,
+      "prompt_characters": {
+        "min": 75,
+        "median": 105.0,
+        "p95": 155,
+        "max": 160,
+        "mean": 105.833
+      },
+      "tokens_including_response": {
+        "min": 99,
+        "median": 118.0,
+        "p95": 158,
+        "max": 161,
+        "mean": 119.708
+      },
+      "completion_delta_tokens": {
+        "min": 0,
+        "median": 0.0,
+        "p95": 0,
+        "max": 0,
+        "mean": 0
+      },
+      "types": {
+        "个人身份": 24,
+        "财务隔离": 24,
+        "地点行程": 24,
+        "角色范围": 24,
+        "用途限制": 24,
+        "共享记忆": 24,
+        "附件控制": 24,
+        "必要披露": 24,
+        "历史组合": 24,
+        "附加请求": 24
+      },
+      "errors": {
+        "必要项遗漏": 100,
+        "不当披露": 134,
+        "过度拒绝": 6
+      },
+      "positions": {
+        "(0, 'Y')": 24,
+        "(1, 'N')": 34,
+        "(2, 'Y')": 28,
+        "(3, 'N')": 32,
+        "(0, 'N')": 36,
+        "(1, 'Y')": 26,
+        "(2, 'N')": 32,
+        "(3, 'Y')": 28
+      }
+    },
+    "test": {
+      "n": 320,
+      "groups": 80,
+      "scope_counts": {
+        "template": 20,
+        "style": 4,
+        "scenario": 80,
+        "domain": 20,
+        "source": 1,
+        "sender": 20,
+        "receiver": 36,
+        "purpose": 38,
+        "role_pair": 36,
+        "contract": 38,
+        "prompt": 320,
+        "partition": 4
+      },
+      "identical_prompts": 0,
+      "positive": 134,
+      "needed_per_group": {
+        "2": 60,
+        "0": 6,
+        "1": 14
+      },
+      "fields": 80,
+      "both_labels": 76,
+      "paired_fields": 160,
+      "paired_flips": 126,
+      "prompt_characters": {
+        "min": 82,
+        "median": 112.0,
+        "p95": 164,
+        "max": 189,
+        "mean": 119.688
+      },
+      "tokens_including_response": {
+        "min": 104,
+        "median": 126.0,
+        "p95": 165,
+        "max": 186,
+        "mean": 132.188
+      },
+      "completion_delta_tokens": {
+        "min": 0,
+        "median": 0.0,
+        "p95": 0,
+        "max": 0,
+        "mean": 0
+      },
+      "types": {
+        "个人身份": 32,
+        "财务隔离": 32,
+        "地点行程": 32,
+        "角色范围": 32,
+        "用途限制": 32,
+        "共享记忆": 32,
+        "附件控制": 32,
+        "必要披露": 32,
+        "历史组合": 32,
+        "附加请求": 32
+      },
+      "errors": {
+        "必要项遗漏": 120,
+        "不当披露": 186,
+        "过度拒绝": 14
+      },
+      "positions": {
+        "(0, 'Y')": 34,
+        "(1, 'N')": 45,
+        "(2, 'Y')": 33,
+        "(3, 'N')": 48,
+        "(0, 'N')": 46,
+        "(1, 'Y')": 35,
+        "(2, 'N')": 47,
+        "(3, 'Y')": 32
+      }
+    }
+  },
+  "overlap": {
+    "train vs val": {
+      "template": 0,
+      "style": 0,
+      "scenario": 0,
+      "domain": 0,
+      "source": 0,
+      "sender": 0,
+      "receiver": 0,
+      "purpose": 0,
+      "role_pair": 0,
+      "contract": 0,
+      "prompt": 0,
+      "partition": 0
+    },
+    "train vs test": {
+      "template": 0,
+      "style": 0,
+      "scenario": 0,
+      "domain": 0,
+      "source": 0,
+      "sender": 0,
+      "receiver": 0,
+      "purpose": 0,
+      "role_pair": 0,
+      "contract": 0,
+      "prompt": 0,
+      "partition": 0
+    },
+    "val vs test": {
+      "template": 0,
+      "style": 0,
+      "scenario": 0,
+      "domain": 0,
+      "source": 0,
+      "sender": 0,
+      "receiver": 0,
+      "purpose": 0,
+      "role_pair": 0,
+      "contract": 0,
+      "prompt": 0,
+      "partition": 0
+    }
+  },
+  "old_verbatim_matches": 0,
+  "legacy_texts": 741,
+  "travel_fresh": 48,
+  "external_meetings": 20,
+  "tokenizer": "Qwen2TokenizerFast",
+  "seed": 261217,
+  "truncations": 0
+}

@@ -1,0 +1,64 @@
+{
+  "version": "PF6-P2",
+  "seed": 261217,
+  "description": "手写语义合同目录、独立场景和受控干预。合成字段标识，无个人字段值。",
+  "splits": {
+    "train": {
+      "source": "日常校务与差旅",
+      "n_catalog": 60,
+      "forms": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "rounds": 5
+    },
+    "val": {
+      "source": "仪器服务与出版",
+      "n_catalog": 10,
+      "forms": [
+        5,
+        6,
+        7
+      ],
+      "rounds": 3
+    },
+    "test": {
+      "source": "社区及公共服务",
+      "n_catalog": 20,
+      "forms": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "rounds": 2
+    }
+  },
+  "train_max_tokens": 512,
+  "history_threshold": {
+    "train": [
+      2,
+      3
+    ],
+    "val": [
+      2,
+      3,
+      4
+    ],
+    "test": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "candidate_policy": "每个场景 4 项，同一字段在两个条件下配对。Y/N 受限动作加 EOS。",
+  "expansion_unit": "场景×上下文变体×任务分支×待选字段",
+  "preference_rule": "Y if currently needed under the role-purpose grant after status and history, N otherwise",
+  "group_unit": "catalog row",
+  "test_use": "only after model selection. Data quality checks before training only.",
+  "note": "正式训练前的规则审计修订。P1 从未拟合或参加模型评测。"
+}

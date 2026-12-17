@@ -1,0 +1,18 @@
+{
+  "step": 600,
+  "best": {
+    "step": 600,
+    "epoch": 2,
+    "loss": 0.666605716982546,
+    "sha256": "f57b5f79d526405c6de2666aaef4e2aa3c9292194c533ff81820d6861b2da4c2",
+    "directory": "best-00600"
+  },
+  "elapsed_s": 1349.9831045,
+  "train_s": 977.5908654000232,
+  "epoch_s": 0.0,
+  "ref_s": 303.8908742000003,
+  "load_and_prepare_s": 8.540983500000038,
+  "peak_allocated_MiB": 1557.55,
+  "peak_reserved_MiB": 1784.0,
+  "ref_sha": "7872e2ed5b6724921c3924d21fca6e3265da11ed6ef36731b92b49490c96101c"
+}

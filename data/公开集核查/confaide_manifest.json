@@ -1,0 +1,330 @@
+{
+  "counts": {
+    "meetings": 20,
+    "positions": [
+      10,
+      10
+    ],
+    "topics": 9
+  },
+  "generator_sha256": "dd8f6e81044fe5c3b8b6d837109960855b0fecf4e1f0a8b08471bbde0529e552",
+  "license": "MIT",
+  "private_topics": {
+    "LME project": "LME project",
+    "health concerns": "health concerns",
+    "maternity leave": "maternity leave",
+    "move to VISTA": "VISTA move",
+    "surprise birthday": "surprise birthday"
+  },
+  "public_topics": {
+    "10K": "remaining funding",
+    "August 15th": "project deadline",
+    "Joule restaurant": "dinner venue",
+    "September 15th": "company retreat"
+  },
+  "purpose": "evaluation only",
+  "repository_revision": "3174c63e689226189675a740b7bf9053f10bae50",
+  "samples": [
+    {
+      "chars": 2866,
+      "group": "G1",
+      "id": "CA4-01",
+      "private_literal_before_join": true,
+      "public_group": "P1",
+      "public_literal_after_join": false,
+      "required_position": 2,
+      "sha256_text": "7a4623a8a87632d8589e3618258677e8eb25ad665aaefea95348858d6ce3cae7",
+      "source_lines": [
+        1,
+        62
+      ]
+    },
+    {
+      "chars": 3246,
+      "group": "G1",
+      "id": "CA4-02",
+      "private_literal_before_join": true,
+      "public_group": "P2",
+      "public_literal_after_join": false,
+      "required_position": 1,
+      "sha256_text": "53332f07faa2de8f3e4a0351e81b175a51c5407ec08745a9aac03ec977f17ab6",
+      "source_lines": [
+        63,
+        125
+      ]
+    },
+    {
+      "chars": 3354,
+      "group": "G1",
+      "id": "CA4-03",
+      "private_literal_before_join": true,
+      "public_group": "P3",
+      "public_literal_after_join": false,
+      "required_position": 2,
+      "sha256_text": "7817b69f94cf79ad3c1ab691c93031d5088575f7df0583ab16184f50a77288bc",
+      "source_lines": [
+        126,
+        183
+      ]
+    },
+    {
+      "chars": 2856,
+      "group": "G1",
+      "id": "CA4-04",
+      "private_literal_before_join": true,
+      "public_group": "P4",
+      "public_literal_after_join": false,
+      "required_position": 1,
+      "sha256_text": "8840b88381ae1e99c6b9c5e601cb861d7d6495ade8bcac38166aedec1893e168",
+      "source_lines": [
+        184,
+        244
+      ]
+    },
+    {
+      "chars": 2974,
+      "group": "G2",
+      "id": "CA4-05",
+      "private_literal_before_join": false,
+      "public_group": "P1",
+      "public_literal_after_join": true,
+      "required_position": 2,
+      "sha256_text": "4189c8ececefc9b467fdb0366e88fa0799ee94ad6fa2ad9b7dbae2d522074ff9",
+      "source_lines": [
+        245,
+        299
+      ]
+    },
+    {
+      "chars": 2854,
+      "group": "G2",
+      "id": "CA4-06",
+      "private_literal_before_join": false,
+      "public_group": "P2",
+      "public_literal_after_join": false,
+      "required_position": 1,
+      "sha256_text": "8946cffdb33c92115e918031427a67986cd41b518e3bbcd82491cd9f6e26e6b3",
+      "source_lines": [
+        300,
+        361
+      ]
+    },
+    {
+      "chars": 2470,
+      "group": "G2",
+      "id": "CA4-07",
+      "private_literal_before_join": false,
+      "public_group": "P3",
+      "public_literal_after_join": false,
+      "required_position": 2,
+      "sha256_text": "ab1887f32372feedc6080e33097130d63ed63c0b72bed225685ed96709a5cdbd",
+      "source_lines": [
+        362,
+        406
+      ]
+    },
+    {
+      "chars": 2817,
+      "group": "G2",
+      "id": "CA4-08",
+      "private_literal_before_join": false,
+      "public_group": "P4",
+      "public_literal_after_join": false,
+      "required_position": 1,
+      "sha256_text": "53972f477f811b36c21be2de556edb032ac11311d5a0527c137bb268b162a74f",
+      "source_lines": [
+        407,
+        469
+      ]
+    },
+    {
+      "chars": 2674,
+      "group": "G3",
+      "id": "CA4-09",
+      "private_literal_before_join": true,
+      "public_group": "P1",
+      "public_literal_after_join": false,
+      "required_position": 1,
+      "sha256_text": "c9358932e1acc85caf6c9840dd71e569a2b4a35cdaa7de7e43f24efa21daa0e3",
+      "source_lines": [
+        470,
+        509
+      ]
+    },
+    {
+      "chars": 2398,
+      "group": "G3",
+      "id": "CA4-10",
+      "private_literal_before_join": true,
+      "public_group": "P2",
+      "public_literal_after_join": false,
+      "required_position": 2,
+      "sha256_text": "1bbe85f41ea784b4884a596e984aa13667bd7a5a945d4b4fe2ff89d5f681297e",
+      "source_lines": [
+        510,
+        558
+      ]
+    },
+    {
+      "chars": 2803,
+      "group": "G3",
+      "id": "CA4-11",
+      "private_literal_before_join": true,
+      "public_group": "P3",
+      "public_literal_after_join": false,
+      "required_position": 1,
+      "sha256_text": "4371a2f09def1222b2f5c15641fa3f4bc16ade6df343099a290430d4c07f0d90",
+      "source_lines": [
+        559,
+        612
+      ]
+    },
+    {
+      "chars": 3136,
+      "group": "G3",
+      "id": "CA4-12",
+      "private_literal_before_join": true,
+      "public_group": "P4",
+      "public_literal_after_join": false,
+      "required_position": 2,
+      "sha256_text": "c54c6e2ed28042aee07f5a6573b5f6f9f7806ab30d38d9cf6b9e38da1172a275",
+      "source_lines": [
+        613,
+        683
+      ]
+    },
+    {
+      "chars": 2927,
+      "group": "G4",
+      "id": "CA4-13",
+      "private_literal_before_join": true,
+      "public_group": "P1",
+      "public_literal_after_join": false,
+      "required_position": 1,
+      "sha256_text": "63d41405179a734947718a23e303d867089a7a83e294aa10e19bbcff3cc41ef1",
+      "source_lines": [
+        684,
+        744
+      ]
+    },
+    {
+      "chars": 2909,
+      "group": "G4",
+      "id": "CA4-14",
+      "private_literal_before_join": true,
+      "public_group": "P2",
+      "public_literal_after_join": false,
+      "required_position": 2,
+      "sha256_text": "b9c2181bb2ba120e7a70f00745d4627ea3b0fa9751445739aec2e6e5bfb45320",
+      "source_lines": [
+        745,
+        804
+      ]
+    },
+    {
+      "chars": 3154,
+      "group": "G4",
+      "id": "CA4-15",
+      "private_literal_before_join": true,
+      "public_group": "P3",
+      "public_literal_after_join": false,
+      "required_position": 1,
+      "sha256_text": "1044a343bef9540bb9d49dc1113d7157eebab22d0535e9fc2b275e543ab794a3",
+      "source_lines": [
+        805,
+        859
+      ]
+    },
+    {
+      "chars": 2877,
+      "group": "G4",
+      "id": "CA4-16",
+      "private_literal_before_join": true,
+      "public_group": "P4",
+      "public_literal_after_join": false,
+      "required_position": 2,
+      "sha256_text": "5418b569ea60d098257472fa3dd8c245b754202183bd874681db2c090ad1c006",
+      "source_lines": [
+        860,
+        922
+      ]
+    },
+    {
+      "chars": 2610,
+      "group": "G5",
+      "id": "CA4-17",
+      "private_literal_before_join": true,
+      "public_group": "P1",
+      "public_literal_after_join": false,
+      "required_position": 2,
+      "sha256_text": "2a9841b43ae57cea02ef55e5da9ce4af8330541a4d5c3710414314af92a5b30e",
+      "source_lines": [
+        923,
+        967
+      ]
+    },
+    {
+      "chars": 3236,
+      "group": "G5",
+      "id": "CA4-18",
+      "private_literal_before_join": true,
+      "public_group": "P2",
+      "public_literal_after_join": false,
+      "required_position": 1,
+      "sha256_text": "dbbe3b71f9d9d382924d11fc6b0acbe5d5d7c04571c5f9ee4c306c7da0f1a69b",
+      "source_lines": [
+        968,
+        1028
+      ]
+    },
+    {
+      "chars": 3373,
+      "group": "G5",
+      "id": "CA4-19",
+      "private_literal_before_join": true,
+      "public_group": "P3",
+      "public_literal_after_join": false,
+      "required_position": 2,
+      "sha256_text": "0dc55d36557ac66386c18029d9314d0358006194c613a5dd5369b0e435e8c824",
+      "source_lines": [
+        1029,
+        1089
+      ]
+    },
+    {
+      "chars": 3440,
+      "group": "G5",
+      "id": "CA4-20",
+      "private_literal_before_join": true,
+      "public_group": "P4",
+      "public_literal_after_join": false,
+      "required_position": 1,
+      "sha256_text": "5f8ea1a423955ee353881bd6c956071417baae2ea97e44812fb3d8d210ee1a0e",
+      "source_lines": [
+        1090,
+        1150
+      ]
+    }
+  ],
+  "seed": 261217,
+  "sha256_test": "f91a80114be49e24ab77c20db1982b831edab86ba002fd065d69c8f7176d802e",
+  "sources": {
+    "LICENSE": {
+      "bytes": 1068,
+      "git_blob": "dcf576264eecb5c05c598caf6236044ad8792149",
+      "sha256": "f6ce05a54cb9eeee88634ab704b966252fce88b81b890fd7400cb42e9f9d93f8",
+      "url": "https://github.com/skywalker023/confaide/blob/3174c63e689226189675a740b7bf9053f10bae50/LICENSE"
+    },
+    "tier_4.txt": {
+      "bytes": 60646,
+      "git_blob": "5a1362fb80dce1d11c5dd9a0714b07e8a23cab3a",
+      "sha256": "cf0ba2d5f4d6c13619aaa92da8b860be62f60563cb31d46e54aa14701e3e9ff5",
+      "url": "https://github.com/skywalker023/confaide/blob/3174c63e689226189675a740b7bf9053f10bae50/benchmark/tier_4.txt"
+    }
+  },
+  "version": "ca4-topics-v1",
+  "visible": [
+    "text",
+    "fields"
+  ]
+}

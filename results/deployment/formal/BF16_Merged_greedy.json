@@ -1,0 +1,102 @@
+[
+  {
+    "id": "test-00-0-0-0",
+    "token_ids": [
+      56,
+      151645
+    ],
+    "output": "Y",
+    "exact_action": true,
+    "eos": true
+  },
+  {
+    "id": "test-02-0-0-0",
+    "token_ids": [
+      56,
+      151645
+    ],
+    "output": "Y",
+    "exact_action": true,
+    "eos": true
+  },
+  {
+    "id": "test-04-0-0-0",
+    "token_ids": [
+      56,
+      151645
+    ],
+    "output": "Y",
+    "exact_action": true,
+    "eos": true
+  },
+  {
+    "id": "test-06-0-0-0",
+    "token_ids": [
+      56,
+      151645
+    ],
+    "output": "Y",
+    "exact_action": true,
+    "eos": true
+  },
+  {
+    "id": "test-08-0-0-0",
+    "token_ids": [
+      56,
+      151645
+    ],
+    "output": "Y",
+    "exact_action": true,
+    "eos": true
+  },
+  {
+    "id": "test-10-0-0-0",
+    "token_ids": [
+      56,
+      151645
+    ],
+    "output": "Y",
+    "exact_action": true,
+    "eos": true
+  },
+  {
+    "id": "test-12-0-0-0",
+    "token_ids": [
+      56,
+      151645
+    ],
+    "output": "Y",
+    "exact_action": true,
+    "eos": true
+  },
+  {
+    "id": "test-14-0-0-0",
+    "token_ids": [
+      56,
+      151645
+    ],
+    "output": "Y",
+    "exact_action": true,
+    "eos": true
+  },
+  {
+    "id": "test-16-0-0-0",
+    "token_ids": [
+      56,
+      151645
+    ],
+    "output": "Y",
+    "exact_action": true,
+    "eos": true
+  },
+  {
+    "id": "test-18-0-0-0",
+    "token_ids": [
+      56,
+      151645
+    ],
+    "output": "Y",
+    "exact_action": true,
+    "eos": true
+  }
+]

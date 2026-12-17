@@ -1,0 +1,1572 @@
+{
+  "ledger": [
+    {
+      "k": 2,
+      "states": [
+        "AB",
+        "ABCD",
+        "ABCDEFGH",
+        "ABEF",
+        "AEFG",
+        "BCDH",
+        "CD",
+        "CDGH",
+        "EF",
+        "EFGH",
+        "GH"
+      ],
+      "transitions": [
+        {
+          "support": "ABCDEFGH",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            4,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABCD",
+            "EFGH"
+          ]
+        },
+        {
+          "support": "ABCDEFGH",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            4,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "AEFG",
+            "BCDH"
+          ]
+        },
+        {
+          "support": "ABCDEFGH",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            4,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABEF",
+            "CDGH"
+          ]
+        },
+        {
+          "support": "ABCDEFGH",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            4,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABCD",
+            "EFGH"
+          ]
+        },
+        {
+          "support": "ABCD",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            4,
+            0
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABCD"
+          ]
+        },
+        {
+          "support": "ABCD",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            1,
+            3
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "ABCD"
+          ]
+        },
+        {
+          "support": "ABCD",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "AB",
+            "CD"
+          ]
+        },
+        {
+          "support": "ABCD",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            4,
+            0
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABCD"
+          ]
+        },
+        {
+          "support": "EFGH",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            0,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "EFGH"
+          ]
+        },
+        {
+          "support": "EFGH",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            3,
+            1
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "EFGH"
+          ]
+        },
+        {
+          "support": "EFGH",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "EF",
+            "GH"
+          ]
+        },
+        {
+          "support": "EFGH",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            0,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "EFGH"
+          ]
+        },
+        {
+          "support": "AEFG",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            1,
+            3
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "AEFG"
+          ]
+        },
+        {
+          "support": "AEFG",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            4,
+            0
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "AEFG"
+          ]
+        },
+        {
+          "support": "AEFG",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            3,
+            1
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "AEFG"
+          ]
+        },
+        {
+          "support": "AEFG",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            1,
+            3
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "AEFG"
+          ]
+        },
+        {
+          "support": "BCDH",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            3,
+            1
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "BCDH"
+          ]
+        },
+        {
+          "support": "BCDH",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            0,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "BCDH"
+          ]
+        },
+        {
+          "support": "BCDH",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            1,
+            3
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "BCDH"
+          ]
+        },
+        {
+          "support": "BCDH",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            3,
+            1
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "BCDH"
+          ]
+        },
+        {
+          "support": "ABEF",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "AB",
+            "EF"
+          ]
+        },
+        {
+          "support": "ABEF",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            3,
+            1
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "ABEF"
+          ]
+        },
+        {
+          "support": "ABEF",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            4,
+            0
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABEF"
+          ]
+        },
+        {
+          "support": "ABEF",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "AB",
+            "EF"
+          ]
+        },
+        {
+          "support": "CDGH",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "CD",
+            "GH"
+          ]
+        },
+        {
+          "support": "CDGH",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            1,
+            3
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "CDGH"
+          ]
+        },
+        {
+          "support": "CDGH",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            0,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "CDGH"
+          ]
+        },
+        {
+          "support": "CDGH",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "CD",
+            "GH"
+          ]
+        },
+        {
+          "support": "AB",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            2,
+            0
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "AB"
+          ]
+        },
+        {
+          "support": "AB",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            1,
+            1
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "AB"
+          ]
+        },
+        {
+          "support": "AB",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            2,
+            0
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "AB"
+          ]
+        },
+        {
+          "support": "AB",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            2,
+            0
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "AB"
+          ]
+        },
+        {
+          "support": "CD",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            2,
+            0
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "CD"
+          ]
+        },
+        {
+          "support": "CD",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            0,
+            2
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "CD"
+          ]
+        },
+        {
+          "support": "CD",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            0,
+            2
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "CD"
+          ]
+        },
+        {
+          "support": "CD",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            2,
+            0
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "CD"
+          ]
+        },
+        {
+          "support": "EF",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            0,
+            2
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "EF"
+          ]
+        },
+        {
+          "support": "EF",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            2,
+            0
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "EF"
+          ]
+        },
+        {
+          "support": "EF",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            2,
+            0
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "EF"
+          ]
+        },
+        {
+          "support": "EF",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            0,
+            2
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "EF"
+          ]
+        },
+        {
+          "support": "GH",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            0,
+            2
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "GH"
+          ]
+        },
+        {
+          "support": "GH",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            1,
+            1
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "GH"
+          ]
+        },
+        {
+          "support": "GH",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            0,
+            2
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "GH"
+          ]
+        },
+        {
+          "support": "GH",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            0,
+            2
+          ],
+          "worst": 2,
+          "released": true,
+          "next": [
+            "GH"
+          ]
+        }
+      ],
+      "summary": {
+        "world_checks": 160,
+        "released": 32,
+        "denied": 12
+      }
+    },
+    {
+      "k": 3,
+      "states": [
+        "ABCD",
+        "ABCDEFGH",
+        "ABEF",
+        "AEFG",
+        "BCDH",
+        "CDGH",
+        "EFGH"
+      ],
+      "transitions": [
+        {
+          "support": "ABCDEFGH",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            4,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABCD",
+            "EFGH"
+          ]
+        },
+        {
+          "support": "ABCDEFGH",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            4,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "AEFG",
+            "BCDH"
+          ]
+        },
+        {
+          "support": "ABCDEFGH",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            4,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABEF",
+            "CDGH"
+          ]
+        },
+        {
+          "support": "ABCDEFGH",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            4,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABCD",
+            "EFGH"
+          ]
+        },
+        {
+          "support": "ABCD",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            4,
+            0
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABCD"
+          ]
+        },
+        {
+          "support": "ABCD",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            1,
+            3
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "ABCD"
+          ]
+        },
+        {
+          "support": "ABCD",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": false,
+          "next": [
+            "ABCD"
+          ]
+        },
+        {
+          "support": "ABCD",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            4,
+            0
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABCD"
+          ]
+        },
+        {
+          "support": "EFGH",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            0,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "EFGH"
+          ]
+        },
+        {
+          "support": "EFGH",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            3,
+            1
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "EFGH"
+          ]
+        },
+        {
+          "support": "EFGH",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": false,
+          "next": [
+            "EFGH"
+          ]
+        },
+        {
+          "support": "EFGH",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            0,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "EFGH"
+          ]
+        },
+        {
+          "support": "AEFG",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            1,
+            3
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "AEFG"
+          ]
+        },
+        {
+          "support": "AEFG",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            4,
+            0
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "AEFG"
+          ]
+        },
+        {
+          "support": "AEFG",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            3,
+            1
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "AEFG"
+          ]
+        },
+        {
+          "support": "AEFG",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            1,
+            3
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "AEFG"
+          ]
+        },
+        {
+          "support": "BCDH",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            3,
+            1
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "BCDH"
+          ]
+        },
+        {
+          "support": "BCDH",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            0,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "BCDH"
+          ]
+        },
+        {
+          "support": "BCDH",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            1,
+            3
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "BCDH"
+          ]
+        },
+        {
+          "support": "BCDH",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            3,
+            1
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "BCDH"
+          ]
+        },
+        {
+          "support": "ABEF",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": false,
+          "next": [
+            "ABEF"
+          ]
+        },
+        {
+          "support": "ABEF",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            3,
+            1
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "ABEF"
+          ]
+        },
+        {
+          "support": "ABEF",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            4,
+            0
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABEF"
+          ]
+        },
+        {
+          "support": "ABEF",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": false,
+          "next": [
+            "ABEF"
+          ]
+        },
+        {
+          "support": "CDGH",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": false,
+          "next": [
+            "CDGH"
+          ]
+        },
+        {
+          "support": "CDGH",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            1,
+            3
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "CDGH"
+          ]
+        },
+        {
+          "support": "CDGH",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            0,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "CDGH"
+          ]
+        },
+        {
+          "support": "CDGH",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": false,
+          "next": [
+            "CDGH"
+          ]
+        }
+      ],
+      "summary": {
+        "world_checks": 128,
+        "released": 12,
+        "denied": 16
+      }
+    },
+    {
+      "k": 4,
+      "states": [
+        "ABCD",
+        "ABCDEFGH",
+        "ABEF",
+        "AEFG",
+        "BCDH",
+        "CDGH",
+        "EFGH"
+      ],
+      "transitions": [
+        {
+          "support": "ABCDEFGH",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            4,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABCD",
+            "EFGH"
+          ]
+        },
+        {
+          "support": "ABCDEFGH",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            4,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "AEFG",
+            "BCDH"
+          ]
+        },
+        {
+          "support": "ABCDEFGH",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            4,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABEF",
+            "CDGH"
+          ]
+        },
+        {
+          "support": "ABCDEFGH",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            4,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABCD",
+            "EFGH"
+          ]
+        },
+        {
+          "support": "ABCD",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            4,
+            0
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABCD"
+          ]
+        },
+        {
+          "support": "ABCD",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            1,
+            3
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "ABCD"
+          ]
+        },
+        {
+          "support": "ABCD",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": false,
+          "next": [
+            "ABCD"
+          ]
+        },
+        {
+          "support": "ABCD",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            4,
+            0
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABCD"
+          ]
+        },
+        {
+          "support": "EFGH",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            0,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "EFGH"
+          ]
+        },
+        {
+          "support": "EFGH",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            3,
+            1
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "EFGH"
+          ]
+        },
+        {
+          "support": "EFGH",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": false,
+          "next": [
+            "EFGH"
+          ]
+        },
+        {
+          "support": "EFGH",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            0,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "EFGH"
+          ]
+        },
+        {
+          "support": "AEFG",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            1,
+            3
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "AEFG"
+          ]
+        },
+        {
+          "support": "AEFG",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            4,
+            0
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "AEFG"
+          ]
+        },
+        {
+          "support": "AEFG",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            3,
+            1
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "AEFG"
+          ]
+        },
+        {
+          "support": "AEFG",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            1,
+            3
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "AEFG"
+          ]
+        },
+        {
+          "support": "BCDH",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            3,
+            1
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "BCDH"
+          ]
+        },
+        {
+          "support": "BCDH",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            0,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "BCDH"
+          ]
+        },
+        {
+          "support": "BCDH",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            1,
+            3
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "BCDH"
+          ]
+        },
+        {
+          "support": "BCDH",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            3,
+            1
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "BCDH"
+          ]
+        },
+        {
+          "support": "ABEF",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": false,
+          "next": [
+            "ABEF"
+          ]
+        },
+        {
+          "support": "ABEF",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            3,
+            1
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "ABEF"
+          ]
+        },
+        {
+          "support": "ABEF",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            4,
+            0
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "ABEF"
+          ]
+        },
+        {
+          "support": "ABEF",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": false,
+          "next": [
+            "ABEF"
+          ]
+        },
+        {
+          "support": "CDGH",
+          "field": "grade",
+          "route": "铁路",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": false,
+          "next": [
+            "CDGH"
+          ]
+        },
+        {
+          "support": "CDGH",
+          "field": "zone",
+          "route": "铁路",
+          "counts": [
+            1,
+            3
+          ],
+          "worst": 1,
+          "released": false,
+          "next": [
+            "CDGH"
+          ]
+        },
+        {
+          "support": "CDGH",
+          "field": "zone",
+          "route": "民航",
+          "counts": [
+            0,
+            4
+          ],
+          "worst": 4,
+          "released": true,
+          "next": [
+            "CDGH"
+          ]
+        },
+        {
+          "support": "CDGH",
+          "field": "zone",
+          "route": "客运",
+          "counts": [
+            2,
+            2
+          ],
+          "worst": 2,
+          "released": false,
+          "next": [
+            "CDGH"
+          ]
+        }
+      ],
+      "summary": {
+        "world_checks": 128,
+        "released": 12,
+        "denied": 16
+      }
+    }
+  ],
+  "c2": [
+    {
+      "recipient": "财务",
+      "held": false,
+      "delivered": [
+        "grade",
+        "住宿超标",
+        "核算额",
+        "票据"
+      ],
+      "possible_sets": 256,
+      "unchanged": 1
+    },
+    {
+      "recipient": "财务",
+      "held": true,
+      "delivered": [
+        "grade",
+        "住宿复核",
+        "住宿超标",
+        "票据"
+      ],
+      "possible_sets": 512,
+      "unchanged": 1
+    },
+    {
+      "recipient": "审批",
+      "held": false,
+      "delivered": [
+        "grade",
+        "含私人住宿",
+        "核算额",
+        "财务意见"
+      ],
+      "possible_sets": 256,
+      "unchanged": 1
+    },
+    {
+      "recipient": "审批",
+      "held": true,
+      "delivered": [
+        "grade",
+        "住宿复核",
+        "财务意见"
+      ],
+      "possible_sets": 512,
+      "unchanged": 1
+    }
+  ],
+  "c5": [
+    {
+      "k": 2,
+      "world_checks": 768,
+      "contexts_and_sets": 192,
+      "uniform_proof": 96,
+      "zone": 96
+    },
+    {
+      "k": 3,
+      "world_checks": 768,
+      "contexts_and_sets": 192,
+      "uniform_proof": 144,
+      "zone": 48
+    },
+    {
+      "k": 4,
+      "world_checks": 768,
+      "contexts_and_sets": 192,
+      "uniform_proof": 144,
+      "zone": 48
+    }
+  ],
+  "c7": {
+    "cases": 576,
+    "empty": 560,
+    "revoked_denied": 16,
+    "sent": 16
+  },
+  "hmac_checked": true,
+  "inference_requests": 0,
+  "code": {
+    "11_复现实验与质量核验/控制器穷举/state_checks.py": "69a3802445da6ead7427540cca0726a242010064b39e7a58bc5e39931d289478",
+    "01_项目源码/business.py": "e56f98b52202c0b6f6f06a20ec4a4bd07389cf8dba21f748fff32ca76c1b8a47",
+    "01_项目源码/privacy/guard.py": "f165342e31b9b9789d5792ae5bee42a6e756d4a2196ed0f33f40b0913bb3c24e",
+    "01_项目源码/privacy/vault.py": "a180a3631b64260491dcfd8fd308b3e2eb7b9c3f2ea42e1caa6bd180ae44339e",
+    "01_项目源码/agents/extension.py": "1160bf6c2b66937293facdb67309e9bd754f62dbff2b2a2156a952def7ad5a5b",
+    "01_项目源码/pf6/advice.py": "35207980c302a9586a31344395137881b3a7766efeb89512cac41a1679daacfe",
+    "01_项目源码/pf6/messages.py": "02fc0a4225adad0914e297a79d0078f2efb4aed858006bec8e6686b498c8337a"
+  }
+}
