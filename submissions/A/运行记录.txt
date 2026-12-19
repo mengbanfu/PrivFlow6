@@ -1,0 +1,64 @@
+# 组员 A 运行记录（已脱敏，不含个人目录、令牌与密钥）
+
+## 1. 运行环境
+- 操作系统：Linux x86_64
+- Python 版本：Python 3.12.3
+- 依赖：仅 Python 标准库（无第三方依赖、无模型调用）
+- 工作分支：codex/member-a
+- 工作目录：<repo>（仓库根目录）
+
+## 2. 第一阶段：独立盲审自检与首版提交
+命令：
+$ python3 -X utf8 -I check.py A submissions/A --blind
+
+实际输出：
+组员 A · 两张盲审表
+格式通过。请自行检查内容、个人信息和截图。工具不会上传文件或判断业务对错。
+
+命令：
+$ git add -- submissions/A/人工判定表.csv submissions/A/五角色盲审.csv
+$ git commit -m "A 独立完成费用与住宿初判"
+
+实际输出：
+[codex/member-a 1e0db6b] A 独立完成费用与住宿初判
+ 2 files changed, 66 insertions(+)
+ create mode 100644 submissions/A/五角色盲审.csv
+ create mode 100644 submissions/A/人工判定表.csv
+
+## 3. 第二阶段：独立核算、反事实校验、边界测试与人工对比
+命令：
+$ python3 submissions/A/核算.py --write-boundary --compare submissions/A/人工判定表.csv
+
+实际输出：
+输入笔数: 32 | 输出文件: 核算结果.jsonl
+财务标签分布: {'正常': 12, '补票': 3, '超标': 13, '重复': 4}
+审批结论分布: {'退回': 12, '通过': 5, '补充': 3, '核减': 12}
+
+反事实住宿校验: 5/5 对通过
+  - 原题对-A01/A27(跟团白天vs过夜): 阴性=0(1250) | 阳性=1(900) | PASS
+  - 原题对-A03/A08(冲销vs补开): 阴性=0(1250) | 阳性=1(900) | PASS
+  - 原题对-A15/A29(跨期休假归属): 阴性=0(1250) | 阳性=1(900) | PASS
+  - 自编对-CF1(航班延误vs主动改签): 阴性=0(1250) | 阳性=1(900) | PASS
+  - 自编对-CF2(剔除自付vs并入本单): 阴性=0(1250) | 阳性=1(900) | PASS
+
+边界测试汇总: 共 44 条 | 通过 42 条 | 保留失败例 2 条
+已写入边界测试表: 边界用例.csv
+
+程序与人工判定表对比: 共 32 笔，差异 0 笔
+
+## 4. 锁定首版后与参考真值交叉核对
+命令（核对 32 笔基础申请与 32 条五角色盲审）：
+$ python3 -c "compare 核算结果.jsonl vs answers.json"
+$ python3 -c "compare 五角色盲审.csv vs five_answers.json"
+
+实际输出：
+对照 answers.json: 32 笔, 差异 0 笔 []
+五角色对照匹配 32/32 条, 差异 0 条 []
+
+## 5. 第三阶段：最终提交格式自检
+命令：
+$ python3 -X utf8 -I check.py A submissions/A
+
+实际输出：
+组员 A · 最终提交
+格式通过。请自行检查内容、个人信息和截图。工具不会上传文件或判断业务对错。
